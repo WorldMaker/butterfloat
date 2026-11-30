@@ -10,6 +10,7 @@
   "entryPoints": ["./index.ts"],
   "entryFileName": "index",
   "excludePrivate": true,
+  "exclude": ["./v2/**"],
   "frontmatterGlobals": {
     "layout": "api-page.vto",
     "order": 200,
