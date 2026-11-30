@@ -161,7 +161,7 @@ describe('jsx', () => {
   })
 
   it('describes a simple static element with an event bind', () => {
-    const click = makeTestEvent(of(new MouseEvent('click')))
+    const click = makeTestEvent(of(new MouseEvent('click') as PointerEvent))
     const test = <h1 events={{ click }}>Hello</h1>
     const expected: NodeDescription = {
       type: 'element',
@@ -197,7 +197,7 @@ describe('jsx', () => {
 
   it('describes a single dynamic component with children bind', () => {
     const TestComponent = (_props: unknown, { events }: ComponentContext) => {
-      const click = events.click as ObservableEvent<MouseEvent>
+      const click = events.click as ObservableEvent<PointerEvent>
       return <h1 events={{ click }}>Hello</h1>
     }
     const childrenBind = of(TestComponent)
@@ -239,7 +239,7 @@ describe('jsx', () => {
     ) => (
       <h1
         bind={{ innerText: props.hello }}
-        events={{ click: events.click as ObservableEvent<MouseEvent> }}
+        events={{ click: events.click as ObservableEvent<PointerEvent> }}
       />
     )
     const hello = of('Hello')

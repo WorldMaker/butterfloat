@@ -1,6 +1,6 @@
-import { type Component } from './component'
-import { type jsx, type JsxFunction, type StampOptions } from './mat'
-import { Ring } from './ring'
+import { type Component } from './component.js'
+import { type jsx, type JsxFunction, type StampOptions } from './mat.js'
+import { Ring } from './ring.js'
 
 /**
  * Creates a simple, stable component.
@@ -49,7 +49,7 @@ export interface StampWhenComponent<Props = unknown> {
 export function stampWhen<Props>(
   component: (jsx: JsxFunction, props: Props) => StampWhenComponent<Props>,
 ): Component<Props, unknown> {
-  return (props, mat: jsx.Mat) => {
+  return (props: Props, mat: jsx.Mat) => {
     const { condition, ring, bookProps, options } = component(mat.jsx, props)
     mat.stampWhen(condition, bookProps, options)
     return ring

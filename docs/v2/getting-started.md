@@ -292,7 +292,7 @@ interface HelloProps {
 }
 
 interface HelloEvents {
-  toggleGreeting: ObservableEvent<MouseEvent>
+  toggleGreeting: ObservableEvent<PointerEvent>
 }
 
 export function Hello(
@@ -379,8 +379,8 @@ describe('hello component', () => {
     )
     testScheduler.run(({ cold, expectObservable }) => {
       const eventValues = {
-        a: new MouseEvent('click'),
-        b: new MouseEvent('click'),
+        a: new MouseEvent('click') as PointerEvent,
+        b: new MouseEvent('click') as PointerEvent,
       }
       const events = cold('--a--b', eventValues)
       const expected = '   x-y--x'

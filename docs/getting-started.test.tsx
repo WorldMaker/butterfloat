@@ -76,7 +76,7 @@ describe('getting started documentation', () => {
     }
 
     interface HelloEvents {
-      toggleGreeting: ObservableEvent<MouseEvent>
+      toggleGreeting: ObservableEvent<PointerEvent>
     }
 
     function Hello(
@@ -136,7 +136,7 @@ describe('getting started documentation', () => {
     }
 
     interface HelloEvents {
-      toggleGreeting: ObservableEvent<MouseEvent>
+      toggleGreeting: ObservableEvent<PointerEvent>
     }
 
     function Hello(
@@ -174,8 +174,8 @@ describe('getting started documentation', () => {
     )
     testScheduler.run(({ cold, expectObservable }) => {
       const eventValues = {
-        a: new MouseEvent('click'),
-        b: new MouseEvent('click'),
+        a: new MouseEvent('click') as PointerEvent,
+        b: new MouseEvent('click') as PointerEvent,
       }
       const events = cold('--a--b', eventValues)
       const expected = '   x-y--x'

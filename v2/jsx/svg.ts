@@ -1,8 +1,8 @@
 /* eslint-disable @typescript-eslint/no-namespace */ // Reasoning: JSX types are weird and "need" namespaces to operate correctly.
 
 import { Observable } from 'rxjs'
-import { WritableKeys } from '../meta-types'
-import { Ring } from '../ring'
+import { WritableKeys } from '../meta-types.js'
+import { Ring } from '../ring.js'
 import {
   ButterfloatEvents,
   DefaultEvents,

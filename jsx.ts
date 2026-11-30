@@ -10,12 +10,12 @@ import type {
   NodeDescription,
   DefaultBind,
   DefaultStyleBind,
-} from './component'
+} from './component.js'
 import type {
   ButterfloatEvents,
   DefaultEvents,
   ObservableEvent,
-} from './events'
+} from './events.js'
 
 /**
  * Overloads to Typescript's JSX typing

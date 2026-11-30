@@ -43,7 +43,7 @@ describe('state management documentation', () => {
 
   it('shows a first activity', () => {
     interface GardenEvents {
-      rake: ObservableEvent<MouseEvent>
+      rake: ObservableEvent<PointerEvent>
     }
 
     function Garden(
@@ -139,7 +139,7 @@ describe('state management documentation', () => {
     ok(GardenState)
 
     interface GardenEvents {
-      rake: ObservableEvent<MouseEvent>
+      rake: ObservableEvent<PointerEvent>
     }
 
     function Garden(
