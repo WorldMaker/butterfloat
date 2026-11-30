@@ -16,7 +16,7 @@ tags:
 
 > **ButterfloatElementAttributes**\<`T`\> = [`HtmlElementAttributes`](HtmlElementAttributes.md)\<`T`\> & [`ButterfloatIntrinsicAttributes`](../../../../../../interfaces/ButterfloatIntrinsicAttributes.md)\<[`ButterfloatElementBind`](ButterfloatElementBind.md)\<`T`\>, [`ButterfloatElementEvents`](ButterfloatElementEvents.md), [`ButterfloatElementStyleBind`](ButterfloatElementStyleBind.md)\>
 
-Defined in: [jsx.ts:127](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/jsx.ts#L127)
+Defined in: [jsx.ts:127](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/jsx.ts#L127)
 
 Attributes available in Butterfloat from an HTML element
 

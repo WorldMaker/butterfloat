@@ -14,7 +14,7 @@ tags:
 
 # Interface: CommentProperties
 
-Defined in: [jsx.ts:231](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/jsx.ts#L231)
+Defined in: [jsx.ts:231](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/jsx.ts#L231)
 
 Properties supported by the `<Comment>` pseudo-component
 
@@ -24,6 +24,6 @@ Properties supported by the `<Comment>` pseudo-component
 
 > **comment**: `string`
 
-Defined in: [jsx.ts:235](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/jsx.ts#L235)
+Defined in: [jsx.ts:235](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/jsx.ts#L235)
 
 A comment to attach to the DOM tree.

@@ -25,7 +25,7 @@ import { type ObservableEvent, butterfly, type jsx } from 'butterfloat'
 interface HighlightProps {}
 
 interface HighlightEvents {
-  toggleHighlight: ObservableEvent<MouseEvent>
+  toggleHighlight: ObservableEvent<PointerEvent>
 }
 
 function Highlight(

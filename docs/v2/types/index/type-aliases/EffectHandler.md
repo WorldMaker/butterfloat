@@ -16,7 +16,7 @@ tags:
 
 > **EffectHandler** = \<`T`\>(`observable`, `effect`) => `void`
 
-Defined in: [v2/mat.ts:15](https://github.com/WorldMaker/butterfloat/blob/b4273efab3f0cf481e72bdc16afc8960d40d96e1/v2/mat.ts#L15)
+Defined in: [v2/mat.ts:15](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/mat.ts#L15)
 
 Handles an effect
 

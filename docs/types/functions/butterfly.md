@@ -16,7 +16,7 @@ tags:
 
 > **butterfly**\<`T`\>(`startingValue`): \[`observable`: `Observable`\<`T`\>, `next`: (`value`) => `void`, `error`: (`error`) => `void`, `complete`: () => `void`\]
 
-Defined in: [butterfly.ts:23](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/butterfly.ts#L23)
+Defined in: [butterfly.ts:23](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/butterfly.ts#L23)
 
 Create an atomic Observable for representation of a small piece of state while splitting
 the read API and write APIs in a way making it easier to protect write APIs from escaping

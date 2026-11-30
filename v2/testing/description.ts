@@ -1,4 +1,4 @@
-import { DefaultEvents } from '../../events'
+import { DefaultEvents } from '../../events.js'
 import {
   Attributes,
   ChildrenBind,
@@ -7,8 +7,8 @@ import {
   Component,
   DefaultBind,
   DefaultStyleBind,
-} from '../component'
-import { type jsx } from '../mat'
+} from '../component.js'
+import { type jsx } from '../mat.js'
 
 /**
  * Possible descriptions of the children of a Component or Element

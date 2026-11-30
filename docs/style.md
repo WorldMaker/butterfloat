@@ -32,7 +32,7 @@ import {
 interface HighlightProps {}
 
 interface HighlightEvents {
-  toggleHighlight: ObservableEvent<MouseEvent>
+  toggleHighlight: ObservableEvent<PointerEvent>
 }
 
 function Highlight(

@@ -14,7 +14,7 @@ tags:
 
 # Class: StampCollection
 
-Defined in: [stamp-collection.ts:17](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/stamp-collection.ts#L17)
+Defined in: [stamp-collection.ts:17](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/stamp-collection.ts#L17)
 
 A collection of Stamps that include the static DOM elements of Butterfloat components
 
@@ -32,9 +32,9 @@ A collection of Stamps that include the static DOM elements of Butterfloat compo
 
 ### getStamp()
 
-> **getStamp**(`c`, `properties`): `undefined` \| `HTMLTemplateElement`
+> **getStamp**(`c`, `properties`): `HTMLTemplateElement` \| `undefined`
 
-Defined in: [stamp-collection.ts:30](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/stamp-collection.ts#L30)
+Defined in: [stamp-collection.ts:30](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/stamp-collection.ts#L30)
 
 Get a Stamp for a component, given applicable properties
 
@@ -54,7 +54,7 @@ Properties that apply to the component
 
 #### Returns
 
-`undefined` \| `HTMLTemplateElement`
+`HTMLTemplateElement` \| `undefined`
 
 A stamp
 
@@ -64,7 +64,7 @@ A stamp
 
 > **isPrestamp**(`c`, `properties`, `container`): `boolean`
 
-Defined in: [stamp-collection.ts:48](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/stamp-collection.ts#L48)
+Defined in: [stamp-collection.ts:48](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/stamp-collection.ts#L48)
 
 Check if a container was registered as a prestamp for this component with given properties
 
@@ -100,7 +100,7 @@ Is registered as a valid prestamp
 
 > **registerOnlyStamp**(`c`, `stamp`): `StampCollection`
 
-Defined in: [stamp-collection.ts:66](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/stamp-collection.ts#L66)
+Defined in: [stamp-collection.ts:66](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/stamp-collection.ts#L66)
 
 Register one Stamp for all possible properties for the given Component
 
@@ -130,7 +130,7 @@ this (for chaining)
 
 > **registerPrestamp**\<`Props`\>(`c`, `container`, `when?`): `StampCollection`
 
-Defined in: [stamp-collection.ts:96](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/stamp-collection.ts#L96)
+Defined in: [stamp-collection.ts:96](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/stamp-collection.ts#L96)
 
 Register a container that was pre-stamped
 
@@ -172,7 +172,7 @@ this (for chaining)
 
 > **registerStampAlternative**\<`Props`\>(`c`, `when`, `stamp`): `StampCollection`
 
-Defined in: [stamp-collection.ts:78](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/stamp-collection.ts#L78)
+Defined in: [stamp-collection.ts:78](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/stamp-collection.ts#L78)
 
 Register a possible Stamp for subset of possible properties for the given Component
 

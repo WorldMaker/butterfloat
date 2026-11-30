@@ -14,8 +14,8 @@ tags:
 
 # Type Alias: ClassBind
 
-> **ClassBind** = `Record`\<`string`, `Observable`\<`boolean`\>\>
+> **ClassBind** = `Record`\<`string`, [`BindObservable`](BindObservable.md)\<`boolean`\>\>
 
-Defined in: [component.ts:114](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/component.ts#L114)
+Defined in: [component.ts:121](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L121)
 
 Bind for classBind

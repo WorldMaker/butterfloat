@@ -14,7 +14,7 @@ tags:
 
 # Interface: ChildrenBindDescription
 
-Defined in: [component.ts:171](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/component.ts#L171)
+Defined in: [component.ts:184](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L184)
 
 A Description that supports binding Children
 
@@ -30,7 +30,7 @@ A Description that supports binding Children
 
 > **children**: [`JsxChildren`](../type-aliases/JsxChildren.md)
 
-Defined in: [component.ts:172](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/component.ts#L172)
+Defined in: [component.ts:185](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L185)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [component.ts:172](https://github.com/WorldMaker/butterfloat/blob/98
 
 > `optional` **childrenBind?**: [`ChildrenBind`](../type-aliases/ChildrenBind.md)
 
-Defined in: [component.ts:173](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/component.ts#L173)
+Defined in: [component.ts:186](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L186)
 
 ***
 
@@ -46,4 +46,4 @@ Defined in: [component.ts:173](https://github.com/WorldMaker/butterfloat/blob/98
 
 > `optional` **childrenBindMode?**: [`ChildrenBindMode`](../type-aliases/ChildrenBindMode.md)
 
-Defined in: [component.ts:174](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/component.ts#L174)
+Defined in: [component.ts:187](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L187)

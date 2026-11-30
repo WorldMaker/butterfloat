@@ -16,6 +16,6 @@ tags:
 
 > **HtmlElements** = `{ [Property in keyof HTMLElementTagNameMap]: ButterfloatElementAttributes<HTMLElementTagNameMap[Property]> }`
 
-Defined in: [jsx.ts:137](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/jsx.ts#L137)
+Defined in: [jsx.ts:137](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/jsx.ts#L137)
 
 Available HTML Elements

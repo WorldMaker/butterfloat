@@ -16,7 +16,7 @@ describe('component', () => {
 
   it('supports custom component contexts at the jsx level', () => {
     interface CustomEvents {
-      click: ObservableEvent<MouseEvent>
+      click: ObservableEvent<PointerEvent>
     }
     const clickHandler = () => console.log('clicked')
     const TestComponent = (
@@ -29,7 +29,7 @@ describe('component', () => {
     }
 
     const hello = of('Hello')
-    const click = makeTestEvent(of(new MouseEvent('click')))
+    const click = makeTestEvent(of(new MouseEvent('click') as PointerEvent))
     const { context, effects } = makeTestComponentContext<CustomEvents>({
       click,
     })
@@ -72,11 +72,11 @@ describe('component', () => {
 
   it('supports binding children', () => {
     interface CustomEvents {
-      click: ObservableEvent<MouseEvent>
+      click: ObservableEvent<PointerEvent>
     }
 
     const hello = of('Hello')
-    const click = makeTestEvent(of(new MouseEvent('click')))
+    const click = makeTestEvent(of(new MouseEvent('click') as PointerEvent))
     const { context } = makeTestComponentContext<CustomEvents>({
       click,
     })

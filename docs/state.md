@@ -93,7 +93,7 @@ import { map } from 'rxjs'
 interface GardenProps {}
 
 interface GardenEvents {
-  rake: ObservableEvent<MouseEvent>
+  rake: ObservableEvent<PointerEvent>
 }
 
 function Garden(
@@ -249,7 +249,7 @@ import { map } from 'rxjs'
 interface GardenProps {}
 
 interface GardenEvents {
-  rake: ObservableEvent<MouseEvent>
+  rake: ObservableEvent<PointerEvent>
 }
 
 function Garden(

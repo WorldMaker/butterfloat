@@ -14,7 +14,7 @@ tags:
 
 # Interface: IntrinsicElements
 
-Defined in: [v2/jsx/svg.ts:121](https://github.com/WorldMaker/butterfloat/blob/b4273efab3f0cf481e72bdc16afc8960d40d96e1/v2/jsx/svg.ts#L121)
+Defined in: [v2/jsx/svg.ts:121](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/jsx/svg.ts#L121)
 
 JSX "intrinsic" elements (HTML elements for DOM binding)
 
@@ -32,7 +32,7 @@ JSX "intrinsic" elements (HTML elements for DOM binding)
 
 > **a**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28439
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43247
 
 #### Inherited from
 
@@ -44,7 +44,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28439
 
 > **animate**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28440
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43248
 
 #### Inherited from
 
@@ -56,7 +56,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28440
 
 > **animateMotion**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28441
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43249
 
 #### Inherited from
 
@@ -68,7 +68,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28441
 
 > **animateTransform**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28442
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43250
 
 #### Inherited from
 
@@ -80,7 +80,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28442
 
 > **circle**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28443
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43251
 
 #### Inherited from
 
@@ -92,7 +92,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28443
 
 > **clipPath**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28444
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43252
 
 #### Inherited from
 
@@ -104,7 +104,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28444
 
 > **defs**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28445
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43253
 
 #### Inherited from
 
@@ -116,7 +116,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28445
 
 > **desc**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28446
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43254
 
 #### Inherited from
 
@@ -128,7 +128,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28446
 
 > **ellipse**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28447
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43255
 
 #### Inherited from
 
@@ -140,7 +140,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28447
 
 > **feBlend**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28448
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43256
 
 #### Inherited from
 
@@ -152,7 +152,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28448
 
 > **feColorMatrix**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28449
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43257
 
 #### Inherited from
 
@@ -164,7 +164,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28449
 
 > **feComponentTransfer**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28450
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43258
 
 #### Inherited from
 
@@ -176,7 +176,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28450
 
 > **feComposite**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28451
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43259
 
 #### Inherited from
 
@@ -188,7 +188,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28451
 
 > **feConvolveMatrix**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28452
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43260
 
 #### Inherited from
 
@@ -200,7 +200,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28452
 
 > **feDiffuseLighting**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28453
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43261
 
 #### Inherited from
 
@@ -212,7 +212,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28453
 
 > **feDisplacementMap**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28454
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43262
 
 #### Inherited from
 
@@ -224,7 +224,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28454
 
 > **feDistantLight**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28455
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43263
 
 #### Inherited from
 
@@ -236,7 +236,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28455
 
 > **feDropShadow**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28456
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43264
 
 #### Inherited from
 
@@ -248,7 +248,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28456
 
 > **feFlood**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28457
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43265
 
 #### Inherited from
 
@@ -260,7 +260,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28457
 
 > **feFuncA**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28458
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43266
 
 #### Inherited from
 
@@ -272,7 +272,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28458
 
 > **feFuncB**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28459
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43267
 
 #### Inherited from
 
@@ -284,7 +284,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28459
 
 > **feFuncG**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28460
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43268
 
 #### Inherited from
 
@@ -296,7 +296,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28460
 
 > **feFuncR**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28461
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43269
 
 #### Inherited from
 
@@ -308,7 +308,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28461
 
 > **feGaussianBlur**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28462
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43270
 
 #### Inherited from
 
@@ -320,7 +320,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28462
 
 > **feImage**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28463
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43271
 
 #### Inherited from
 
@@ -332,7 +332,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28463
 
 > **feMerge**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28464
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43272
 
 #### Inherited from
 
@@ -344,7 +344,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28464
 
 > **feMergeNode**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28465
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43273
 
 #### Inherited from
 
@@ -356,7 +356,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28465
 
 > **feMorphology**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28466
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43274
 
 #### Inherited from
 
@@ -368,7 +368,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28466
 
 > **feOffset**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28467
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43275
 
 #### Inherited from
 
@@ -380,7 +380,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28467
 
 > **fePointLight**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28468
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43276
 
 #### Inherited from
 
@@ -392,7 +392,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28468
 
 > **feSpecularLighting**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28469
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43277
 
 #### Inherited from
 
@@ -404,7 +404,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28469
 
 > **feSpotLight**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28470
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43278
 
 #### Inherited from
 
@@ -416,7 +416,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28470
 
 > **feTile**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28471
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43279
 
 #### Inherited from
 
@@ -428,7 +428,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28471
 
 > **feTurbulence**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28472
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43280
 
 #### Inherited from
 
@@ -440,7 +440,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28472
 
 > **filter**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28473
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43281
 
 #### Inherited from
 
@@ -452,7 +452,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28473
 
 > **foreignObject**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28474
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43282
 
 #### Inherited from
 
@@ -464,7 +464,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28474
 
 > **g**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28475
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43283
 
 #### Inherited from
 
@@ -476,7 +476,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28475
 
 > **image**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28476
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43284
 
 #### Inherited from
 
@@ -488,7 +488,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28476
 
 > **line**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28477
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43285
 
 #### Inherited from
 
@@ -500,7 +500,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28477
 
 > **linearGradient**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28478
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43286
 
 #### Inherited from
 
@@ -512,7 +512,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28478
 
 > **marker**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28479
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43287
 
 #### Inherited from
 
@@ -524,7 +524,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28479
 
 > **mask**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28480
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43288
 
 #### Inherited from
 
@@ -536,7 +536,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28480
 
 > **metadata**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28481
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43289
 
 #### Inherited from
 
@@ -548,7 +548,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28481
 
 > **mpath**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28482
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43290
 
 #### Inherited from
 
@@ -560,7 +560,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28482
 
 > **path**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28483
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43291
 
 #### Inherited from
 
@@ -572,7 +572,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28483
 
 > **pattern**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28484
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43292
 
 #### Inherited from
 
@@ -584,7 +584,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28484
 
 > **polygon**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28485
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43293
 
 #### Inherited from
 
@@ -596,7 +596,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28485
 
 > **polyline**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28486
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43294
 
 #### Inherited from
 
@@ -608,7 +608,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28486
 
 > **radialGradient**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28487
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43295
 
 #### Inherited from
 
@@ -620,7 +620,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28487
 
 > **rect**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28488
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43296
 
 #### Inherited from
 
@@ -632,7 +632,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28488
 
 > **script**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28489
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43297
 
 #### Inherited from
 
@@ -644,7 +644,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28489
 
 > **set**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28490
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43298
 
 #### Inherited from
 
@@ -656,7 +656,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28490
 
 > **stop**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28491
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43299
 
 #### Inherited from
 
@@ -668,7 +668,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28491
 
 > **style**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28492
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43300
 
 #### Inherited from
 
@@ -680,7 +680,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28492
 
 > **svg**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28493
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43301
 
 #### Inherited from
 
@@ -692,7 +692,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28493
 
 > **switch**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28494
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43302
 
 #### Inherited from
 
@@ -704,7 +704,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28494
 
 > **symbol**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28495
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43303
 
 #### Inherited from
 
@@ -716,7 +716,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28495
 
 > **text**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28496
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43304
 
 #### Inherited from
 
@@ -728,7 +728,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28496
 
 > **textPath**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28497
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43305
 
 #### Inherited from
 
@@ -740,7 +740,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28497
 
 > **title**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28498
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43306
 
 #### Inherited from
 
@@ -752,7 +752,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28498
 
 > **tspan**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28499
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43307
 
 #### Inherited from
 
@@ -764,7 +764,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28499
 
 > **use**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28500
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43308
 
 #### Inherited from
 
@@ -776,7 +776,7 @@ Defined in: node_modules/typescript/lib/lib.dom.d.ts:28500
 
 > **view**: [`ButterfloatElementAttributes`](../type-aliases/ButterfloatElementAttributes.md)
 
-Defined in: node_modules/typescript/lib/lib.dom.d.ts:28501
+Defined in: node_modules/typescript/lib/lib.dom.d.ts:43309
 
 #### Inherited from
 

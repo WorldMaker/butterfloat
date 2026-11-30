@@ -14,7 +14,7 @@ tags:
 
 # Interface: SuspenseProps
 
-Defined in: [suspense.ts:14](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/suspense.ts#L14)
+Defined in: [suspense.ts:14](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/suspense.ts#L14)
 
 Properties supported by the `<Suspense>` pseudo-component
 
@@ -24,7 +24,7 @@ Properties supported by the `<Suspense>` pseudo-component
 
 > `optional` **suspenseView?**: [`Component`](../type-aliases/Component.md)
 
-Defined in: [suspense.ts:22](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/suspense.ts#L22)
+Defined in: [suspense.ts:22](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/suspense.ts#L22)
 
 Show an optional component instead when suspended.
 
@@ -34,6 +34,6 @@ Show an optional component instead when suspended.
 
 > **when**: `Observable`\<`boolean`\>
 
-Defined in: [suspense.ts:18](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/suspense.ts#L18)
+Defined in: [suspense.ts:18](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/suspense.ts#L18)
 
 Suspend children bindings when true.

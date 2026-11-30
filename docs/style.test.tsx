@@ -11,7 +11,7 @@ import { interval, map, shareReplay } from 'rxjs'
 describe('class and style bind documentation', () => {
   it('shows a class binding example', () => {
     interface HighlightEvents {
-      toggleHighlight: ObservableEvent<MouseEvent>
+      toggleHighlight: ObservableEvent<PointerEvent>
     }
 
     function Highlight(

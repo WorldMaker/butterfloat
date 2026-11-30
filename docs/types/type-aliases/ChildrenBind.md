@@ -16,6 +16,6 @@ tags:
 
 > **ChildrenBind** = `Observable`\<[`Component`](Component.md)\>
 
-Defined in: [component.ts:60](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/component.ts#L60)
+Defined in: [component.ts:61](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L61)
 
 An Observable that produces child Components

@@ -22,9 +22,9 @@ properties so that it compiles TSX for Butterfloat:
 ```json
 {
   "compilerOptions": {
-    "target": "es2022",
-    "module": "es2022",
-    "moduleResolution": "node",
+    "target": "es2025",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
     // …
     "jsx": "react",
     "jsxFactory": "jsx",
@@ -39,9 +39,9 @@ properties so that it compiles TSX for Butterfloat:
 ## Typescript Compiler Options
 
 Per [caniuse](https://caniuse.com), `ES${CurrentYear - 2}` is often
-a strong 95%+ target in browsers today, so good choices for both
-Typescript's `"target"` and `"module"` compiler options. We use
-`"moduleResolution": "node"` for npm-installed packages.
+a strong 95%+ target in browsers today, so good choice for Typescript's
+`"target". We use`"moduleResolution": "nodenext"`for npm-installed
+packages and`"module"`should match`"nodenext"`.
 
 Typescript has several "modes" for handling TSX files.
 `"jsx": "react"` is the most generic, despite the name of the option
@@ -298,7 +298,7 @@ interface HelloProps {
 }
 
 interface HelloEvents {
-  toggleGreeting: ObservableEvent<MouseEvent>
+  toggleGreeting: ObservableEvent<PointerEvent>
 }
 
 export function Hello(
@@ -378,8 +378,8 @@ describe('hello component', () => {
     )
     testScheduler.run(({ cold, expectObservable }) => {
       const eventValues = {
-        a: new MouseEvent('click'),
-        b: new MouseEvent('click'),
+        a: new MouseEvent('click') as PointerEvent,
+        b: new MouseEvent('click') as PointerEvent,
       }
       const events = cold('--a--b', eventValues)
       const expected = '   x-y--x'

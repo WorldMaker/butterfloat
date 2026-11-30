@@ -16,6 +16,6 @@ tags:
 
 > **SvgElementStyleBind** = `{ [Property in keyof CSSStyleDeclaration]?: BindObservable<CSSStyleDeclaration[Property]> }`
 
-Defined in: [v2/jsx/svg.ts:88](https://github.com/WorldMaker/butterfloat/blob/b4273efab3f0cf481e72bdc16afc8960d40d96e1/v2/jsx/svg.ts#L88)
+Defined in: [v2/jsx/svg.ts:88](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/jsx/svg.ts#L88)
 
 All bindable CSS styles of an SVG element
