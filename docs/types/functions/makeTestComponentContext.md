@@ -16,7 +16,7 @@ tags:
 
 > **makeTestComponentContext**\<`Events`\>(`events`): [`TestComponentContext`](../interfaces/TestComponentContext.md)\<`Events`\>
 
-Defined in: [component.ts:271](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/component.ts#L271)
+Defined in: [component.ts:299](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L299)
 
 Make a test context for testing context components.
 

@@ -16,6 +16,6 @@ tags:
 
 > **ButterfloatAttributes** = [`HtmlAttributes`](HtmlAttributes.md) & [`ChildrenBindable`](../interfaces/ChildrenBindable.md)
 
-Defined in: [component.ts:84](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/component.ts#L84)
+Defined in: [component.ts:85](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L85)
 
 Butterfloat Attributes

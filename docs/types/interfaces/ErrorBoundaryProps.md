@@ -14,7 +14,7 @@ tags:
 
 # Interface: ErrorBoundaryProps
 
-Defined in: [error-boundary.ts:24](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/error-boundary.ts#L24)
+Defined in: [error-boundary.ts:24](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/error-boundary.ts#L24)
 
 Properties supported by the `<ErrorBoundary>` pseudo-component
 
@@ -24,7 +24,7 @@ Properties supported by the `<ErrorBoundary>` pseudo-component
 
 > **errorView**: [`SimpleComponent`](../type-aliases/SimpleComponent.md) \| [`ContextComponent`](../type-aliases/ContextComponent.md)\<[`ErrorViewProps`](ErrorViewProps.md)\>
 
-Defined in: [error-boundary.ts:28](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/error-boundary.ts#L28)
+Defined in: [error-boundary.ts:28](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/error-boundary.ts#L28)
 
 Component to view when an error occurs below this boundary.
 
@@ -34,7 +34,7 @@ Component to view when an error occurs below this boundary.
 
 > `optional` **errorViewBindMode?**: `"append"` \| `"prepend"`
 
-Defined in: [error-boundary.ts:33](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/error-boundary.ts#L33)
+Defined in: [error-boundary.ts:33](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/error-boundary.ts#L33)
 
 Bind mode for error views. Defaults to 'prepend'.
 
@@ -44,7 +44,7 @@ Bind mode for error views. Defaults to 'prepend'.
 
 > `optional` **preserveOnComplete?**: `boolean`
 
-Defined in: [error-boundary.ts:44](https://github.com/WorldMaker/butterfloat/blob/986495a8bfd4fa00193a091b9237b34ebdd2433e/error-boundary.ts#L44)
+Defined in: [error-boundary.ts:44](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/error-boundary.ts#L44)
 
 Preserve DOM contents of the errored tree.
 
