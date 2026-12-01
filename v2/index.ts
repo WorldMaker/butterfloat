@@ -50,7 +50,7 @@ export {
   type RouteOptions,
 } from './route.js'
 export { stamp, stampWhen, type StampWhenComponent } from './stamp.js'
-export { StampBook } from './stamp-book.js'
+export { StampBook, type StampPropertiesApply } from './stamp-book.js'
 export { butterfly, type StateSetter } from '../butterfly.js'
 export { type ButterfloatEvents, type ObservableEvent } from '../events.js'
 export {

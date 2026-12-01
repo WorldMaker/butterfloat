@@ -11,7 +11,7 @@ interface StampMeta extends StampOptions {
  */
 // Want to be forgiving in what we accept
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-type StampPropertiesApply<Props = any> = (properties: Props) => boolean
+export type StampPropertiesApply<Props = any> = (properties: Props) => boolean
 type StampAlternatives = Array<
   [StampPropertiesApply, HTMLTemplateElement, StampMeta]
 >
@@ -101,6 +101,22 @@ export class StampBook {
           info.bookProps?.some(([, dynamicUsage]) => dynamicUsage) ||
           (info.dynamicUsage && info.stamps.length === 0),
       )
+      .map(([component, info]) => ({
+        /**
+         * Component missing stamps
+         */
+        component,
+        /**
+         * Book properties to try to stamp
+         */
+        bookProps: info.bookProps
+          ?.filter(([, dynamicUsage]) => dynamicUsage)
+          .map(([props]) => props),
+        /**
+         * Empty book properties (implies try an empty stamp)
+         */
+        empty: info.bookProps?.length === 0 || info.dynamicUsage,
+      }))
   }
 
   /**
@@ -187,7 +203,7 @@ export class StampBook {
       bookProps: bookProps
         ?.filter((props) => !stamps.find(([apply]) => apply(props)))
         .map((props) => [props, dynamicUsage] satisfies BookProps),
-      dynamicUsage,
+      dynamicUsage: (bookProps ?? []).length === 0 && Boolean(dynamicUsage),
       stamps,
     }
     this.#registry.set(component, bookComponent)
@@ -251,6 +267,7 @@ export class StampBook {
       }
     }
     this.#registry.clear()
+    this.#wings.clear()
   }
 
   /**
