@@ -50,6 +50,9 @@ export class StampBook {
 
   /**
    * Templates registered for dynamic stamps in the book
+   *
+   * > [!WARNING]
+   * > Must be done before `runtimeCleanup` is called
    * @returns Templates
    */
   templates() {
@@ -64,6 +67,9 @@ export class StampBook {
 
   /**
    * Main content and all dynamic templates
+   *
+   * > [!WARNING]
+   * > Must be done before `runtimeCleanup` is called
    * @param document Document
    * @returns Document fragment
    */
@@ -82,6 +88,9 @@ export class StampBook {
 
   /**
    * Components that need stamps
+   *
+   * > [!WARNING]
+   * > Must be done before `runtimeCleanup` is called
    * @returns Components that need stamps
    */
   unstamped() {
