@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [index](../index.md) / StateSetter
 
@@ -16,7 +16,7 @@ tags:
 
 > **StateSetter**\<`T`\> = `T` \| ((`currentValue`) => `T`)
 
-Defined in: [butterfly.ts:6](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/butterfly.ts#L6)
+Defined in: [butterfly.ts:6](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/butterfly.ts#L6)
 
 Set or update a state value
 

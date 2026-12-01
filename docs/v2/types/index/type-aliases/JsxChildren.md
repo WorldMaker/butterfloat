@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [index](../index.md) / JsxChildren
 
@@ -16,6 +16,6 @@ tags:
 
 > **JsxChildren** = ([`Ring`](Ring.md) \| `string`)[]
 
-Defined in: [v2/component.ts:21](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/component.ts#L21)
+Defined in: [v2/component.ts:21](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/component.ts#L21)
 
 Possible children to a JSX node

@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../../../../../index.md)
 
----
+***
 
 [butterfloat](../../../../../../index.md) / [index](../../../../../index.md) / [jsx](../../../index.md) / [JSX](../index.md) / HtmlElementStyleBind
 
@@ -16,6 +16,6 @@ tags:
 
 > **HtmlElementStyleBind** = `{ [Property in keyof CSSStyleDeclaration]?: BindObservable<CSSStyleDeclaration[Property]> }`
 
-Defined in: [v2/jsx/internal.ts:81](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/jsx/internal.ts#L81)
+Defined in: [v2/jsx/internal.ts:81](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/jsx/internal.ts#L81)
 
 All bindable CSS styles of an HTML element

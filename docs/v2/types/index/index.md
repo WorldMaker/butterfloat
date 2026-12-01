@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../index.md)
 
----
+***
 
 [butterfloat](../index.md) / index
 
@@ -22,6 +22,7 @@ tags:
 
 - [BoundaryRouteBuilder](classes/BoundaryRouteBuilder.md)
 - [ChildRouteBuilder](classes/ChildRouteBuilder.md)
+- [StampBook](classes/StampBook.md)
 - [SuspendRouteBuilder](classes/SuspendRouteBuilder.md)
 
 ## Interfaces
@@ -63,6 +64,7 @@ tags:
 - [ObservableEvent](type-aliases/ObservableEvent.md)
 - [Ring](type-aliases/Ring.md)
 - [Route](type-aliases/Route.md)
+- [StampPropertiesApply](type-aliases/StampPropertiesApply.md)
 - [StateSetter](type-aliases/StateSetter.md)
 - [SuspendRoute](type-aliases/SuspendRoute.md)
 - [WritableKeys](type-aliases/WritableKeys.md)

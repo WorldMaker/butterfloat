@@ -8,13 +8,13 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [index](../index.md) / ChildrenProperties
 
 # Interface: ChildrenProperties
 
-Defined in: [v2/rings/children.ts:19](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/rings/children.ts#L19)
+Defined in: [v2/rings/children.ts:19](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/rings/children.ts#L19)
 
 Properties supported by the `<Children>` pseudo-component
 
@@ -24,7 +24,7 @@ Properties supported by the `<Children>` pseudo-component
 
 > **context**: [`Mat`](Mat.md)\<`unknown`\>
 
-Defined in: [v2/rings/children.ts:27](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/rings/children.ts#L27)
+Defined in: [v2/rings/children.ts:27](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/rings/children.ts#L27)
 
 Context for the component to bind the children from, for deep binding.
 
