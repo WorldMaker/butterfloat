@@ -13,7 +13,7 @@ import {
   Component,
   JsxChildren,
 } from '../component.js'
-import { getNextElementBindId, Mat, registerPossibleStamp } from '../mat.js'
+import { getNextElementBindId, Mat } from '../mat.js'
 import {
   addChild,
   BuildableRing,
@@ -98,9 +98,10 @@ export function elementRunner(
           childrenBindMode = routeMap.routes.mode ?? 'append'
           for (const route of Object.values(routeMap.routes.routes)) {
             const [, component, bookProps] = route
-            mat[registerPossibleStamp](
+            mat.book.register(
               component,
               Array.isArray(bookProps) ? bookProps : [bookProps],
+              true,
             )
           }
         }
@@ -118,16 +119,17 @@ export function elementRunner(
           errorBindMode = routeMap.error.mode ?? 'append'
           for (const route of Object.values(routeMap.error.routes)) {
             const [, component, bookProps] = route
-            mat[registerPossibleStamp](
+            mat.book.register(
               component,
               Array.isArray(bookProps) ? bookProps : [bookProps],
+              true,
             )
           }
         }
         if (routeMap.complete) {
           boundarySubject ??= new Subject<void>()
           const component = routeMap.complete.component
-          mat[registerPossibleStamp](component)
+          mat.book.register(component, undefined, true)
           onComplete = boundarySubject.complete.bind(boundarySubject)
           completeBind = boundarySubject.asObservable().pipe(
             materialize(),
@@ -142,9 +144,10 @@ export function elementRunner(
           suspendBindMode = routeMap.suspend.mode ?? 'append'
           for (const route of Object.values(routeMap.suspend.routes)) {
             const [, component, bookProps] = route
-            mat[registerPossibleStamp](
+            mat.book.register(
               component,
               Array.isArray(bookProps) ? bookProps : [bookProps],
+              true,
             )
           }
         }

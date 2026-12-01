@@ -3,11 +3,11 @@ import type { Observable } from 'rxjs'
 import { ButterfloatAttributes, Component, JsxChildren } from './component.js'
 import * as JsxInternal from './jsx/internal.js'
 import { Ring } from './ring.js'
+import type { StampBook } from './stamp-book.js'
 
 export const matType = Symbol('matType')
 export const componentChildren = Symbol('componentChildren')
 export const getNextElementBindId = Symbol('getNextElementBindId')
-export const registerPossibleStamp = Symbol('registerPossibleStamp')
 
 /**
  * Handles an effect
@@ -21,7 +21,7 @@ export type EffectHandler = <T>(
  * Mat type
  * @internal
  */
-export type MatType = 'runner' | 'builder' | 'tester'
+export type MatType = 'runner' | 'builder' | 'tester' | 'inspector'
 
 /**
  * JSX function for a Butterfloat Component
@@ -61,17 +61,13 @@ export interface Mat<Events = unknown> {
    */
   [getNextElementBindId]: () => string
   /**
-   * @internal
-   * Register a possible stamp for a child component.
-   * @param component Component to register
-   * @param bookProps Optional JSON serializable "canonical" representations of this stamp when booked.
-   * @returns nothing
+   * Stamp book for the component tree.
    */
-  [registerPossibleStamp]: (component: Component, bookProps?: unknown[]) => void
+  readonly book: StampBook
   /**
    * Events that the component expects to bind.
    */
-  events: Events
+  readonly events: Events
   /**
    * Bind an effect.
    */

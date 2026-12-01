@@ -5,24 +5,19 @@ import {
   getNextElementBindId,
   type jsx,
   matType,
-  registerPossibleStamp,
 } from '../mat.js'
 import { ButterfloatAttributes, Component, JsxChildren } from '../component.js'
 import { Ring, describe as ringDescribe, ringType } from '../ring.js'
 import { NodeDescription } from './description.js'
 import { ringDescriber } from './rings/describe.js'
+import { StampBook } from '../stamp-book.js'
 
 export class TesterMat<Events, Props> implements jsx.Mat<Events> {
   [matType] = 'tester' as const;
   // Ring description shouldn't actually use this
-  [getNextElementBindId] = () => 'test-bind-id';
+  [getNextElementBindId] = () => 'test-bind-id'
   // Ring description shouldn't actually use this
-  [registerPossibleStamp] = (component: Component, bookProps?: unknown[]) => {
-    console.log('Registering possible stampable child component', {
-      component,
-      bookProps: bookProps,
-    })
-  }
+  book: StampBook = new StampBook('test')
 
   constructor(public readonly events: Events) {}
 
