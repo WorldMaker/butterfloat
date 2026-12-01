@@ -31,6 +31,7 @@ interface BookComponent {
  */
 export class StampBook {
   readonly #bookName: string
+  #runtime = false
   #componentsSeen = 0
   #registry = new Map<Component, BookComponent>()
   #weakRegistry = new WeakMap<Component, BookComponent>()
@@ -155,6 +156,19 @@ export class StampBook {
     bookProps?: unknown[],
     dynamicUsage?: boolean,
   ) {
+    if (this.#runtime) {
+      if (!this.#weakRegistry.has(component)) {
+        const id = `⚠️${this.#componentsSeen.toString(36)}.${component.name}`
+        this.#weakRegistry.set(component, {
+          id,
+          bookProps: [], // no late discovery of stamps or auto-registration of templates after runtime
+          dynamicUsage: true,
+          stamps: [],
+        })
+        this.#componentsSeen++
+      }
+      return
+    }
     if (this.#registry.has(component)) {
       if (bookProps && bookProps.length > 0) {
         const existing = this.#registry.get(component)
@@ -214,7 +228,8 @@ export class StampBook {
    * Register built content in the stamp book
    * @param item Built content
    */
-  registerContent(item: Element) {
+  registerContent(item: HTMLElement) {
+    item.dataset.bfBook = this.#bookName
     this.#content.push(item)
   }
 
@@ -234,7 +249,8 @@ export class StampBook {
     template: HTMLTemplateElement,
     options: StampOptions,
   ) {
-    const existing = this.#registry.get(component)
+    const existing =
+      this.#weakRegistry.get(component) ?? this.#registry.get(component)
     if (!existing) {
       throw new Error(`Component not registered: ${component.name}`)
     }
@@ -257,6 +273,7 @@ export class StampBook {
    * Cleanup runtime state, moving dynamic stamps to the weak registry
    */
   runtimeCleanup() {
+    this.#runtime = true
     this.#content = []
     for (const [component, bookComponent] of this.#registry.entries()) {
       bookComponent.stamps = bookComponent.stamps.filter(
