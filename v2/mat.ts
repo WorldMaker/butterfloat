@@ -155,6 +155,8 @@ export interface BuilderMat<Events = unknown> extends BaseMat<Events> {
 
 /**
  * Context provider for a Butterfloat Component
+ *
+ * @see {@link BaseMat}
  */
 export type Mat<Events = unknown> =
   | BuilderMat<Events>
