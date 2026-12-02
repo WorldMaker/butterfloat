@@ -1,25 +1,19 @@
 import { ok } from 'node:assert/strict'
 import { describe, it } from 'node:test'
 import { NEVER, concat, delayWhen, from, interval, map } from 'rxjs'
-import {
-  route,
-  stampWhen,
-  Children,
-  Comment,
-  Empty,
-  type jsx,
-} from '../../v2/index.js'
+import { route, stampWhen, Comment, Empty, type jsx } from '../../v2/index.js'
 import { describeRing } from '../../v2/testing/index.js'
 
 describe('v2 children documentation', () => {
   it('shows a simple list wrapper with children', () => {
-    function CoolList(_props: unknown, mat: jsx.Mat) {
-      const { jsx } = mat
+    function CoolList(
+      _props: unknown,
+      { jsx }: jsx.Mat,
+      ...children: jsx.Children
+    ) {
       return (
         <div className="cool-list-wrapper">
-          <ul className="cool-list">
-            <Children context={mat} />
-          </ul>
+          <ul className="cool-list">{children}</ul>
         </div>
       )
     }

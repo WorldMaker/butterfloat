@@ -10,7 +10,6 @@ import {
   type Ring,
   toBinds,
   inertRing,
-  canAttachChildren,
 } from '../ring.js'
 import { collectChildBinds } from './children.js'
 
@@ -81,4 +80,3 @@ export function Fragment(
 }
 const provider = Fragment as unknown as RingProvider
 provider[canProvideRing] = true
-provider[canAttachChildren] = true

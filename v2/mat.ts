@@ -172,7 +172,7 @@ export function isBuilder(mat: Mat): mat is BuilderMat {
  * Builder for JSX and TSX transformation.
  */
 export declare namespace jsx {
-  export { Mat }
+  export { Mat, JsxChildren as Children }
 
   /**
    * JSX typing internals

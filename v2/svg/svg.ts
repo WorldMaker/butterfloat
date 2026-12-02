@@ -2,7 +2,7 @@
 import type { JsxFunction, Mat, StampOptions } from '../mat.js'
 import * as JsxInternal from '../jsx/svg.js'
 import type { Ring } from '../ring.js'
-import type { Component } from '../component.js'
+import type { Component, JsxChildren } from '../component.js'
 
 /**
  * Options for simple SVG components.
@@ -46,7 +46,7 @@ export function svg<Props = unknown>(
  * Builder for JSX and TSX transformation.
  */
 export declare namespace jsx {
-  export { Mat }
+  export { Mat, JsxChildren as Children }
 
   /**
    * JSX typing internals

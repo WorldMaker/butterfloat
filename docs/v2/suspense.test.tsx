@@ -4,7 +4,6 @@ import { Observable, shareReplay, switchMap } from 'rxjs'
 import {
   stamp,
   suspend,
-  Children,
   type ObservableEvent,
   type jsx,
 } from '../../v2/index.js'
@@ -20,15 +19,14 @@ describe('v2 suspense documentation', () => {
       vm: LoadableVm
     }
 
-    function LoadViewModel({ vm }: LoadViewModelProps, mat: jsx.Mat) {
-      const { jsx } = mat
+    function LoadViewModel(
+      { vm }: LoadViewModelProps,
+      { jsx }: jsx.Mat,
+      ...children: jsx.Children
+    ) {
       vm.load()
       const suspendRoute = suspend(vm.loading).build()
-      return (
-        <div childrenBind={suspendRoute}>
-          <Children context={mat} />
-        </div>
-      )
+      return <div childrenBind={suspendRoute}>{children}</div>
     }
 
     ok(LoadViewModel)
@@ -50,17 +48,16 @@ describe('v2 suspense documentation', () => {
       </p>
     ))
 
-    function LoadViewModel({ vm }: LoadViewModelProps, mat: jsx.Mat) {
-      const { jsx } = mat
+    function LoadViewModel(
+      { vm }: LoadViewModelProps,
+      { jsx }: jsx.Mat,
+      ...children: jsx.Children
+    ) {
       vm.load()
       const suspendRoute = suspend(vm.loading, 'swap')
         .whenSuspended((_suspended) => ({}), LoadingView)
         .build()
-      return (
-        <div childrenBind={suspendRoute}>
-          <Children context={mat} />
-        </div>
-      )
+      return <div childrenBind={suspendRoute}>{children}</div>
     }
 
     ok(LoadViewModel)

@@ -19,7 +19,6 @@ export {
   type BuildableRing,
   type DescribableRing,
 } from './ring.js'
-export { Children, type ChildrenProperties } from './rings/children.js'
 export { Comment, type CommentProperties } from './rings/comment.js'
 export { Empty } from './rings/empty.js'
 export { Fragment } from './rings/fragment.js'

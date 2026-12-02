@@ -8,7 +8,6 @@ import {
   DescribableRing,
   describe,
   isRingProvider,
-  isRingProviderWithChildren,
   Ring,
   ringType,
 } from '../../ring.js'
@@ -62,12 +61,9 @@ export function ringDescriber<Events, Props>(
     }
   }
   if (typeof element === 'function') {
-    // immediately flatten fragments or children or statics
-    if (isRingProviderWithChildren(element)) {
+    // immediately flatten fragments or statics
+    if (isRingProvider(element)) {
       const ring = element(attributes ?? {}, mat, ...children)
-      return ring as DescribableRing
-    } else if (isRingProvider(element)) {
-      const ring = element(attributes ?? {}, mat)
       return ring as DescribableRing
     }
 
