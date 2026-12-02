@@ -31,6 +31,9 @@ export {
   type StampOptions,
   type BaseMat,
   type BuilderMat,
+  type InspectorMat,
+  type TesterMat,
+  type RunnerMat,
   type Mat,
 } from './mat.js'
 export { type IfEquals, type WritableKeys } from './meta-types.js'

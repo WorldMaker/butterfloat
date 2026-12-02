@@ -109,23 +109,53 @@ export interface BaseMat<Events = unknown> {
   ) => void
 }
 
+/**
+ * Runner Mat for a Butterfloat Component
+ */
 export interface RunnerMat<Events = unknown> extends BaseMat<Events> {
+  /**
+   * @internal
+   */
   [matType]: 'runner'
 }
 
+/**
+ * Tester Mat for a Butterfloat Component
+ */
 export interface TesterMat<Events = unknown> extends BaseMat<Events> {
+  /**
+   * @internal
+   */
   [matType]: 'tester'
 }
 
+/**
+ * Inspector Mat for a Butterfloat Component
+ */
 export interface InspectorMat<Events = unknown> extends BaseMat<Events> {
+  /**
+   * @internal
+   */
   [matType]: 'inspector'
 }
 
+/**
+ * Builder Mat for a Butterfloat Component
+ */
 export interface BuilderMat<Events = unknown> extends BaseMat<Events> {
+  /**
+   * @internal
+   */
   [matType]: 'builder'
+  /**
+   * Document for the current build
+   */
   readonly document: Document
 }
 
+/**
+ * Context provider for a Butterfloat Component
+ */
 export type Mat<Events = unknown> =
   | BuilderMat<Events>
   | InspectorMat<Events>
