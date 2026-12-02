@@ -14,7 +14,7 @@ tags:
 
 # Interface: StaticProperties
 
-Defined in: [jsx.ts:209](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/jsx.ts#L209)
+Defined in: [jsx.ts:209](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L209)
 
 Properties supported by the `<Static>` pseudo-component
 
@@ -24,6 +24,6 @@ Properties supported by the `<Static>` pseudo-component
 
 > **element**: `Element`
 
-Defined in: [jsx.ts:213](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/jsx.ts#L213)
+Defined in: [jsx.ts:213](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L213)
 
 A static element to attach to the DOM tree.

@@ -16,6 +16,6 @@ tags:
 
 > **ButterfloatElementEvents** = [`HtmlEvents`](HtmlEvents.md) & [`ButterfloatEvents`](../../../../../../interfaces/ButterfloatEvents.md) & [`DefaultEvents`](../../../../../../type-aliases/DefaultEvents.md)
 
-Defined in: [jsx.ts:106](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/jsx.ts#L106)
+Defined in: [jsx.ts:106](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L106)
 
 All Butterfloat bindable events of an element

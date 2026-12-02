@@ -14,7 +14,7 @@ tags:
 
 # Interface: ChildrenDescription
 
-Defined in: [component.ts:263](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L263)
+Defined in: [component.ts:263](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L263)
 
 Description of the `<Children>` pseudo-component
 
@@ -24,7 +24,7 @@ Description of the `<Children>` pseudo-component
 
 > `optional` **context?**: [`ComponentContext`](ComponentContext.md)\<`unknown`\>
 
-Defined in: [component.ts:265](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L265)
+Defined in: [component.ts:265](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L265)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [component.ts:265](https://github.com/WorldMaker/butterfloat/blob/71
 
 > **type**: `"children"`
 
-Defined in: [component.ts:264](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L264)
+Defined in: [component.ts:264](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L264)

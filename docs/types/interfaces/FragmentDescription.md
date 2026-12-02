@@ -14,7 +14,7 @@ tags:
 
 # Interface: FragmentDescription
 
-Defined in: [component.ts:255](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L255)
+Defined in: [component.ts:255](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L255)
 
 Description of a Fragment (the `<Fragment>` pseudo-component which powers `<></>` fragment notation)
 
@@ -28,7 +28,7 @@ Description of a Fragment (the `<Fragment>` pseudo-component which powers `<></>
 
 > **attributes**: [`Attributes`](../type-aliases/Attributes.md)
 
-Defined in: [component.ts:257](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L257)
+Defined in: [component.ts:257](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L257)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [component.ts:257](https://github.com/WorldMaker/butterfloat/blob/71
 
 > **children**: [`JsxChildren`](../type-aliases/JsxChildren.md)
 
-Defined in: [component.ts:206](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L206)
+Defined in: [component.ts:206](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L206)
 
 #### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [component.ts:206](https://github.com/WorldMaker/butterfloat/blob/71
 
 > `optional` **childrenBind?**: [`ChildrenBind`](../type-aliases/ChildrenBind.md)
 
-Defined in: [component.ts:207](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L207)
+Defined in: [component.ts:207](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L207)
 
 #### Inherited from
 
@@ -60,7 +60,7 @@ Defined in: [component.ts:207](https://github.com/WorldMaker/butterfloat/blob/71
 
 > `optional` **childrenBindMode?**: [`ChildrenBindMode`](../type-aliases/ChildrenBindMode.md)
 
-Defined in: [component.ts:208](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L208)
+Defined in: [component.ts:208](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L208)
 
 #### Inherited from
 
@@ -72,4 +72,4 @@ Defined in: [component.ts:208](https://github.com/WorldMaker/butterfloat/blob/71
 
 > **type**: `"fragment"`
 
-Defined in: [component.ts:256](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L256)
+Defined in: [component.ts:256](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L256)

@@ -16,6 +16,6 @@ tags:
 
 > **ChildrenBindMode** = `"append"` \| `"prepend"` \| `"replace"`
 
-Defined in: [component.ts:66](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L66)
+Defined in: [component.ts:66](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L66)
 
 The mode to bind new children to a container

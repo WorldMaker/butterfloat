@@ -16,7 +16,7 @@ tags:
 
 > **Static**(`props`): [`NodeDescription`](../type-aliases/NodeDescription.md)
 
-Defined in: [jsx.ts:222](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/jsx.ts#L222)
+Defined in: [jsx.ts:222](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L222)
 
 Attach a static DOM element
 

@@ -16,7 +16,7 @@ tags:
 
 > **runOnlyStamps**(`container`, `component`, `stamps`, `options?`, `placeholder?`, `document?`): `Subscription`
 
-Defined in: [runtime-only-stamps.ts:19](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/runtime-only-stamps.ts#L19)
+Defined in: [runtime-only-stamps.ts:19](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/runtime-only-stamps.ts#L19)
 
 **`Experimental`**
 

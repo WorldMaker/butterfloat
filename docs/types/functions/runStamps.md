@@ -16,7 +16,7 @@ tags:
 
 > **runStamps**(`container`, `component`, `stamps`, `options?`, `placeholder?`, `document?`): `Subscription`
 
-Defined in: [runtime-stamps.ts:17](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/runtime-stamps.ts#L17)
+Defined in: [runtime-stamps.ts:17](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/runtime-stamps.ts#L17)
 
 Run a Butterfloat component with Stamps
 

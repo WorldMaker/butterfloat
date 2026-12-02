@@ -14,16 +14,13 @@ tags:
 
 # ~~Interface: DeprecatedChildrenBindable~~
 
-Defined in: [component.ts:88](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L88)
+Defined in: [component.ts:88](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L88)
 
 A JSX node that may produce child Components
 
 ## Deprecated
 
 Only Elements support children binding in v2
-
-## See
-
 https://worldmaker.net/butterfloat/guides/migration-2/
 
 ## Properties
@@ -32,16 +29,13 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > `optional` **childrenBind?**: [`ChildrenBind`](../type-aliases/ChildrenBind.md)
 
-Defined in: [component.ts:94](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L94)
+Defined in: [component.ts:94](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L94)
 
 Bind children as they are observed.
 
 #### Deprecated
 
 Only Elements support children binding in v2
-
-#### See
-
 https://worldmaker.net/butterfloat/guides/migration-2/
 
 ***
@@ -50,14 +44,11 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > `optional` **childrenBindMode?**: [`ChildrenBindMode`](../type-aliases/ChildrenBindMode.md)
 
-Defined in: [component.ts:100](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L100)
+Defined in: [component.ts:100](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L100)
 
 Mode in which to bind children. Defaults to 'append'.
 
 #### Deprecated
 
 Only Elements support children binding in v2
-
-#### See
-
 https://worldmaker.net/butterfloat/guides/migration-2/

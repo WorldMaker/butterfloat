@@ -16,7 +16,7 @@ tags:
 
 > **buildStamp**(`description`, `document?`): `HTMLTemplateElement`
 
-Defined in: [stamp-builder.ts:11](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/stamp-builder.ts#L11)
+Defined in: [stamp-builder.ts:11](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/stamp-builder.ts#L11)
 
 Build a Stamp of the static DOM parts from the tree produced by a Component
 
