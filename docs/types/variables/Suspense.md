@@ -16,7 +16,7 @@ tags:
 
 > `const` **Suspense**: [`ContextComponent`](../type-aliases/ContextComponent.md)\<[`SuspenseProps`](../interfaces/SuspenseProps.md)\>
 
-Defined in: [suspense.ts:30](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/suspense.ts#L30)
+Defined in: [suspense.ts:30](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/suspense.ts#L30)
 
 Suspend the bindings in children when a observable flag has been raised.
 

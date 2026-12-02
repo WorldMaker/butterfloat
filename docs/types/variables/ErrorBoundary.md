@@ -16,7 +16,7 @@ tags:
 
 > `const` **ErrorBoundary**: [`ContextComponent`](../type-aliases/ContextComponent.md)\<[`ErrorBoundaryProps`](../interfaces/ErrorBoundaryProps.md)\>
 
-Defined in: [error-boundary.ts:52](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/error-boundary.ts#L52)
+Defined in: [error-boundary.ts:52](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/error-boundary.ts#L52)
 
 Present an error view when errors occur below this in the tree.
 

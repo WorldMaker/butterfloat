@@ -16,6 +16,6 @@ tags:
 
 > **Component** = [`ContextComponent`](ContextComponent.md) \| [`SimpleComponent`](SimpleComponent.md)
 
-Defined in: [component.ts:41](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L41)
+Defined in: [component.ts:41](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L41)
 
 A Butterfloat Component

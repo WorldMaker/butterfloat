@@ -14,7 +14,7 @@ tags:
 
 # Interface: EmptyDescription
 
-Defined in: [component.ts:258](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L258)
+Defined in: [component.ts:279](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L279)
 
 Description of the `<Empty>` pseudo-component
 
@@ -24,4 +24,4 @@ Description of the `<Empty>` pseudo-component
 
 > **type**: `"empty"`
 
-Defined in: [component.ts:259](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L259)
+Defined in: [component.ts:280](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L280)

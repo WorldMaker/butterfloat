@@ -16,7 +16,7 @@ tags:
 
 > **run**(`container`, `component`, `options?`, `placeholder?`, `document?`): `Subscription`
 
-Defined in: [runtime.ts:16](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/runtime.ts#L16)
+Defined in: [runtime.ts:16](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/runtime.ts#L16)
 
 Run a Butterfloat component
 

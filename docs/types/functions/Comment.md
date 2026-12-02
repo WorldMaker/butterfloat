@@ -16,7 +16,7 @@ tags:
 
 > **Comment**(`props`): [`NodeDescription`](../type-aliases/NodeDescription.md)
 
-Defined in: [jsx.ts:244](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/jsx.ts#L244)
+Defined in: [jsx.ts:245](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/jsx.ts#L245)
 
 Attach a comment to the DOM tree
 

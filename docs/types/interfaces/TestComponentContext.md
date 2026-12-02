@@ -14,7 +14,7 @@ tags:
 
 # Interface: TestComponentContext\<Events\>
 
-Defined in: [component.ts:285](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L285)
+Defined in: [component.ts:306](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L306)
 
 A Component Context for Testing purposes
 
@@ -30,7 +30,7 @@ A Component Context for Testing purposes
 
 > **context**: [`ComponentContext`](ComponentContext.md)\<`Events`\>
 
-Defined in: [component.ts:286](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L286)
+Defined in: [component.ts:307](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L307)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [component.ts:286](https://github.com/WorldMaker/butterfloat/blob/b0
 
 > **effects**: \[`Observable`\<`unknown`\>, (`item`) => `void`\][]
 
-Defined in: [component.ts:289](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L289)
+Defined in: [component.ts:310](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L310)
 
 ***
 
@@ -46,4 +46,4 @@ Defined in: [component.ts:289](https://github.com/WorldMaker/butterfloat/blob/b0
 
 > **immediateEffects**: \[`Observable`\<`unknown`\>, (`item`) => `void`\][]
 
-Defined in: [component.ts:291](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L291)
+Defined in: [component.ts:312](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L312)

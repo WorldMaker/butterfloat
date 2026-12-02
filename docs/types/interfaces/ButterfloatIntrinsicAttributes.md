@@ -14,7 +14,7 @@ tags:
 
 # Interface: ButterfloatIntrinsicAttributes\<Bind, Events, Style\>
 
-Defined in: [component.ts:126](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L126)
+Defined in: [component.ts:147](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L147)
 
 JSX attributes for "intrinics" (elements) supported by Butterfloat
 
@@ -46,7 +46,7 @@ JSX attributes for "intrinics" (elements) supported by Butterfloat
 
 > `optional` **bind?**: `Bind` & [`DelayBind`](DelayBind.md)
 
-Defined in: [component.ts:136](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L136)
+Defined in: [component.ts:157](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L157)
 
 Bind an observable to an DOM property.
 
@@ -58,7 +58,7 @@ May use an non-immediate scheduler. Obvious exception: all "value" bindings are 
 
 > `optional` **childrenBind?**: [`ChildrenBind`](../type-aliases/ChildrenBind.md)
 
-Defined in: [component.ts:75](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L75)
+Defined in: [component.ts:75](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L75)
 
 Bind children as they are observed.
 
@@ -72,7 +72,7 @@ Bind children as they are observed.
 
 > `optional` **childrenBindMode?**: [`ChildrenBindMode`](../type-aliases/ChildrenBindMode.md)
 
-Defined in: [component.ts:79](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L79)
+Defined in: [component.ts:79](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L79)
 
 Mode in which to bind children. Defaults to 'append'.
 
@@ -86,7 +86,7 @@ Mode in which to bind children. Defaults to 'append'.
 
 > `optional` **classBind?**: [`ClassBind`](../type-aliases/ClassBind.md)
 
-Defined in: [component.ts:160](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L160)
+Defined in: [component.ts:181](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L181)
 
 Bind a boolean observable to the appearance of a class in classList.
 
@@ -96,7 +96,7 @@ Bind a boolean observable to the appearance of a class in classList.
 
 > `optional` **events?**: `Events`
 
-Defined in: [component.ts:146](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L146)
+Defined in: [component.ts:167](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L167)
 
 Bind an event observable to a DOM event.
 
@@ -106,7 +106,7 @@ Bind an event observable to a DOM event.
 
 > `optional` **immediateBind?**: `Bind`
 
-Defined in: [component.ts:142](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L142)
+Defined in: [component.ts:163](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L163)
 
 Immediately bind an observable to a DOM property
 
@@ -121,7 +121,7 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > `optional` **immediateClassBind?**: [`ClassBind`](../type-aliases/ClassBind.md)
 
-Defined in: [component.ts:166](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L166)
+Defined in: [component.ts:187](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L187)
 
 Immediately bind a boolean observable to the appearance of a class in classList.
 
@@ -136,7 +136,7 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > `optional` **immediateStyleBind?**: `Style`
 
-Defined in: [component.ts:156](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L156)
+Defined in: [component.ts:177](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L177)
 
 Immediately bind an observable to a style property.
 
@@ -151,6 +151,6 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > `optional` **styleBind?**: `Style`
 
-Defined in: [component.ts:150](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L150)
+Defined in: [component.ts:171](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/component.ts#L171)
 
 Bind an observable to a style property.

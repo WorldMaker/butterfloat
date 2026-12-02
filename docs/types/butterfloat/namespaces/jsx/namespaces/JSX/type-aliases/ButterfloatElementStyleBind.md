@@ -16,6 +16,6 @@ tags:
 
 > **ButterfloatElementStyleBind** = [`HtmlElementStyleBind`](HtmlElementStyleBind.md) & [`DefaultStyleBind`](../../../../../../type-aliases/DefaultStyleBind.md)
 
-Defined in: [jsx.ts:121](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/jsx.ts#L121)
+Defined in: [jsx.ts:122](https://github.com/WorldMaker/butterfloat/blob/71e7736c10e4633641497e27450d2fb5219b1575/jsx.ts#L122)
 
 All Butterfloat bindable CSS styles
