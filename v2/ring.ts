@@ -78,8 +78,8 @@ export interface RunnableRing {
 export interface BuildableRing {
   [ringType]: 'buildable'
   [toBinds](): Record<string, ElementBindDescription> | null
-  [toElement](document: Document): Element
-  [addChild](container: Element | DocumentFragment, document: Document): void
+  [toElement](): Element
+  [addChild](container: Element | DocumentFragment): void
 }
 
 /**

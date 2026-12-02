@@ -1,8 +1,13 @@
-import { getNextElementBindId, JsxFunction, matType } from '../mat.js'
+import {
+  type InspectorMat,
+  getNextElementBindId,
+  JsxFunction,
+  matType,
+} from '../mat.js'
 import { jsx } from '../jsx/inert.js'
 import { StampBook } from '../stamp-book.js'
 
-export class StampInspectorMat implements jsx.Mat {
+export class StampInspectorMat implements InspectorMat {
   [matType] = 'inspector' as const;
   [getNextElementBindId] = () => 'inspector-bind-id'
   bindEffect = () => {}

@@ -29,6 +29,8 @@ export {
   type EffectHandler,
   type JsxFunction,
   type StampOptions,
+  type BaseMat,
+  type BuilderMat,
   type Mat,
 } from './mat.js'
 export { type IfEquals, type WritableKeys } from './meta-types.js'

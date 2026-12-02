@@ -18,12 +18,6 @@ export type EffectHandler = <T>(
 ) => void
 
 /**
- * Mat type
- * @internal
- */
-export type MatType = 'runner' | 'builder' | 'tester' | 'inspector'
-
-/**
  * JSX function for a Butterfloat Component
  */
 export type JsxFunction = (
@@ -45,11 +39,7 @@ export interface StampOptions {
 /**
  * Context provider for a Butterfloat Component
  */
-export interface Mat<Events = unknown> {
-  /**
-   * @internal
-   */
-  [matType]: MatType
+export interface BaseMat<Events = unknown> {
   /**
    * @internal
    */
@@ -117,6 +107,33 @@ export interface Mat<Events = unknown> {
     bookProps?: Props,
     options?: StampOptions,
   ) => void
+}
+
+export interface RunnerMat<Events = unknown> extends BaseMat<Events> {
+  [matType]: 'runner'
+}
+
+export interface TesterMat<Events = unknown> extends BaseMat<Events> {
+  [matType]: 'tester'
+}
+
+export interface InspectorMat<Events = unknown> extends BaseMat<Events> {
+  [matType]: 'inspector'
+}
+
+export interface BuilderMat<Events = unknown> extends BaseMat<Events> {
+  [matType]: 'builder'
+  readonly document: Document
+}
+
+export type Mat<Events = unknown> =
+  | BuilderMat<Events>
+  | InspectorMat<Events>
+  | TesterMat<Events>
+  | RunnerMat<Events>
+
+export function isBuilder(mat: Mat): mat is BuilderMat {
+  return mat[matType] === 'builder'
 }
 
 /**

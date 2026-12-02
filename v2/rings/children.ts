@@ -66,11 +66,12 @@ export function Children(props: ChildrenProperties, mat: jsx.Mat): Ring {
           context,
         }),
       }
-    case 'builder':
+    case 'builder': {
+      const { document } = mat
       return {
         [ringType]: 'buildable',
         [toBinds]: () => collectChildBinds((context ?? mat)[componentChildren]),
-        [addChild]: (container, document) => {
+        [addChild]: (container) => {
           const children = (context ?? mat)[componentChildren]
           if (!children) {
             console.warn('No children found to attach')
@@ -85,10 +86,10 @@ export function Children(props: ChildrenProperties, mat: jsx.Mat): Ring {
               console.warn('Child is not buildable', child)
               continue
             }
-            child[addChild](container, document)
+            child[addChild](container)
           }
         },
-        [toElement]: (document) => {
+        [toElement]: () => {
           const childrenEle = document.createElement('bf-children')
           const children = (context ?? mat)[componentChildren]
           if (!children) {
@@ -104,11 +105,12 @@ export function Children(props: ChildrenProperties, mat: jsx.Mat): Ring {
               console.warn('Child is not buildable', child)
               continue
             }
-            child[addChild](childrenEle, document)
+            child[addChild](childrenEle)
           }
           return childrenEle
         },
       }
+    }
     case 'runner':
       return {
         [ringType]: 'runnable',

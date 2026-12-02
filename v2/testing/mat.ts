@@ -3,7 +3,7 @@ import {
   JsxFunction,
   StampOptions,
   getNextElementBindId,
-  type jsx,
+  TesterMat as ITesterMat,
   matType,
 } from '../mat.js'
 import { ButterfloatAttributes, Component, JsxChildren } from '../component.js'
@@ -12,7 +12,7 @@ import { NodeDescription } from './description.js'
 import { ringDescriber } from './rings/describe.js'
 import { StampBook } from '../stamp-book.js'
 
-export class TesterMat<Events, Props> implements jsx.Mat<Events> {
+export class TesterMat<Events, Props> implements ITesterMat<Events> {
   [matType] = 'tester' as const;
   // Ring description shouldn't actually use this
   [getNextElementBindId] = () => 'test-bind-id'

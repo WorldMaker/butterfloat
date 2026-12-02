@@ -28,7 +28,7 @@ function addChildren(
       console.warn('Fragment child is not buildable, skipping', child)
       continue
     }
-    child[addChild](container, document)
+    child[addChild](container)
   }
 }
 
@@ -57,18 +57,19 @@ export function Fragment(
           ),
         }),
       }
-    case 'builder':
+    case 'builder': {
+      const { document } = mat
       return {
         [ringType]: 'buildable',
         [toBinds]: () => collectChildBinds(children),
-        [addChild]: (container, document) =>
-          addChildren(container, document, children),
-        [toElement]: (document) => {
+        [addChild]: (container) => addChildren(container, document, children),
+        [toElement]: () => {
           const fragmentEle = document.createElement('bf-fragment')
           addChildren(fragmentEle, document, children)
           return fragmentEle
         },
       }
+    }
     case 'runner':
       return {
         [ringType]: 'runnable',

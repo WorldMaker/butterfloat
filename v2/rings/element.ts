@@ -13,7 +13,7 @@ import {
   Component,
   JsxChildren,
 } from '../component.js'
-import { getNextElementBindId, Mat } from '../mat.js'
+import { getNextElementBindId, isBuilder, Mat } from '../mat.js'
 import {
   addChild,
   BuildableRing,
@@ -203,11 +203,16 @@ export function elementRunner(
 
 export function elementBuilder(
   mat: Mat,
-  document: Document,
   elementName: string,
   attributes: ButterfloatIntrinsicAttributes | null,
   ...children: JsxChildren
 ): BuildableRing {
+  if (!isBuilder(mat)) {
+    throw new Error('elementBuilder can only be used with a BuilderMat')
+  }
+  
+  const { document } = mat
+
   const runner = elementRunner(mat, elementName, attributes, ...children)
   const bindId = runner[elementBindId]
 
@@ -281,7 +286,7 @@ export function elementBuilder(
     if (typeof child === 'string') {
       element.appendChild(document.createTextNode(child))
     } else if (child[ringType] === 'buildable') {
-      child[addChild](element, document)
+      child[addChild](element)
     }
   }
 
