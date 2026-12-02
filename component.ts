@@ -80,6 +80,27 @@ export interface ChildrenBindable {
 }
 
 /**
+ * A JSX node that may produce child Components
+ *
+ * @deprecated Only Elements support children binding in v2
+ * @see https://worldmaker.net/butterfloat/guides/migration-2/
+ */
+export interface DeprecatedChildrenBindable {
+  /**
+   * Bind children as they are observed.
+   * @deprecated Only Elements support children binding in v2
+   * @see https://worldmaker.net/butterfloat/guides/migration-2/
+   */
+  childrenBind?: ChildrenBind
+  /**
+   * Mode in which to bind children. Defaults to 'append'.
+   * @deprecated Only Elements support children binding in v2
+   * @see https://worldmaker.net/butterfloat/guides/migration-2/
+   */
+  childrenBindMode?: ChildrenBindMode
+}
+
+/**
  * Butterfloat Attributes
  */
 export type ButterfloatAttributes = HtmlAttributes & ChildrenBindable

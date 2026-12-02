@@ -10,6 +10,7 @@ import type {
   NodeDescription,
   DefaultBind,
   DefaultStyleBind,
+  DeprecatedChildrenBindable,
 } from './component.js'
 import type {
   ButterfloatEvents,
@@ -150,7 +151,7 @@ declare namespace JSXInternal {
   /**
    * JSX "intrinsic" attributes (additional attributes on JSX "intrinsics")
    */
-  export type IntrinsicAttributes = ChildrenBindable
+  export type IntrinsicAttributes = DeprecatedChildrenBindable
 }
 
 /**
