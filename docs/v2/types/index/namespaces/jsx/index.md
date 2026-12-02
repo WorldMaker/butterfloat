@@ -24,4 +24,4 @@ Builder for JSX and TSX transformation.
 
 ### Mat
 
-Re-exports [Mat](../../interfaces/Mat.md)
+Re-exports [Mat](../../type-aliases/Mat.md)

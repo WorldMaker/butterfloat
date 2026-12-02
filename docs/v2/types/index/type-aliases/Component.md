@@ -16,7 +16,7 @@ tags:
 
 > **Component**\<`Props`, `Events`\> = (`props`, `mat`) => [`Ring`](Ring.md)
 
-Defined in: [v2/component.ts:13](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/component.ts#L13)
+Defined in: [v2/component.ts:13](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/component.ts#L13)
 
 A Butterfloat Component provided properties and additional context-sensitive tools
 
@@ -38,7 +38,7 @@ A Butterfloat Component provided properties and additional context-sensitive too
 
 ### mat
 
-[`Mat`](../interfaces/Mat.md)\<`Events`\>
+[`Mat`](Mat.md)\<`Events`\>
 
 ## Returns
 

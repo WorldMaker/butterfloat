@@ -14,7 +14,7 @@ tags:
 
 # Interface: Routes\<Inputs\>
 
-Defined in: [v2/route.ts:36](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/route.ts#L36)
+Defined in: [v2/route.ts:36](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L36)
 
 Routes
 
@@ -32,7 +32,7 @@ A set of routes that can be used to bind a component's children to an observable
 
 > `optional` **fixed?**: `boolean`
 
-Defined in: [v2/route.ts:40](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/route.ts#L40)
+Defined in: [v2/route.ts:40](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L40)
 
 Whether any of the routes are fixed.
 
@@ -42,7 +42,7 @@ Whether any of the routes are fixed.
 
 > **input**: `Observable`\<`Inputs`\>
 
-Defined in: [v2/route.ts:44](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/route.ts#L44)
+Defined in: [v2/route.ts:44](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L44)
 
 Observable that produces inputs to route to child components
 
@@ -52,7 +52,7 @@ Observable that produces inputs to route to child components
 
 > **mode**: `"replace"` \| `"append"` \| `"prepend"`
 
-Defined in: [v2/route.ts:48](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/route.ts#L48)
+Defined in: [v2/route.ts:48](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L48)
 
 The mode to bind the child components to the parent component's children.
 
@@ -62,6 +62,6 @@ The mode to bind the child components to the parent component's children.
 
 > **routes**: [`Route`](../type-aliases/Route.md)\<`Inputs`, `any`\>[]
 
-Defined in: [v2/route.ts:52](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/route.ts#L52)
+Defined in: [v2/route.ts:52](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L52)
 
 The routes for handling the inputs.

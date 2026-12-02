@@ -14,7 +14,7 @@ tags:
 
 # Class: StampBook
 
-Defined in: [v2/stamp-book.ts:32](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L32)
+Defined in: [v2/stamp-book.ts:32](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L32)
 
 A book of stamps (templates)
 
@@ -24,7 +24,7 @@ A book of stamps (templates)
 
 > **new StampBook**(`bookName`): `StampBook`
 
-Defined in: [v2/stamp-book.ts:47](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L47)
+Defined in: [v2/stamp-book.ts:48](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L48)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [v2/stamp-book.ts:47](https://github.com/WorldMaker/butterfloat/blob
 
 > **get** **content**(): `Element`[]
 
-Defined in: [v2/stamp-book.ts:43](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L43)
+Defined in: [v2/stamp-book.ts:44](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L44)
 
 Main content of the book
 
@@ -58,7 +58,7 @@ Main content of the book
 
 > **getStamp**(`component`, `props`): `HTMLTemplateElement` \| `undefined`
 
-Defined in: [v2/stamp-book.ts:279](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L279)
+Defined in: [v2/stamp-book.ts:296](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L296)
 
 Get a specific stamp
 
@@ -88,7 +88,7 @@ Template
 
 > **html**(`document`): `DocumentFragment`
 
-Defined in: [v2/stamp-book.ts:76](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L76)
+Defined in: [v2/stamp-book.ts:77](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L77)
 
 Main content and all dynamic templates
 
@@ -115,7 +115,7 @@ Document fragment
 
 > **load**(`document`): `void`
 
-Defined in: [v2/stamp-book.ts:126](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L126)
+Defined in: [v2/stamp-book.ts:127](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L127)
 
 Load stamps from a document
 
@@ -137,7 +137,7 @@ Document
 
 > **register**(`component`, `bookProps?`, `dynamicUsage?`): `void`
 
-Defined in: [v2/stamp-book.ts:153](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L153)
+Defined in: [v2/stamp-book.ts:154](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L154)
 
 Register a component that may have or need stamps in this book
 
@@ -171,7 +171,7 @@ Indicates if the stamps are used dynamically
 
 > **registerContent**(`item`): `void`
 
-Defined in: [v2/stamp-book.ts:217](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L217)
+Defined in: [v2/stamp-book.ts:231](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L231)
 
 Register built content in the stamp book
 
@@ -179,7 +179,7 @@ Register built content in the stamp book
 
 ##### item
 
-`Element`
+`HTMLElement`
 
 Built content
 
@@ -193,7 +193,7 @@ Built content
 
 > **registerStamp**\<`Props`\>(`component`, `condition`, `bookProps`, `template`, `options`): `void`
 
-Defined in: [v2/stamp-book.ts:230](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L230)
+Defined in: [v2/stamp-book.ts:245](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L245)
 
 Register a stamp for a component in the stamp book
 
@@ -245,7 +245,7 @@ Stamp options
 
 > **runtimeCleanup**(): `void`
 
-Defined in: [v2/stamp-book.ts:259](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L259)
+Defined in: [v2/stamp-book.ts:275](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L275)
 
 Cleanup runtime state, moving dynamic stamps to the weak registry
 
@@ -259,7 +259,7 @@ Cleanup runtime state, moving dynamic stamps to the weak registry
 
 > **templates**(): `IteratorObject`\<`HTMLTemplateElement`, `undefined`, `unknown`\>
 
-Defined in: [v2/stamp-book.ts:58](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L58)
+Defined in: [v2/stamp-book.ts:59](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L59)
 
 Templates registered for dynamic stamps in the book
 
@@ -278,7 +278,7 @@ Templates
 
 > **unstamped**(): `IteratorObject`\<\{ `bookProps`: `unknown`[] \| `undefined`; `component`: [`Component`](../type-aliases/Component.md); `empty`: `boolean` \| `undefined`; \}, `undefined`, `unknown`\>
 
-Defined in: [v2/stamp-book.ts:96](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/stamp-book.ts#L96)
+Defined in: [v2/stamp-book.ts:97](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp-book.ts#L97)
 
 Components that need stamps
 

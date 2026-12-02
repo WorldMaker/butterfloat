@@ -16,6 +16,6 @@ tags:
 
 > **SvgElements** = `{ [Property in keyof SVGElementTagNameMap]: ButterfloatElementAttributes<SVGElementTagNameMap[Property]> }`
 
-Defined in: [v2/jsx/svg.ts:112](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/jsx/svg.ts#L112)
+Defined in: [v2/jsx/svg.ts:112](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/jsx/svg.ts#L112)
 
 Available SVG Elements

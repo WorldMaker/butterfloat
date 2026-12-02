@@ -16,7 +16,7 @@ tags:
 
 > **Fragment**(`_`, `mat`, ...`children`): [`Ring`](../type-aliases/Ring.md)
 
-Defined in: [v2/rings/fragment.ts:40](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/rings/fragment.ts#L40)
+Defined in: [v2/rings/fragment.ts:40](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/rings/fragment.ts#L40)
 
 Attach a fragment to the DOM tree
 
@@ -28,7 +28,7 @@ Attach a fragment to the DOM tree
 
 ### mat
 
-[`Mat`](../interfaces/Mat.md)
+[`Mat`](../type-aliases/Mat.md)
 
 ### children
 

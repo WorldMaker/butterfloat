@@ -14,7 +14,7 @@ tags:
 
 # Interface: SvgOptions
 
-Defined in: [v2/svg/svg.ts:10](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/svg/svg.ts#L10)
+Defined in: [v2/svg/svg.ts:10](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/svg/svg.ts#L10)
 
 Options for simple SVG components.
 
@@ -28,7 +28,7 @@ Options for simple SVG components.
 
 > `optional` **notStamp?**: `boolean`
 
-Defined in: [v2/svg/svg.ts:14](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/svg/svg.ts#L14)
+Defined in: [v2/svg/svg.ts:14](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/svg/svg.ts#L14)
 
 The SVG does not qualify for stamp reuse
 
@@ -38,7 +38,7 @@ The SVG does not qualify for stamp reuse
 
 > `optional` **unfixed?**: `boolean`
 
-Defined in: [v2/mat.ts:42](https://github.com/WorldMaker/butterfloat/blob/429ad445c6ae26bcdd8c97e24b11dd5305a6d6f5/v2/mat.ts#L42)
+Defined in: [v2/mat.ts:36](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/mat.ts#L36)
 
 If true, the stamp is not considered for fixed bindings.
 
