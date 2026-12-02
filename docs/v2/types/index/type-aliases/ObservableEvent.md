@@ -16,7 +16,7 @@ tags:
 
 > **ObservableEvent**\<`T`\> = `Observable`\<`T`\> & `object`
 
-Defined in: [events.ts:8](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/events.ts#L8)
+Defined in: [events.ts:8](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/events.ts#L8)
 
 An Observable intended for binding to a DOM event
 

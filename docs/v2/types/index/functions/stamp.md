@@ -16,7 +16,7 @@ tags:
 
 > **stamp**\<`Props`\>(`component`, `options?`): [`Component`](../type-aliases/Component.md)\<`Props`, `unknown`\>
 
-Defined in: [v2/stamp.ts:10](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/stamp.ts#L10)
+Defined in: [v2/stamp.ts:10](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/stamp.ts#L10)
 
 Creates a simple, stable component.
 

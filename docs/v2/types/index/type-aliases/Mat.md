@@ -16,7 +16,7 @@ tags:
 
 > **Mat**\<`Events`\> = [`BuilderMat`](../interfaces/BuilderMat.md)\<`Events`\> \| [`InspectorMat`](../interfaces/InspectorMat.md)\<`Events`\> \| [`TesterMat`](../interfaces/TesterMat.md)\<`Events`\> \| [`RunnerMat`](../interfaces/RunnerMat.md)\<`Events`\>
 
-Defined in: [v2/mat.ts:159](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/mat.ts#L159)
+Defined in: [v2/mat.ts:161](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/mat.ts#L161)
 
 Context provider for a Butterfloat Component
 
@@ -25,3 +25,7 @@ Context provider for a Butterfloat Component
 ### Events
 
 `Events` = `unknown`
+
+## See
+
+[BaseMat](../interfaces/BaseMat.md)

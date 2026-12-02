@@ -16,7 +16,7 @@ tags:
 
 > **isImmediate**\<`T`\>(`observable`): `observable is MetaObservable<T>`
 
-Defined in: [bind.ts:55](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/bind.ts#L55)
+Defined in: [bind.ts:55](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/bind.ts#L55)
 
 Is the observable immediate?
 

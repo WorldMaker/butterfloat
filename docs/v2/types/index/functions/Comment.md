@@ -16,7 +16,7 @@ tags:
 
 > **Comment**(`props`, `mat`): [`Ring`](../type-aliases/Ring.md)
 
-Defined in: [v2/rings/comment.ts:30](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/rings/comment.ts#L30)
+Defined in: [v2/rings/comment.ts:30](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/rings/comment.ts#L30)
 
 Attach a comment to the DOM tree
 

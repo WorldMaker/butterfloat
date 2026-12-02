@@ -14,7 +14,7 @@ tags:
 
 # Class: SuspendRouteBuilder
 
-Defined in: [v2/route.ts:270](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L270)
+Defined in: [v2/route.ts:270](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L270)
 
 Fluent, mutable builder for suspension boundaries
 
@@ -41,7 +41,7 @@ const builder = suspend(whenObservable, 'append')
 
 > **new SuspendRouteBuilder**(`suspend?`, `mode?`): `SuspendRouteBuilder`
 
-Defined in: [v2/route.ts:275](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L275)
+Defined in: [v2/route.ts:275](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L275)
 
 #### Parameters
 
@@ -67,7 +67,7 @@ Defined in: [v2/route.ts:275](https://github.com/WorldMaker/butterfloat/blob/e7a
 
 > **build**(): [`ChildRoutes`](../interfaces/ChildRoutes.md)
 
-Defined in: [v2/route.ts:319](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L319)
+Defined in: [v2/route.ts:319](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L319)
 
 Build the child routes
 
@@ -87,7 +87,7 @@ Child routes for childrenBind
 
 > **onComplete**(`component`, `mode?`): `this`
 
-Defined in: [v2/route.ts:225](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L225)
+Defined in: [v2/route.ts:225](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L225)
 
 Add a completion boundary component
 
@@ -123,7 +123,7 @@ this
 
 > **onError**\<`Props`\>(`map`, `component`, `bookProps?`): `this`
 
-Defined in: [v2/route.ts:208](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L208)
+Defined in: [v2/route.ts:208](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L208)
 
 Add an error boundary route
 
@@ -169,7 +169,7 @@ this
 
 > **suspend**(`suspend`, `mode?`): `this`
 
-Defined in: [v2/route.ts:290](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L290)
+Defined in: [v2/route.ts:290](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L290)
 
 Create a suspension boundary
 
@@ -199,7 +199,7 @@ this
 
 > **whenSuspended**\<`Props`\>(`map`, `component`, `bookProps?`): `this`
 
-Defined in: [v2/route.ts:306](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L306)
+Defined in: [v2/route.ts:306](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L306)
 
 Add a suspension boundary route
 
@@ -241,7 +241,7 @@ this
 
 > **withErrorMode**(`mode`): `this`
 
-Defined in: [v2/route.ts:196](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L196)
+Defined in: [v2/route.ts:196](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L196)
 
 Set the child binding mode for the error boundary
 

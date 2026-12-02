@@ -14,7 +14,7 @@ tags:
 
 # Interface: RouteOptions
 
-Defined in: [v2/route.ts:7](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L7)
+Defined in: [v2/route.ts:7](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L7)
 
 Options for configuring a route.
 
@@ -24,6 +24,6 @@ Options for configuring a route.
 
 > `optional` **fixed?**: `boolean`
 
-Defined in: [v2/route.ts:11](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/route.ts#L11)
+Defined in: [v2/route.ts:11](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L11)
 
 Whether the route is fixed (may complete).

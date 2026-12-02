@@ -16,7 +16,7 @@ tags:
 
 > **ButterfloatElementBind**\<`T`\> = [`HtmlElementAttributesBind`](HtmlElementAttributesBind.md)\<`T`\> & [`DefaultBind`](../../../../../type-aliases/DefaultBind.md)
 
-Defined in: [v2/jsx/internal.ts:68](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/jsx/internal.ts#L68)
+Defined in: [v2/jsx/internal.ts:68](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/jsx/internal.ts#L68)
 
 All Butterfloat bindable attributes of an element
 

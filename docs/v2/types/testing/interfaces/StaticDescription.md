@@ -14,7 +14,7 @@ tags:
 
 # Interface: StaticDescription
 
-Defined in: [v2/testing/description.ts:124](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/testing/description.ts#L124)
+Defined in: [v2/testing/description.ts:124](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/description.ts#L124)
 
 Description of the `<Static>` pseudo-component
 
@@ -24,7 +24,7 @@ Description of the `<Static>` pseudo-component
 
 > **element**: `Element`
 
-Defined in: [v2/testing/description.ts:132](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/testing/description.ts#L132)
+Defined in: [v2/testing/description.ts:132](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/description.ts#L132)
 
 The static element
 
@@ -34,6 +34,6 @@ The static element
 
 > **type**: `"static"`
 
-Defined in: [v2/testing/description.ts:128](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/testing/description.ts#L128)
+Defined in: [v2/testing/description.ts:128](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/description.ts#L128)
 
 The type of the description

@@ -16,7 +16,7 @@ tags:
 
 > **WritableKeys**\<`T`\> = `{ [P in keyof T]-?: IfEquals<{ [Q in P]: T[P] }, { -readonly [Q in P]: T[P] }, P> }`\[keyof `T`\]
 
-Defined in: [v2/meta-types.ts:17](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/meta-types.ts#L17)
+Defined in: [v2/meta-types.ts:17](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/meta-types.ts#L17)
 
 Collect the writable keys of a type.
 

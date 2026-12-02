@@ -16,6 +16,6 @@ tags:
 
 > **JsxChildren** = ([`Ring`](Ring.md) \| `string`)[]
 
-Defined in: [v2/component.ts:21](https://github.com/WorldMaker/butterfloat/blob/e7adefec7e521bba4fe060817f9033cd22503553/v2/component.ts#L21)
+Defined in: [v2/component.ts:21](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/component.ts#L21)
 
 Possible children to a JSX node
