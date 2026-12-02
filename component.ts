@@ -83,19 +83,19 @@ export interface ChildrenBindable {
  * A JSX node that may produce child Components
  *
  * @deprecated Only Elements support children binding in v2
- * @see https://worldmaker.net/butterfloat/guides/migration-2/
+ * https://worldmaker.net/butterfloat/guides/migration-2/
  */
 export interface DeprecatedChildrenBindable {
   /**
    * Bind children as they are observed.
    * @deprecated Only Elements support children binding in v2
-   * @see https://worldmaker.net/butterfloat/guides/migration-2/
+   * https://worldmaker.net/butterfloat/guides/migration-2/
    */
   childrenBind?: ChildrenBind
   /**
    * Mode in which to bind children. Defaults to 'append'.
    * @deprecated Only Elements support children binding in v2
-   * @see https://worldmaker.net/butterfloat/guides/migration-2/
+   * https://worldmaker.net/butterfloat/guides/migration-2/
    */
   childrenBindMode?: ChildrenBindMode
 }
@@ -123,7 +123,7 @@ export interface DelayBind {
    * Value is bound immediately by default to avoid user interaction
    * problems. This provides an opt-in for tested interaction patterns
    * and rare elements that use "value" for things aren't user
-   * interaction such as <progress />.
+   * interaction such as `<progress />`.
    *
    * @deprecated Use `bind` with the `delayed()` helper instead
    * https://worldmaker.net/butterfloat/guides/migration-2/
