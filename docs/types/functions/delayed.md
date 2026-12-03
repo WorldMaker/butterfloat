@@ -16,7 +16,7 @@ tags:
 
 > **delayed**\<`T`\>(`observable`): [`MetaObservable`](../type-aliases/MetaObservable.md)\<`T`\>
 
-Defined in: [bind.ts:108](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/bind.ts#L108)
+Defined in: [bind.ts:108](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/bind.ts#L108)
 
 Mark an observable as delayed scheduled (default)
 

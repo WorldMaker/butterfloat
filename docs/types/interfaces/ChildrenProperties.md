@@ -14,7 +14,7 @@ tags:
 
 # Interface: ChildrenProperties
 
-Defined in: [jsx.ts:159](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/jsx.ts#L159)
+Defined in: [jsx.ts:160](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L160)
 
 Properties supported by the `<Children>` pseudo-component
 
@@ -24,7 +24,7 @@ Properties supported by the `<Children>` pseudo-component
 
 > `optional` **context?**: [`ComponentContext`](ComponentContext.md)\<`unknown`\>
 
-Defined in: [jsx.ts:167](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/jsx.ts#L167)
+Defined in: [jsx.ts:168](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L168)
 
 Context for the component to bind the children from, for deep binding.
 

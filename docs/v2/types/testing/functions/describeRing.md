@@ -16,7 +16,7 @@ tags:
 
 > **describeRing**\<`Props`, `Events`\>(...`args`): [`RingDescription`](../interfaces/RingDescription.md)\<`Props`\>
 
-Defined in: [v2/testing/mat.ts:186](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L186)
+Defined in: [v2/testing/mat.ts:181](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L181)
 
 Describe a Component's output given props and events.
 

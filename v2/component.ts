@@ -13,6 +13,7 @@ import { BindObservable } from '../bind.js'
 export type Component<Props = any, Events = any> = (
   props: Props,
   mat: jsx.Mat<Events>,
+  ...children: JsxChildren
 ) => Ring
 
 /**

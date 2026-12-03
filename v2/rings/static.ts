@@ -42,10 +42,10 @@ export function Static(props: StaticProperties, mat: jsx.Mat): Ring {
       return {
         [ringType]: 'buildable',
         [toBinds]: () => null,
-        [addChild]: (container, _document) => {
+        [addChild]: (container) => {
           container.appendChild(element)
         },
-        [toElement]: (_document) => element,
+        [toElement]: () => element,
       }
     case 'runner':
       return {

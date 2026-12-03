@@ -33,6 +33,7 @@ tags:
 - [ComponentContext](interfaces/ComponentContext.md)
 - [ComponentDescription](interfaces/ComponentDescription.md)
 - [~~DelayBind~~](interfaces/DelayBind.md)
+- [~~DeprecatedChildrenBindable~~](interfaces/DeprecatedChildrenBindable.md)
 - [ElementDescription](interfaces/ElementDescription.md)
 - [EmptyDescription](interfaces/EmptyDescription.md)
 - [ErrorBoundaryProps](interfaces/ErrorBoundaryProps.md)

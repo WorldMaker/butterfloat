@@ -16,6 +16,6 @@ tags:
 
 > **Element** = [`NodeDescription`](../../../../../../type-aliases/NodeDescription.md)
 
-Defined in: [jsx.ts:27](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/jsx.ts#L27)
+Defined in: [jsx.ts:28](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L28)
 
 JSX Element type

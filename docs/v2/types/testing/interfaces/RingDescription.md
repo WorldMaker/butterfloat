@@ -14,7 +14,7 @@ tags:
 
 # Interface: RingDescription\<Props\>
 
-Defined in: [v2/testing/mat.ts:135](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L135)
+Defined in: [v2/testing/mat.ts:130](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L130)
 
 A Component Context for Testing purposes
 
@@ -30,7 +30,7 @@ A Component Context for Testing purposes
 
 > **defaultXmlns**: `string` \| `null`
 
-Defined in: [v2/testing/mat.ts:174](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L174)
+Defined in: [v2/testing/mat.ts:169](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L169)
 
 The default XML namespace registered for the Component
 
@@ -40,7 +40,7 @@ The default XML namespace registered for the Component
 
 > **description**: `string` \| [`NodeDescription`](../type-aliases/NodeDescription.md)
 
-Defined in: [v2/testing/mat.ts:139](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L139)
+Defined in: [v2/testing/mat.ts:134](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L134)
 
 The description of the Ring output of the Component
 
@@ -50,7 +50,7 @@ The description of the Ring output of the Component
 
 > **effects**: \[`Observable`\<`unknown`\>, (`item`) => `void`\][]
 
-Defined in: [v2/testing/mat.ts:145](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L145)
+Defined in: [v2/testing/mat.ts:140](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L140)
 
 The effects that were bound during the Component's execution
 
@@ -60,7 +60,7 @@ The effects that were bound during the Component's execution
 
 > **immediateEffects**: \[`Observable`\<`unknown`\>, (`item`) => `void`\][]
 
-Defined in: [v2/testing/mat.ts:150](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L150)
+Defined in: [v2/testing/mat.ts:145](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L145)
 
 The immediate effects that were bound during the Component's execution
 
@@ -70,7 +70,7 @@ The immediate effects that were bound during the Component's execution
 
 > **isStamp**: `boolean`
 
-Defined in: [v2/testing/mat.ts:158](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L158)
+Defined in: [v2/testing/mat.ts:153](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L153)
 
 Whether the Component was marked as a stamp
 
@@ -80,7 +80,7 @@ Whether the Component was marked as a stamp
 
 > **removal**: `Observable`\<`unknown`\> \| `null`
 
-Defined in: [v2/testing/mat.ts:154](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L154)
+Defined in: [v2/testing/mat.ts:149](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L149)
 
 The removal effect that was bound during the Component's execution
 
@@ -90,7 +90,7 @@ The removal effect that was bound during the Component's execution
 
 > **stampBookProps**: `Props` \| `null`
 
-Defined in: [v2/testing/mat.ts:166](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L166)
+Defined in: [v2/testing/mat.ts:161](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L161)
 
 The JSON serializable "canonical" props provided for the stamp
 
@@ -100,7 +100,7 @@ The JSON serializable "canonical" props provided for the stamp
 
 > **stampCondition**: ((`props`) => `boolean`) \| `null`
 
-Defined in: [v2/testing/mat.ts:162](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L162)
+Defined in: [v2/testing/mat.ts:157](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L157)
 
 The condition used to determine if the Component should be stamped
 
@@ -110,7 +110,7 @@ The condition used to determine if the Component should be stamped
 
 > **stampOptions**: [`StampOptions`](../../index/interfaces/StampOptions.md) \| `null`
 
-Defined in: [v2/testing/mat.ts:170](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L170)
+Defined in: [v2/testing/mat.ts:165](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L165)
 
 The options used for stamping this component
 
@@ -120,6 +120,6 @@ The options used for stamping this component
 
 > **xmlns**: `Record`\<`string`, `string`\>
 
-Defined in: [v2/testing/mat.ts:178](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/testing/mat.ts#L178)
+Defined in: [v2/testing/mat.ts:173](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/mat.ts#L173)
 
 The XML namespaces registered for the Component

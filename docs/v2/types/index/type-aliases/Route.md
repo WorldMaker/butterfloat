@@ -16,7 +16,7 @@ tags:
 
 > **Route**\<`Inputs`, `Props`\> = \[`when`: (`inputs`) => `Props` \| `false`, `component`: [`Component`](Component.md)\<`Props`\>, `bookProps?`: `Props` \| `Props`[], `options?`: [`RouteOptions`](../interfaces/RouteOptions.md)\]
 
-Defined in: [v2/route.ts:23](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/route.ts#L23)
+Defined in: [v2/route.ts:23](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L23)
 
 A route that can be used to bind a component's children to an observable input.
 If the when function returns false, the next route will be tried.

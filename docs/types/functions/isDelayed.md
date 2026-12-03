@@ -16,7 +16,7 @@ tags:
 
 > **isDelayed**\<`T`\>(`observable`): `observable is MetaObservable<T>`
 
-Defined in: [bind.ts:93](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/bind.ts#L93)
+Defined in: [bind.ts:93](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/bind.ts#L93)
 
 Is the observable delayed scheduled (default)?
 

@@ -124,6 +124,35 @@ might have been used, consider shortcuts like [`stamp()`][],
 
 Some "optional" and lesser-used features have breaking changes.
 
+### Replace Children Pseudo-Component
+
+In v2 Components no longer support `childrenBind` for dynamic children.
+Static children are now passed directly to rest parameter on the Component.
+
+From:
+
+```tsx
+import { Children, jsx } from 'butterfloat'
+
+function ExampleComponent(_props: unknown, ctx: ComponentContext) {
+  return <div>
+    <Children context={ctx}>
+  </div>
+}
+```
+
+To:
+
+```tsx
+import { type jsx } from 'butterfloat'
+
+function ExampleComponent(_props: unknown: { jsx }: jsx.Mat, ...children: jsx.Children) {
+  return <div>
+    {children}
+  </div>
+}
+```
+
 ### Replace Boundary Components
 
 `<ErrorBoundary />` and `<Suspense />` become [Children Routing][].

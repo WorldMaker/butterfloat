@@ -3,11 +3,11 @@ import type { Observable } from 'rxjs'
 import { ButterfloatAttributes, Component, JsxChildren } from './component.js'
 import * as JsxInternal from './jsx/internal.js'
 import { Ring } from './ring.js'
+import type { StampBook } from './stamp-book.js'
 
 export const matType = Symbol('matType')
 export const componentChildren = Symbol('componentChildren')
 export const getNextElementBindId = Symbol('getNextElementBindId')
-export const registerPossibleStamp = Symbol('registerPossibleStamp')
 
 /**
  * Handles an effect
@@ -16,12 +16,6 @@ export type EffectHandler = <T>(
   observable: Observable<T>,
   effect: (item: T) => void | Promise<void>,
 ) => void
-
-/**
- * Mat type
- * @internal
- */
-export type MatType = 'runner' | 'builder' | 'tester'
 
 /**
  * JSX function for a Butterfloat Component
@@ -45,11 +39,7 @@ export interface StampOptions {
 /**
  * Context provider for a Butterfloat Component
  */
-export interface Mat<Events = unknown> {
-  /**
-   * @internal
-   */
-  [matType]: MatType
+export interface BaseMat<Events = unknown> {
   /**
    * @internal
    */
@@ -61,17 +51,13 @@ export interface Mat<Events = unknown> {
    */
   [getNextElementBindId]: () => string
   /**
-   * @internal
-   * Register a possible stamp for a child component.
-   * @param component Component to register
-   * @param bookProps Optional JSON serializable "canonical" representations of this stamp when booked.
-   * @returns nothing
+   * Stamp book for the component tree.
    */
-  [registerPossibleStamp]: (component: Component, bookProps?: unknown[]) => void
+  readonly book: StampBook
   /**
    * Events that the component expects to bind.
    */
-  events: Events
+  readonly events: Events
   /**
    * Bind an effect.
    */
@@ -124,10 +110,69 @@ export interface Mat<Events = unknown> {
 }
 
 /**
+ * Runner Mat for a Butterfloat Component
+ */
+export interface RunnerMat<Events = unknown> extends BaseMat<Events> {
+  /**
+   * @internal
+   */
+  [matType]: 'runner'
+}
+
+/**
+ * Tester Mat for a Butterfloat Component
+ */
+export interface TesterMat<Events = unknown> extends BaseMat<Events> {
+  /**
+   * @internal
+   */
+  [matType]: 'tester'
+}
+
+/**
+ * Inspector Mat for a Butterfloat Component
+ */
+export interface InspectorMat<Events = unknown> extends BaseMat<Events> {
+  /**
+   * @internal
+   */
+  [matType]: 'inspector'
+}
+
+/**
+ * Builder Mat for a Butterfloat Component
+ */
+export interface BuilderMat<Events = unknown> extends BaseMat<Events> {
+  /**
+   * @internal
+   */
+  [matType]: 'builder'
+  /**
+   * Document for the current build
+   */
+  readonly document: Document
+}
+
+/**
+ * Context provider for a Butterfloat Component
+ *
+ * @see {@link BaseMat}
+ */
+export type Mat<Events = unknown> =
+  | BuilderMat<Events>
+  | InspectorMat<Events>
+  | TesterMat<Events>
+  | RunnerMat<Events>
+
+export function isBuilder(mat: Mat): mat is BuilderMat {
+  return mat[matType] === 'builder'
+}
+
+/**
  * Builder for JSX and TSX transformation.
  */
 export declare namespace jsx {
-  export { Mat }
+  export { Mat, JsxChildren as Children }
 
   /**
    * JSX typing internals

@@ -12,25 +12,24 @@ dynamically add children elements somewhere in the tree.
 
 ## Component Children
 
-To include the children of a component we use the `Children`
-system-defined component. This looks like a component to help remind
-us that children may be dynamically bound and could change in the
-component's lifetime.
+To include the children of a component we use rest parameter to collect
+`jsx.Children`.
 
 A simple example of a fancy list wrapper:
 
 ```tsx
-import { Children, type jsx } from 'butterfloat'
+import { type jsx } from 'butterfloat'
 
 interface CoolListProps {}
 
-function CoolList(props: CoolListProps, mat: jsx.Mat) {
-  const { jsx } = mat
+function CoolList(
+  props: CoolListProps,
+  { jsx }: jsx.Mat,
+  ...children: jsx.Children
+) {
   return (
     <div className="cool-list-wrapper">
-      <ul className="cool-list">
-        <Children context={mat} />
-      </ul>
+      <ul className="cool-list">{children}</ul>
     </div>
   )
 }

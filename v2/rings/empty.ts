@@ -29,8 +29,11 @@ export function Empty(_: object, mat: jsx.Mat): Ring {
       return {
         [ringType]: 'buildable',
         [toBinds]: () => null,
-        [addChild]: (_container, _document) => {},
-        [toElement]: (document) => document.createElement('bf-empty'),
+        [addChild]: (_container) => {},
+        [toElement]: () => {
+          const { document } = mat
+          return document.createElement('bf-empty')
+        },
       }
     case 'runner':
       return {

@@ -14,7 +14,7 @@ tags:
 
 # Interface: StampOptions
 
-Defined in: [v2/mat.ts:38](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/mat.ts#L38)
+Defined in: [v2/mat.ts:32](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/mat.ts#L32)
 
 Options for stamping a component.
 
@@ -28,6 +28,6 @@ Options for stamping a component.
 
 > `optional` **unfixed?**: `boolean`
 
-Defined in: [v2/mat.ts:42](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/mat.ts#L42)
+Defined in: [v2/mat.ts:36](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/mat.ts#L36)
 
 If true, the stamp is not considered for fixed bindings.

@@ -38,19 +38,22 @@ export function Comment(props: CommentProperties, mat: jsx.Mat): Ring {
           comment,
         }),
       }
-    case 'builder':
+    case 'builder': {
+      const { document } = mat
+      const commentNode = document.createComment(comment)
       return {
         [ringType]: 'buildable',
         [toBinds]: () => null,
-        [addChild]: (container, document) => {
-          container.appendChild(document.createComment(comment))
+        [addChild]: (container) => {
+          container.appendChild(commentNode)
         },
-        [toElement]: (document) => {
+        [toElement]: () => {
           const commentEle = document.createElement('bf-comment')
-          commentEle.appendChild(document.createComment(comment))
+          commentEle.appendChild(commentNode)
           return commentEle
         },
       }
+    }
     case 'runner':
       return {
         [ringType]: 'runnable',

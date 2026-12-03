@@ -16,7 +16,7 @@ tags:
 
 > **svg**\<`Props`\>(`component`, `options?`): [`Component`](../../index/type-aliases/Component.md)\<`Props`, `unknown`\>
 
-Defined in: [v2/svg/svg.ts:26](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/svg/svg.ts#L26)
+Defined in: [v2/svg/svg.ts:26](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/svg/svg.ts#L26)
 
 Creates a simple SVG component.
 

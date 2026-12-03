@@ -14,7 +14,7 @@ tags:
 
 # ~~Interface: DelayBind~~
 
-Defined in: [component.ts:98](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L98)
+Defined in: [component.ts:119](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L119)
 
 Support for delay binding special properties
 
@@ -29,14 +29,14 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > `optional` **bfDelayValue?**: `Observable`\<`unknown`\>
 
-Defined in: [component.ts:110](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L110)
+Defined in: [component.ts:131](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L131)
 
 Delay scheduled binding for the "value" property.
 
 Value is bound immediately by default to avoid user interaction
 problems. This provides an opt-in for tested interaction patterns
 and rare elements that use "value" for things aren't user
-interaction such as <progress />.
+interaction such as `<progress />`.
 
 #### Deprecated
 

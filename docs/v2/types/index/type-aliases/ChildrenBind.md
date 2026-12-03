@@ -16,6 +16,6 @@ tags:
 
 > **ChildrenBind** = `Observable`\<[`Component`](Component.md)\> \| [`ChildRoutes`](../interfaces/ChildRoutes.md)
 
-Defined in: [v2/component.ts:36](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/component.ts#L36)
+Defined in: [v2/component.ts:36](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/component.ts#L36)
 
 An Observable that produces child Components

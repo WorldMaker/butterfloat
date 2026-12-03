@@ -19,7 +19,6 @@ export {
   type BuildableRing,
   type DescribableRing,
 } from './ring.js'
-export { Children, type ChildrenProperties } from './rings/children.js'
 export { Comment, type CommentProperties } from './rings/comment.js'
 export { Empty } from './rings/empty.js'
 export { Fragment } from './rings/fragment.js'
@@ -29,6 +28,11 @@ export {
   type EffectHandler,
   type JsxFunction,
   type StampOptions,
+  type BaseMat,
+  type BuilderMat,
+  type InspectorMat,
+  type TesterMat,
+  type RunnerMat,
   type Mat,
 } from './mat.js'
 export { type IfEquals, type WritableKeys } from './meta-types.js'
@@ -50,6 +54,7 @@ export {
   type RouteOptions,
 } from './route.js'
 export { stamp, stampWhen, type StampWhenComponent } from './stamp.js'
+export { StampBook, type StampPropertiesApply } from './stamp-book.js'
 export { butterfly, type StateSetter } from '../butterfly.js'
 export { type ButterfloatEvents, type ObservableEvent } from '../events.js'
 export {

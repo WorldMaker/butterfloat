@@ -16,7 +16,7 @@ tags:
 
 > **MetaObservable**\<`T`\> = `Observable`\<`T`\> & `object`
 
-Defined in: [bind.ts:13](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/bind.ts#L13)
+Defined in: [bind.ts:13](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/bind.ts#L13)
 
 A MetaObservable represents an Observable with binding metadata
 

@@ -16,7 +16,7 @@ tags:
 
 > **SimpleComponent** = () => [`NodeDescription`](NodeDescription.md)
 
-Defined in: [component.ts:36](https://github.com/WorldMaker/butterfloat/blob/b094f0145257c513b9641ededd6b74783827e93a/component.ts#L36)
+Defined in: [component.ts:36](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L36)
 
 The simplest form of Butterfloat Component
 

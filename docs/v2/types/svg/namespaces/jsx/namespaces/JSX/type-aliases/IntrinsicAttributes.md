@@ -16,6 +16,6 @@ tags:
 
 > **IntrinsicAttributes** = `object`
 
-Defined in: [v2/jsx/svg.ts:128](https://github.com/WorldMaker/butterfloat/blob/745f47eff024ad816bb34dabb29194513cb680fd/v2/jsx/svg.ts#L128)
+Defined in: [v2/jsx/svg.ts:128](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/jsx/svg.ts#L128)
 
 JSX "intrinsic" attributes (additional attributes on JSX "intrinsics")

@@ -5,11 +5,9 @@ import type {
   Component,
   DefaultBind,
   DefaultStyleBind,
-  JsxChildren,
 } from './component.js'
 import type { DefaultEvents } from '../events.js'
 import { NodeDescription } from './testing/description.js'
-import { type jsx } from './mat.js'
 
 export const ringType = Symbol('ringType')
 export const toBinds = Symbol('toBinds')
@@ -18,7 +16,6 @@ export const toElement = Symbol('toElement')
 export const addChild = Symbol('addChild')
 export const describe = Symbol('describe')
 export const canProvideRing = Symbol('canProvideRing')
-export const canAttachChildren = Symbol('canAttachChildren')
 
 export interface ElementBindDescription<Bind = DefaultBind> {
   bind: Bind
@@ -78,8 +75,8 @@ export interface RunnableRing {
 export interface BuildableRing {
   [ringType]: 'buildable'
   [toBinds](): Record<string, ElementBindDescription> | null
-  [toElement](document: Document): Element
-  [addChild](container: Element | DocumentFragment, document: Document): void
+  [toElement](): Element
+  [addChild](container: Element | DocumentFragment): void
 }
 
 /**
@@ -94,12 +91,7 @@ export type RingType = Ring[typeof ringType]
 
 export interface RingProvider {
   [canProvideRing]: boolean
-  [canAttachChildren]?: boolean
 }
-
-export type RingProviderWithChildren = RingProvider &
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  ((props: object, mat: jsx.Mat<any>, ...children: JsxChildren) => Ring)
 
 export function isRingProvider(value: unknown): value is RingProvider {
   return (
@@ -108,10 +100,4 @@ export function isRingProvider(value: unknown): value is RingProvider {
     canProvideRing in value &&
     Boolean(value[canProvideRing])
   )
-}
-
-export function isRingProviderWithChildren(
-  value: unknown,
-): value is RingProviderWithChildren {
-  return isRingProvider(value) && Boolean(value[canAttachChildren])
 }
