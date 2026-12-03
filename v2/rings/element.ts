@@ -210,7 +210,7 @@ export function elementBuilder(
   if (!isBuilder(mat)) {
     throw new Error('elementBuilder can only be used with a BuilderMat')
   }
-  
+
   const { document } = mat
 
   const runner = elementRunner(mat, elementName, attributes, ...children)
