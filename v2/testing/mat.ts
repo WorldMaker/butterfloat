@@ -5,7 +5,9 @@ import {
   getNextElementBindId,
   TesterMat as ITesterMat,
   matType,
+  inspect,
 } from '../mat.js'
+import { FullInspector } from '../mats/full-inspector.js'
 import { ButterfloatAttributes, Component, JsxChildren } from '../component.js'
 import { Ring, describe as ringDescribe, ringType } from '../ring.js'
 import { NodeDescription } from './description.js'
@@ -14,6 +16,7 @@ import { StampBook } from '../stamp-book.js'
 
 export class TesterMat<Events, Props> implements ITesterMat<Events> {
   [matType] = 'tester' as const;
+  [inspect] = new FullInspector();
   // Ring description shouldn't actually use this
   [getNextElementBindId] = () => 'test-bind-id'
   // Ring description shouldn't actually use this
@@ -27,12 +30,6 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   #immediateEffects: Array<[Observable<unknown>, (item: any) => void]> = []
   #removal: Observable<unknown> | null = null
-  #isStamp = false
-  #stampCondition: ((props: Props) => boolean) | null = null
-  #stampBookProps: Props | null = null
-  #stampOptions: StampOptions | null = null
-  #defaultXmlns: string | null = null
-  #xmlns: Record<string, string> = {}
 
   get effects() {
     return this.#effects
@@ -44,22 +41,22 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
     return this.#removal
   }
   get isStamp() {
-    return this.#isStamp
+    return this[inspect].isStamp
   }
   get stampCondition() {
-    return this.#stampCondition
+    return this[inspect].stampCondition
   }
   get stampBookProps() {
-    return this.#stampBookProps
+    return (this[inspect].bookProps ?? null) as Props | null
   }
   get stampOptions() {
-    return this.#stampOptions
+    return this[inspect].options ?? null
   }
   get defaultXmlns() {
-    return this.#defaultXmlns
+    return this[inspect].defaultXmlns
   }
   get xmlns() {
-    return this.#xmlns
+    return this[inspect].xmlns
   }
 
   jsx: JsxFunction = (
@@ -87,18 +84,14 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
   }
 
   mapXmlns = (xmlns: Record<string, string>, defaultXmlns?: string) => {
-    this.#xmlns = Object.assign({}, this.#xmlns, xmlns)
-    this.#defaultXmlns = defaultXmlns ?? null
+    this[inspect].mapXmlns(xmlns, defaultXmlns ?? null)
   }
 
   stamp: (options?: StampOptions) => void = (options) => {
-    if (this.#isStamp) {
+    if (this[inspect].isStamp) {
       throw new Error('Cannot mark stamp more than once')
     }
-    this.#isStamp = true
-    this.#stampCondition = null
-    this.#stampBookProps = null
-    this.#stampOptions = options ?? null
+    this[inspect].setStamp(true, () => true, null, options)
   }
 
   stampWhen: <StampProps = Props>(
@@ -106,13 +99,15 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
     bookProps?: StampProps,
     options?: StampOptions,
   ) => void = (condition, bookProps, options) => {
-    if (this.#isStamp) {
+    if (this[inspect].isStamp) {
       throw new Error('Cannot mark stamp more than once')
     }
-    this.#isStamp = true
-    this.#stampCondition = condition as unknown as (props: Props) => boolean
-    this.#stampBookProps = (bookProps as Props | undefined) ?? null
-    this.#stampOptions = options ?? null
+    this[inspect].setStamp(
+      true,
+      condition as unknown as (props: unknown) => boolean,
+      (bookProps as Props | undefined) ?? null,
+      options,
+    )
   }
 }
 

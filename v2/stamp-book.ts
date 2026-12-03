@@ -288,6 +288,26 @@ export class StampBook {
   }
 
   /**
+   * Test if a stamp exists for the given component and props
+   * @param component Component
+   * @param props Props
+   * @returns Stamp meta if the stamp is in the book, false otherwise
+   */
+  hasStamp(component: Component, props: unknown): StampMeta | false {
+    const bookComponent =
+      this.#weakRegistry.get(component) ?? this.#registry.get(component)
+    if (!bookComponent) {
+      return false
+    }
+    for (const [condition, , meta] of bookComponent.stamps) {
+      if (condition(props)) {
+        return meta
+      }
+    }
+    return false
+  }
+
+  /**
    * Get a specific stamp
    * @param component Component
    * @param props Props
@@ -303,7 +323,9 @@ export class StampBook {
       return undefined
     }
     for (const [condition, template] of bookComponent.stamps) {
-      if (condition(props)) return template
+      if (condition(props)) {
+        return template
+      }
     }
     return undefined
   }

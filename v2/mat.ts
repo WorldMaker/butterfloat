@@ -6,8 +6,10 @@ import { Ring } from './ring.js'
 import type { StampBook } from './stamp-book.js'
 
 export const matType = Symbol('matType')
-export const componentChildren = Symbol('componentChildren')
 export const getNextElementBindId = Symbol('getNextElementBindId')
+export const createBuilder = Symbol('createBuilder')
+export const createRunner = Symbol('createRunner')
+export const inspect = Symbol('inspect')
 
 /**
  * Handles an effect
@@ -36,6 +38,22 @@ export interface StampOptions {
   unfixed?: boolean
 }
 
+export interface Inspection {
+  readonly isStamp: boolean
+  readonly stampCondition: (props: unknown) => boolean
+  readonly bookProps: unknown | undefined
+  readonly options: StampOptions | undefined
+
+  /**
+   * Registered default namespace for the component.
+   */
+  readonly defaultXmlns: string | null
+  /**
+   * Registered XML namespaces for the component.
+   */
+  readonly xmlns: Record<string, string>
+}
+
 /**
  * Context provider for a Butterfloat Component
  */
@@ -43,7 +61,7 @@ export interface BaseMat<Events = unknown> {
   /**
    * @internal
    */
-  [componentChildren]?: JsxChildren
+  [inspect]: Inspection
   /**
    * @internal
    * Get the next element bind ID.
@@ -84,14 +102,6 @@ export interface BaseMat<Events = unknown> {
    */
   mapXmlns: (xmlns: Record<string, string>, defaultXmlns?: string) => void
   /**
-   * Registered default namespace for the component.
-   */
-  readonly defaultXmlns: string | null
-  /**
-   * Registered XML namespaces for the component.
-   */
-  readonly xmlns: Record<string, string>
-  /**
    * Mark the component as stable output regardless of props.
    * @returns nothing
    */
@@ -110,9 +120,23 @@ export interface BaseMat<Events = unknown> {
 }
 
 /**
+ * Base interface for Runner and Builder Mats
+ */
+export interface BaseRunnerMat<Events = unknown> extends BaseMat<Events> {
+  /**
+   * @internal
+   */
+  [createBuilder]: () => BuilderMat
+  /**
+   * @internal
+   */
+  [createRunner]: () => RunnerMat
+}
+
+/**
  * Runner Mat for a Butterfloat Component
  */
-export interface RunnerMat<Events = unknown> extends BaseMat<Events> {
+export interface RunnerMat<Events = unknown> extends BaseRunnerMat<Events> {
   /**
    * @internal
    */
@@ -142,7 +166,7 @@ export interface InspectorMat<Events = unknown> extends BaseMat<Events> {
 /**
  * Builder Mat for a Butterfloat Component
  */
-export interface BuilderMat<Events = unknown> extends BaseMat<Events> {
+export interface BuilderMat<Events = unknown> extends BaseRunnerMat<Events> {
   /**
    * @internal
    */
@@ -166,6 +190,10 @@ export type Mat<Events = unknown> =
 
 export function isBuilder(mat: Mat): mat is BuilderMat {
   return mat[matType] === 'builder'
+}
+
+export function isRunner(mat: Mat): mat is RunnerMat | BuilderMat {
+  return mat[matType] === 'runner' || mat[matType] === 'builder'
 }
 
 /**

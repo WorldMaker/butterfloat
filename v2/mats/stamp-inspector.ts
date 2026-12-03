@@ -1,14 +1,57 @@
 import {
   type InspectorMat,
   getNextElementBindId,
+  inspect,
+  Inspection,
   JsxFunction,
   matType,
+  StampOptions,
 } from '../mat.js'
 import { jsx } from '../jsx/inert.js'
 import { StampBook } from '../stamp-book.js'
 
+export class StampInspector implements Inspection {
+  #isStamp: boolean = false
+  #stampCondition: (props: unknown) => boolean = () => true
+  #bookProps: unknown | undefined
+  #options: StampOptions | undefined
+
+  get isStamp() {
+    return this.#isStamp
+  }
+  get stampCondition() {
+    return this.#stampCondition
+  }
+  get bookProps() {
+    return this.#bookProps
+  }
+  get options() {
+    return this.#options
+  }
+
+  get defaultXmlns(): string | null {
+    return null
+  }
+  get xmlns() {
+    return {}
+  }
+
+  setStamp(
+    isStamp: boolean,
+    stampCondition: (props: unknown) => boolean,
+    bookProps?: unknown,
+    options?: StampOptions,
+  ) {
+    this.#isStamp = isStamp
+    this.#stampCondition = stampCondition
+    this.#bookProps = bookProps
+    this.#options = options
+  }
+}
+
 export class StampInspectorMat implements InspectorMat {
   [matType] = 'inspector' as const;
+  [inspect] = new StampInspector();
   [getNextElementBindId] = () => 'inspector-bind-id'
   bindEffect = () => {}
   bindImmediateEffect = () => {}
@@ -24,47 +67,39 @@ export class StampInspectorMat implements InspectorMat {
     return {}
   }
 
-  #isStamp = false
   get isStamp() {
-    return this.#isStamp
+    return this[inspect].isStamp
   }
-
-  #stampCondition: (props: unknown) => boolean = () => true
   get stampCondition() {
-    return this.#stampCondition
+    return this[inspect].stampCondition
   }
-
-  #stampBookProps: unknown | null = null
   get stampBookProps() {
-    return this.#stampBookProps
+    return this[inspect].bookProps
   }
-
-  #stampOptions: unknown | null = null
   get stampOptions() {
-    return this.#stampOptions
+    return this[inspect].options
   }
 
-  stamp: (options?: unknown) => void = (options) => {
-    if (this.#isStamp) {
+  stamp: (options?: StampOptions) => void = (options) => {
+    if (this[inspect].isStamp) {
       throw new Error('Cannot mark stamp more than once')
     }
-    this.#isStamp = true
-    this.#stampCondition = () => true
-    this.#stampBookProps = null
-    this.#stampOptions = options ?? null
+    this[inspect].setStamp(true, () => true, null, options)
   }
 
   stampWhen: <StampProps = unknown>(
     condition: (props: StampProps) => boolean,
     bookProps?: StampProps,
-    options?: unknown,
+    options?: StampOptions,
   ) => void = (condition, bookProps, options) => {
-    if (this.#isStamp) {
+    if (this[inspect].isStamp) {
       throw new Error('Cannot mark stamp more than once')
     }
-    this.#isStamp = true
-    this.#stampCondition = condition as unknown as (props: unknown) => boolean
-    this.#stampBookProps = (bookProps as unknown) ?? null
-    this.#stampOptions = options ?? null
+    this[inspect].setStamp(
+      true,
+      condition as unknown as (props: unknown) => boolean,
+      (bookProps as unknown) ?? null,
+      options,
+    )
   }
 }
