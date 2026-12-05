@@ -289,6 +289,7 @@ export class StampBook {
   runtimeCleanup() {
     this.#runtime = true
     this.#content = []
+    this.#contentBinds.clear()
     for (const [component, bookComponent] of this.#registry.entries()) {
       bookComponent.stamps = bookComponent.stamps.filter(
         ([, , options]) => options.dynamicUsage,
@@ -317,10 +318,12 @@ export class StampBook {
     if (!bookComponent) {
       return false
     }
-    const contentBinds =
-      this.#contentBinds.get(bookComponent.id) ?? new Set<string>()
-    if (bindId && !contentBinds.has(bindId)) {
-      return { mainContent: true }
+    if (!this.#runtime) {
+      const contentBinds =
+        this.#contentBinds.get(bookComponent.id) ?? new Set<string>()
+      if (bindId && !contentBinds.has(bindId)) {
+        return { mainContent: true }
+      }
     }
     for (const [condition, , meta] of bookComponent.stamps) {
       if (condition(props)) {
