@@ -4,6 +4,7 @@ import { StampInspectorMat } from './mats/stamp-inspector.js'
 
 interface StampMeta extends StampOptions {
   dynamicUsage?: boolean
+  mainContent?: boolean
 }
 
 /**
@@ -36,6 +37,7 @@ export class StampBook {
   #registry = new Map<Component, BookComponent>()
   #weakRegistry = new WeakMap<Component, BookComponent>()
   #content: Element[] = []
+  #contentBinds = new Map<string, Set<string>>()
   #wings = new Map<string, HTMLTemplateElement[]>()
 
   /**
@@ -141,6 +143,18 @@ export class StampBook {
         ])
       } else {
         this.#content.push(item)
+        for (const bound of item.querySelectorAll<HTMLElement>(
+          `[data-bf-comp]`,
+        )) {
+          const compId = bound.dataset.bfComp
+          const bindId = bound.dataset.bfCompBind
+          if (compId && bindId) {
+            const contentBinds =
+              this.#contentBinds.get(compId) ?? new Set<string>()
+            contentBinds.add(bindId)
+            this.#contentBinds.set(compId, contentBinds)
+          }
+        }
       }
     }
   }
@@ -293,11 +307,20 @@ export class StampBook {
    * @param props Props
    * @returns Stamp meta if the stamp is in the book, false otherwise
    */
-  hasStamp(component: Component, props: unknown): StampMeta | false {
+  hasStamp(
+    component: Component,
+    props: unknown,
+    bindId?: string,
+  ): StampMeta | false {
     const bookComponent =
       this.#weakRegistry.get(component) ?? this.#registry.get(component)
     if (!bookComponent) {
       return false
+    }
+    const contentBinds =
+      this.#contentBinds.get(bookComponent.id) ?? new Set<string>()
+    if (bindId && !contentBinds.has(bindId)) {
+      return { mainContent: true }
     }
     for (const [condition, , meta] of bookComponent.stamps) {
       if (condition(props)) {
