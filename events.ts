@@ -23,7 +23,7 @@ export interface ButterfloatEvents {
 /**
  * Default collection of Butterfloat bindings to DOM events
  */
-export type DefaultEvents = Record<string, ObservableEvent<unknown>>
+export type DefaultEvents = Record<string | symbol, ObservableEvent<unknown>>
 
 /**
  * Mock an event for testing purposes only
@@ -46,7 +46,7 @@ export interface EventBinder {
   ): Subscription
 }
 
-class EventProxyHandler {
+class EventProxyHandler implements ProxyHandler<DefaultEvents> {
   readonly #subjects = new WeakMap<ObservableEvent<unknown>, Subject<unknown>>()
   readonly #componentName: string
 
@@ -58,13 +58,13 @@ class EventProxyHandler {
     this.#componentName = componentName
   }
 
-  get(target: DefaultEvents, prop: string) {
+  get(target: DefaultEvents, prop: string | symbol) {
     if (prop in target) {
       return target[prop]
     }
     const subject = new Subject()
     const observable = subject.asObservable() as ObservableEvent<unknown>
-    observable[ButterfloatEvent] = `${this.componentName} ${prop}`
+    observable[ButterfloatEvent] = `${this.componentName} ${String(prop)}`
     this.#subjects.set(observable, subject)
     target[prop] = observable
     return target[prop]
