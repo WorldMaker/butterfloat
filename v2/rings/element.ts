@@ -13,7 +13,7 @@ import {
   Component,
   JsxChildren,
 } from '../component.js'
-import { getNextElementBindId, isBuilder, Mat } from '../mat.js'
+import { getNextElementBindId, inspect, isBuilder, Mat } from '../mat.js'
 import {
   addChild,
   BuildableRing,
@@ -31,12 +31,9 @@ function hasAnyBinds(attributes: ButterfloatIntrinsicAttributes): boolean {
   return (
     Boolean(attributes.childrenBind) ||
     Object.keys(attributes.bind ?? {}).length > 0 ||
-    Object.keys(attributes.immediateBind ?? {}).length > 0 ||
     Object.keys(attributes.events ?? {}).length > 0 ||
     Object.keys(attributes.styleBind ?? {}).length > 0 ||
-    Object.keys(attributes.immediateStyleBind ?? {}).length > 0 ||
-    Object.keys(attributes.classBind ?? {}).length > 0 ||
-    Object.keys(attributes.immediateClassBind ?? {}).length > 0
+    Object.keys(attributes.classBind ?? {}).length > 0
   )
 }
 
@@ -48,18 +45,9 @@ function hasAnyNonFixedBinds(
       !isObservable(attributes.childrenBind) &&
       !attributes.childrenBind?.onlyFixed) ||
     Object.values(attributes.bind ?? {}).some((bind) => !isFixed(bind)) ||
-    Object.values(attributes.immediateBind ?? {}).some(
-      (bind) => !isFixed(bind),
-    ) ||
-    Object.values(attributes.events ?? {}).some((event) => !isFixed(event)) ||
+    Object.values(attributes.events ?? {}).length > 0 ||
     Object.values(attributes.styleBind ?? {}).some((bind) => !isFixed(bind)) ||
-    Object.values(attributes.immediateStyleBind ?? {}).some(
-      (bind) => !isFixed(bind),
-    ) ||
-    Object.values(attributes.classBind ?? {}).some((bind) => !isFixed(bind)) ||
-    Object.values(attributes.immediateClassBind ?? {}).some(
-      (bind) => !isFixed(bind),
-    )
+    Object.values(attributes.classBind ?? {}).some((bind) => !isFixed(bind))
   )
 }
 
@@ -217,9 +205,9 @@ export function elementBuilder(
   const bindId = runner[elementBindId]
 
   if (attributes?.xmlns) {
-    if (attributes.xmlns !== mat.defaultXmlns) {
+    if (attributes.xmlns !== mat[inspect].defaultXmlns) {
       console.error(
-        `Default namespace mismatch between component and element: ${mat.defaultXmlns} !== ${attributes.xmlns}`,
+        `Default namespace mismatch between component and element: ${mat[inspect].defaultXmlns} !== ${attributes.xmlns}`,
       )
       throw new Error(
         'Default namespace mismatch between component and element',
@@ -233,7 +221,7 @@ export function elementBuilder(
       string,
       string,
     ]
-    const ns = mat.xmlns[nsAbbrev]
+    const ns = mat[inspect].xmlns[nsAbbrev]
     if (!ns) {
       console.error(
         `Unregistered namespace abbreviation '${nsAbbrev}' for element '${elementName}'`,
@@ -243,8 +231,8 @@ export function elementBuilder(
       )
     }
     element = document.createElementNS(ns, localElementName)
-  } else if (mat.defaultXmlns) {
-    element = document.createElementNS(mat.defaultXmlns, elementName)
+  } else if (mat[inspect].defaultXmlns) {
+    element = document.createElementNS(mat[inspect].defaultXmlns, elementName)
   } else {
     element = document.createElement(elementName)
   }
@@ -252,14 +240,14 @@ export function elementBuilder(
   for (const [key, value] of Object.entries(attributes ?? {})) {
     if (key.startsWith('xmlns:')) {
       const nsAbbrev = key.split(':')[1]
-      if (nsAbbrev && mat.xmlns[nsAbbrev] !== value) {
+      if (nsAbbrev && mat[inspect].xmlns[nsAbbrev] !== value) {
         console.error(
-          `Namespace abbreviation '${nsAbbrev}' is registered differently: ${mat.xmlns[nsAbbrev]} !== ${value}`,
+          `Namespace abbreviation '${nsAbbrev}' is registered differently: ${mat[inspect].xmlns[nsAbbrev]} !== ${value}`,
         )
       }
     } else if (key.includes(':')) {
       const [nsAbbrev, attributeName] = key.split(':') as [string, string]
-      const ns = mat.xmlns[nsAbbrev]
+      const ns = mat[inspect].xmlns[nsAbbrev]
       if (!ns) {
         throw new Error(`Unknown namespace for '${key}' attribute`)
       }

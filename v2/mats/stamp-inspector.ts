@@ -16,6 +16,10 @@ export class StampInspector implements Inspection {
   #bookProps: unknown | undefined
   #options: StampOptions | undefined
 
+  get fixing() {
+    return false
+  }
+
   get isStamp() {
     return this.#isStamp
   }

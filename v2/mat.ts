@@ -39,6 +39,11 @@ export interface StampOptions {
 }
 
 export interface Inspection {
+  /**
+   * If true, the Mat is being used for fixed bindings.
+   */
+  readonly fixing: boolean
+
   readonly isStamp: boolean
   readonly stampCondition: (props: unknown) => boolean
   readonly bookProps: unknown | undefined
@@ -130,7 +135,7 @@ export interface BaseRunnerMat<Events = unknown> extends BaseMat<Events> {
   /**
    * @internal
    */
-  [createRunner]: () => RunnerMat
+  [createRunner]: (parentBindId: string) => RunnerMat
 }
 
 /**
