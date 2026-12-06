@@ -18,6 +18,7 @@ import {
   addChild,
   BuildableRing,
   elementBindId,
+  elementSelector,
   ringType,
   RunnableRing,
   toBinds,
@@ -59,9 +60,11 @@ export function elementRunner(
 ): RunnableRing {
   const bindings = collectChildBinds(children)
   let bindId: string | undefined = undefined
+  let selector: string | undefined = undefined
 
   if (attributes && hasAnyBinds(attributes ?? {})) {
-    bindId = `${element}[data-bf-bind=${mat[getNextElementBindId]()}]`
+    bindId = mat[getNextElementBindId]()
+    selector = `${element}[data-bf-bind=${bindId}]`
 
     let childrenBind: Observable<Component> | undefined = undefined
     let childrenBindMode: ChildrenBindMode | undefined = undefined
@@ -162,7 +165,7 @@ export function elementRunner(
       }
     }
 
-    bindings[bindId] = {
+    bindings[selector] = {
       bind: attributes.bind ?? {},
       events: attributes.events ?? {},
       styleBind: attributes.styleBind ?? {},
@@ -185,6 +188,7 @@ export function elementRunner(
   return {
     [ringType]: 'runnable',
     [elementBindId]: bindId,
+    [elementSelector]: selector,
     [toBinds]: () => (Object.keys(bindings).length > 0 ? bindings : null),
   }
 }
@@ -281,6 +285,8 @@ export function elementBuilder(
   return {
     [ringType]: 'buildable',
     [toBinds]: runner[toBinds],
+    [elementBindId]: bindId,
+    [elementSelector]: runner[elementSelector],
     [addChild]: (container) => {
       container.appendChild(element)
     },

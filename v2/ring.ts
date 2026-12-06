@@ -12,6 +12,7 @@ import { NodeDescription } from './testing/description.js'
 export const ringType = Symbol('ringType')
 export const toBinds = Symbol('toBinds')
 export const elementBindId = Symbol('elementBindId')
+export const elementSelector = Symbol('elementSelector')
 export const toElement = Symbol('toElement')
 export const addChild = Symbol('addChild')
 export const describe = Symbol('describe')
@@ -66,6 +67,7 @@ export const inertRing: InertRing = Object.freeze({
 export interface RunnableRing {
   [ringType]: 'runnable'
   [elementBindId]?: string
+  [elementSelector]?: string
   [toBinds](): Record<string, ElementBindDescription> | null
 }
 
@@ -76,6 +78,8 @@ export interface BuildableRing {
   [ringType]: 'buildable'
   [toBinds](): Record<string, ElementBindDescription> | null
   [toElement](): Element
+  [elementBindId]?: string
+  [elementSelector]?: string
   [addChild](container: Element | DocumentFragment): void
 }
 
