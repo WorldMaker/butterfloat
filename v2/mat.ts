@@ -1,9 +1,14 @@
 /* eslint-disable @typescript-eslint/no-namespace */ // Reasoning: JSX types are weird and "need" namespaces to operate correctly.
 import type { Observable } from 'rxjs'
-import { ButterfloatAttributes, Component, JsxChildren } from './component.js'
+import type {
+  ButterfloatAttributes,
+  Component,
+  JsxChildren,
+} from './component.js'
 import * as JsxInternal from './jsx/internal.js'
-import { Ring } from './ring.js'
+import type { Ring } from './ring.js'
 import type { StampBook } from './stamp-book.js'
+import type { DefaultEvents } from '../events.js'
 
 export const matType = Symbol('matType')
 export const getNextElementBindId = Symbol('getNextElementBindId')
@@ -62,7 +67,7 @@ export interface Inspection {
 /**
  * Context provider for a Butterfloat Component
  */
-export interface BaseMat<Events = unknown> {
+export interface BaseMat<Events = DefaultEvents> {
   /**
    * @internal
    */
@@ -127,7 +132,7 @@ export interface BaseMat<Events = unknown> {
 /**
  * Base interface for Runner and Builder Mats
  */
-export interface BaseRunnerMat<Events = unknown> extends BaseMat<Events> {
+export interface BaseRunnerMat<Events = DefaultEvents> extends BaseMat<Events> {
   /**
    * @internal
    */
@@ -141,7 +146,8 @@ export interface BaseRunnerMat<Events = unknown> extends BaseMat<Events> {
 /**
  * Runner Mat for a Butterfloat Component
  */
-export interface RunnerMat<Events = unknown> extends BaseRunnerMat<Events> {
+export interface RunnerMat<Events = DefaultEvents>
+  extends BaseRunnerMat<Events> {
   /**
    * @internal
    */
@@ -151,7 +157,7 @@ export interface RunnerMat<Events = unknown> extends BaseRunnerMat<Events> {
 /**
  * Tester Mat for a Butterfloat Component
  */
-export interface TesterMat<Events = unknown> extends BaseMat<Events> {
+export interface TesterMat<Events = DefaultEvents> extends BaseMat<Events> {
   /**
    * @internal
    */
@@ -161,7 +167,7 @@ export interface TesterMat<Events = unknown> extends BaseMat<Events> {
 /**
  * Inspector Mat for a Butterfloat Component
  */
-export interface InspectorMat<Events = unknown> extends BaseMat<Events> {
+export interface InspectorMat<Events = DefaultEvents> extends BaseMat<Events> {
   /**
    * @internal
    */
@@ -171,7 +177,8 @@ export interface InspectorMat<Events = unknown> extends BaseMat<Events> {
 /**
  * Builder Mat for a Butterfloat Component
  */
-export interface BuilderMat<Events = unknown> extends BaseRunnerMat<Events> {
+export interface BuilderMat<Events = DefaultEvents>
+  extends BaseRunnerMat<Events> {
   /**
    * @internal
    */
@@ -187,7 +194,7 @@ export interface BuilderMat<Events = unknown> extends BaseRunnerMat<Events> {
  *
  * @see {@link BaseMat}
  */
-export type Mat<Events = unknown> =
+export type Mat<Events = DefaultEvents> =
   | BuilderMat<Events>
   | InspectorMat<Events>
   | TesterMat<Events>
