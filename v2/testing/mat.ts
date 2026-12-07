@@ -24,8 +24,6 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
   // Types here are just for examing test results
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   #effects: Array<[Observable<unknown>, (item: any) => void]> = []
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  #immediateEffects: Array<[Observable<unknown>, (item: any) => void]> = []
   #removal: Observable<unknown> | null = null
   #isStamp = false
   #stampCondition: ((props: Props) => boolean) | null = null
@@ -36,9 +34,6 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
 
   get effects() {
     return this.#effects
-  }
-  get immediateEffects() {
-    return this.#immediateEffects
   }
   get removal() {
     return this.#removal
@@ -70,13 +65,6 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
 
   bindEffect = <T>(observable: Observable<T>, effect: (item: T) => void) => {
     this.#effects.push([observable, effect])
-  }
-
-  bindImmediateEffect = <T>(
-    observable: Observable<T>,
-    effect: (item: T) => void,
-  ) => {
-    this.#immediateEffects.push([observable, effect])
   }
 
   bindRemoval = (observable: Observable<unknown>) => {
@@ -138,11 +126,6 @@ export interface RingDescription<Props = unknown> {
   // Types here are just for examing test results
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   effects: Array<[Observable<unknown>, (item: any) => void]>
-  /**
-   * The immediate effects that were bound during the Component's execution
-   */
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  immediateEffects: Array<[Observable<unknown>, (item: any) => void]>
   /**
    * The removal effect that was bound during the Component's execution
    */
@@ -215,7 +198,6 @@ export function describeRing<Props, Events>(
         ? ring[ringDescribe]()
         : '<non-describable component>',
     effects: mat.effects,
-    immediateEffects: mat.immediateEffects,
     removal: mat.removal,
     isStamp: mat.isStamp,
     stampCondition: mat.stampCondition,

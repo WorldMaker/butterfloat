@@ -14,7 +14,7 @@ tags:
 
 # ~~Interface: DeprecatedChildrenBindable~~
 
-Defined in: [component.ts:88](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L88)
+Defined in: [component.ts:93](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L93)
 
 A JSX node that may produce child Components
 
@@ -29,7 +29,7 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > `optional` **childrenBind?**: [`ChildrenBind`](../type-aliases/ChildrenBind.md)
 
-Defined in: [component.ts:94](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L94)
+Defined in: [component.ts:99](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L99)
 
 Bind children as they are observed.
 
@@ -44,7 +44,7 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > `optional` **childrenBindMode?**: [`ChildrenBindMode`](../type-aliases/ChildrenBindMode.md)
 
-Defined in: [component.ts:100](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L100)
+Defined in: [component.ts:105](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L105)
 
 Mode in which to bind children. Defaults to 'append'.
 

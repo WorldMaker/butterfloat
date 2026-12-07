@@ -16,7 +16,7 @@ tags:
 
 > **jsx**(`element`, `attributes`, ...`children`): [`NodeDescription`](../type-aliases/NodeDescription.md)
 
-Defined in: [jsx.ts:270](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L270)
+Defined in: [jsx.ts:270](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/jsx.ts#L270)
 
 Describe a node. Builder for JSX and TSX transformation.
 

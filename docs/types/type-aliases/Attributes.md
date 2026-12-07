@@ -16,6 +16,6 @@ tags:
 
 > **Attributes** = `Record`\<`string`, `unknown`\>
 
-Defined in: [component.ts:51](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L51)
+Defined in: [component.ts:56](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L56)
 
 Attributes of a Node Description

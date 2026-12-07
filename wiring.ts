@@ -22,6 +22,7 @@ import { makeEventProxy } from './events.js'
 import { Suspense, wireSuspense } from './suspense.js'
 import type { ObservableComponent, WiringContext } from './wiring-context.js'
 import { ErrorBoundary, wireErrorBoundary } from './error-boundary.js'
+import { isImmediate } from './bind.js'
 
 const contextChildrenDescriptions = new WeakMap<
   ComponentContext<unknown>,
@@ -58,8 +59,11 @@ export function wireInternal(
   const componentContext: ComponentContext = {
     bindEffect(observable, effect) {
       context.isStaticComponent = false
+      if (!isImmediate(observable)) {
+        observable = observable.pipe(observeOn(animationFrameScheduler))
+      }
       subscription.add(
-        observable.pipe(observeOn(animationFrameScheduler)).subscribe({
+        observable.subscribe({
           next(value) {
             const promise = effect(value)
             if (promise && 'catch' in promise) {

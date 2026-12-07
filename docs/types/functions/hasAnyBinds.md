@@ -16,7 +16,7 @@ tags:
 
 > **hasAnyBinds**(`description`): `boolean`
 
-Defined in: [component.ts:343](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L343)
+Defined in: [component.ts:348](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L348)
 
 Does an element description have any binds?
 

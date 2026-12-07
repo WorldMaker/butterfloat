@@ -14,7 +14,7 @@ tags:
 
 # Interface: RuntimeOptions
 
-Defined in: [runtime-model.ts:4](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/runtime-model.ts#L4)
+Defined in: [runtime-model.ts:4](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/runtime-model.ts#L4)
 
 Options for how Butterfloat should run
 
@@ -24,6 +24,6 @@ Options for how Butterfloat should run
 
 > `optional` **preserveOnComplete?**: `boolean`
 
-Defined in: [runtime-model.ts:8](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/runtime-model.ts#L8)
+Defined in: [runtime-model.ts:8](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/runtime-model.ts#L8)
 
 Primarily a tool for debugging: Don't remove unbound DOM nodes when components complete.

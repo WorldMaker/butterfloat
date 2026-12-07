@@ -4,6 +4,7 @@ import { ButterfloatAttributes, Component, JsxChildren } from './component.js'
 import * as JsxInternal from './jsx/internal.js'
 import { Ring } from './ring.js'
 import type { StampBook } from './stamp-book.js'
+import { BindObservable } from '../bind.js'
 
 export const matType = Symbol('matType')
 export const componentChildren = Symbol('componentChildren')
@@ -13,9 +14,13 @@ export const getNextElementBindId = Symbol('getNextElementBindId')
  * Handles an effect
  */
 export type EffectHandler = <T>(
-  observable: Observable<T>,
+  observable: BindObservable<T>,
   effect: (item: T) => void | Promise<void>,
 ) => void
+
+/**
+ * Maps a series of effects
+ */
 
 /**
  * JSX function for a Butterfloat Component
@@ -62,10 +67,6 @@ export interface BaseMat<Events = unknown> {
    * Bind an effect.
    */
   bindEffect: EffectHandler
-  /**
-   * Bind an effect that should run without scheduled delays.
-   */
-  bindImmediateEffect: EffectHandler
   /**
    * Bind a removal effect.
    *
