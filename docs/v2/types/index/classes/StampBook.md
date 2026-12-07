@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
-***
+---
 
 [butterfloat](../../index.md) / [index](../index.md) / StampBook
 
@@ -82,7 +82,7 @@ Props
 
 Template
 
-***
+---
 
 ### html()
 
@@ -109,7 +109,7 @@ Document
 
 Document fragment
 
-***
+---
 
 ### load()
 
@@ -131,7 +131,7 @@ Document
 
 `void`
 
-***
+---
 
 ### register()
 
@@ -165,7 +165,7 @@ Indicates if the stamps are used dynamically
 
 `void`
 
-***
+---
 
 ### registerContent()
 
@@ -187,7 +187,7 @@ Built content
 
 `void`
 
-***
+---
 
 ### registerStamp()
 
@@ -239,7 +239,7 @@ Stamp options
 
 `void`
 
-***
+---
 
 ### runtimeCleanup()
 
@@ -253,7 +253,7 @@ Cleanup runtime state, moving dynamic stamps to the weak registry
 
 `void`
 
-***
+---
 
 ### templates()
 
@@ -272,7 +272,7 @@ Templates registered for dynamic stamps in the book
 
 Templates
 
-***
+---
 
 ### unstamped()
 

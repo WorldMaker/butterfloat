@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
-***
+---
 
 [butterfloat](../../index.md) / [index](../index.md) / BuilderMat
 
@@ -42,7 +42,7 @@ Bind multiple effects to a view model.
 
 [`BaseMat`](BaseMat.md).[`bindAllEffects`](BaseMat.md#bindalleffects)
 
-***
+---
 
 ### bindEffect
 
@@ -56,7 +56,7 @@ Bind an effect.
 
 [`BaseMat`](BaseMat.md).[`bindEffect`](BaseMat.md#bindeffect)
 
-***
+---
 
 ### bindRemoval
 
@@ -82,7 +82,7 @@ The component is removed when the observable completes.
 
 [`BaseMat`](BaseMat.md).[`bindRemoval`](BaseMat.md#bindremoval)
 
-***
+---
 
 ### book
 
@@ -96,7 +96,7 @@ Stamp book for the component tree.
 
 [`BaseMat`](BaseMat.md).[`book`](BaseMat.md#book)
 
-***
+---
 
 ### defaultXmlns
 
@@ -110,7 +110,7 @@ Registered default namespace for the component.
 
 [`BaseMat`](BaseMat.md).[`defaultXmlns`](BaseMat.md#defaultxmlns)
 
-***
+---
 
 ### document
 
@@ -120,7 +120,7 @@ Defined in: [v2/mat.ts:174](https://github.com/WorldMaker/butterfloat/blob/b838f
 
 Document for the current build
 
-***
+---
 
 ### events
 
@@ -134,7 +134,7 @@ Events that the component expects to bind.
 
 [`BaseMat`](BaseMat.md).[`events`](BaseMat.md#events-1)
 
-***
+---
 
 ### jsx
 
@@ -148,7 +148,7 @@ JSX function to build appropriate Rings for this Mat
 
 [`BaseMat`](BaseMat.md).[`jsx`](BaseMat.md#jsx)
 
-***
+---
 
 ### mapXmlns
 
@@ -182,7 +182,7 @@ nothing
 
 [`BaseMat`](BaseMat.md).[`mapXmlns`](BaseMat.md#mapxmlns)
 
-***
+---
 
 ### stamp
 
@@ -208,7 +208,7 @@ nothing
 
 [`BaseMat`](BaseMat.md).[`stamp`](BaseMat.md#stamp)
 
-***
+---
 
 ### stampWhen
 
@@ -252,7 +252,7 @@ nothing
 
 [`BaseMat`](BaseMat.md).[`stampWhen`](BaseMat.md#stampwhen)
 
-***
+---
 
 ### xmlns
 

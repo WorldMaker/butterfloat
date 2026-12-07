@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
-***
+---
 
 [butterfloat](../../index.md) / [index](../index.md) / BaseMat
 
@@ -41,7 +41,7 @@ Defined in: [v2/mat.ts:89](https://github.com/WorldMaker/butterfloat/blob/b838fd
 
 Bind multiple effects to a view model.
 
-***
+---
 
 ### bindEffect
 
@@ -51,7 +51,7 @@ Defined in: [v2/mat.ts:85](https://github.com/WorldMaker/butterfloat/blob/b838fd
 
 Bind an effect.
 
-***
+---
 
 ### bindRemoval
 
@@ -73,7 +73,7 @@ The component is removed when the observable completes.
 
 `void`
 
-***
+---
 
 ### book
 
@@ -83,7 +83,7 @@ Defined in: [v2/mat.ts:77](https://github.com/WorldMaker/butterfloat/blob/b838fd
 
 Stamp book for the component tree.
 
-***
+---
 
 ### defaultXmlns
 
@@ -93,7 +93,7 @@ Defined in: [v2/mat.ts:110](https://github.com/WorldMaker/butterfloat/blob/b838f
 
 Registered default namespace for the component.
 
-***
+---
 
 ### events
 
@@ -103,7 +103,7 @@ Defined in: [v2/mat.ts:81](https://github.com/WorldMaker/butterfloat/blob/b838fd
 
 Events that the component expects to bind.
 
-***
+---
 
 ### jsx
 
@@ -113,7 +113,7 @@ Defined in: [v2/mat.ts:99](https://github.com/WorldMaker/butterfloat/blob/b838fd
 
 JSX function to build appropriate Rings for this Mat
 
-***
+---
 
 ### mapXmlns
 
@@ -143,7 +143,7 @@ Default namespace for the component
 
 nothing
 
-***
+---
 
 ### stamp
 
@@ -165,7 +165,7 @@ Mark the component as stable output regardless of props.
 
 nothing
 
-***
+---
 
 ### stampWhen
 
@@ -205,7 +205,7 @@ Optional JSON serializable "canonical" representation of this stamp when booked.
 
 nothing
 
-***
+---
 
 ### xmlns
 
