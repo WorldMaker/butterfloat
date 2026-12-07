@@ -14,7 +14,7 @@ tags:
 
 # ~~Interface: DelayBind~~
 
-Defined in: [component.ts:119](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L119)
+Defined in: [component.ts:124](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L124)
 
 Support for delay binding special properties
 
@@ -29,7 +29,7 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > `optional` **bfDelayValue?**: `Observable`\<`unknown`\>
 
-Defined in: [component.ts:131](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L131)
+Defined in: [component.ts:136](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L136)
 
 Delay scheduled binding for the "value" property.
 

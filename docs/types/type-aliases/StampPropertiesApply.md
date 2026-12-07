@@ -16,7 +16,7 @@ tags:
 
 > **StampPropertiesApply**\<`Props`\> = (`properties`) => `boolean`
 
-Defined in: [stamp-collection.ts:8](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/stamp-collection.ts#L8)
+Defined in: [stamp-collection.ts:8](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/stamp-collection.ts#L8)
 
 Property filter function for a Stamp alternative
 

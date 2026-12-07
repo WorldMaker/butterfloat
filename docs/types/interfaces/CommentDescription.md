@@ -14,7 +14,7 @@ tags:
 
 # Interface: CommentDescription
 
-Defined in: [component.ts:286](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L286)
+Defined in: [component.ts:291](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L291)
 
 Description of the `<Comment>` pseudo-component
 
@@ -24,7 +24,7 @@ Description of the `<Comment>` pseudo-component
 
 > **comment**: `string`
 
-Defined in: [component.ts:288](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L288)
+Defined in: [component.ts:293](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L293)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [component.ts:288](https://github.com/WorldMaker/butterfloat/blob/47
 
 > **type**: `"comment"`
 
-Defined in: [component.ts:287](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L287)
+Defined in: [component.ts:292](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L292)

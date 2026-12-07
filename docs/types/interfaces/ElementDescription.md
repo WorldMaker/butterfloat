@@ -14,7 +14,7 @@ tags:
 
 # Interface: ElementDescription\<Bind\>
 
-Defined in: [component.ts:214](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L214)
+Defined in: [component.ts:219](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L219)
 
 Description of a DOM element and its bindings
 
@@ -34,7 +34,7 @@ Description of a DOM element and its bindings
 
 > **attributes**: [`Attributes`](../type-aliases/Attributes.md)
 
-Defined in: [component.ts:218](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L218)
+Defined in: [component.ts:223](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L223)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [component.ts:218](https://github.com/WorldMaker/butterfloat/blob/47
 
 > **bind**: `Bind`
 
-Defined in: [component.ts:219](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L219)
+Defined in: [component.ts:224](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L224)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [component.ts:219](https://github.com/WorldMaker/butterfloat/blob/47
 
 > **children**: [`JsxChildren`](../type-aliases/JsxChildren.md)
 
-Defined in: [component.ts:206](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L206)
+Defined in: [component.ts:211](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L211)
 
 #### Inherited from
 
@@ -62,7 +62,7 @@ Defined in: [component.ts:206](https://github.com/WorldMaker/butterfloat/blob/47
 
 > `optional` **childrenBind?**: [`ChildrenBind`](../type-aliases/ChildrenBind.md)
 
-Defined in: [component.ts:207](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L207)
+Defined in: [component.ts:212](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L212)
 
 #### Inherited from
 
@@ -74,7 +74,7 @@ Defined in: [component.ts:207](https://github.com/WorldMaker/butterfloat/blob/47
 
 > `optional` **childrenBindMode?**: [`ChildrenBindMode`](../type-aliases/ChildrenBindMode.md)
 
-Defined in: [component.ts:208](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L208)
+Defined in: [component.ts:213](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L213)
 
 #### Inherited from
 
@@ -86,7 +86,7 @@ Defined in: [component.ts:208](https://github.com/WorldMaker/butterfloat/blob/47
 
 > **classBind**: [`ClassBind`](../type-aliases/ClassBind.md)
 
-Defined in: [component.ts:234](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L234)
+Defined in: [component.ts:239](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L239)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [component.ts:234](https://github.com/WorldMaker/butterfloat/blob/47
 
 > **element**: `string`
 
-Defined in: [component.ts:217](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L217)
+Defined in: [component.ts:222](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L222)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [component.ts:217](https://github.com/WorldMaker/butterfloat/blob/47
 
 > **events**: [`DefaultEvents`](../type-aliases/DefaultEvents.md)
 
-Defined in: [component.ts:226](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L226)
+Defined in: [component.ts:231](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L231)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [component.ts:226](https://github.com/WorldMaker/butterfloat/blob/47
 
 > **immediateBind**: `Bind`
 
-Defined in: [component.ts:225](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L225)
+Defined in: [component.ts:230](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L230)
 
 Immediately bind an observable to a DOM property.
 
@@ -125,7 +125,7 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > **immediateClassBind**: [`ClassBind`](../type-aliases/ClassBind.md)
 
-Defined in: [component.ts:240](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L240)
+Defined in: [component.ts:245](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L245)
 
 Immediately bind a boolean observable to the appearance of a class in classList.
 
@@ -140,7 +140,7 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > **immediateStyleBind**: [`DefaultStyleBind`](../type-aliases/DefaultStyleBind.md)
 
-Defined in: [component.ts:233](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L233)
+Defined in: [component.ts:238](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L238)
 
 Immediately bind an observable to a style property.
 
@@ -155,7 +155,7 @@ https://worldmaker.net/butterfloat/guides/migration-2/
 
 > **styleBind**: [`DefaultStyleBind`](../type-aliases/DefaultStyleBind.md)
 
-Defined in: [component.ts:227](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L227)
+Defined in: [component.ts:232](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L232)
 
 ***
 
@@ -163,4 +163,4 @@ Defined in: [component.ts:227](https://github.com/WorldMaker/butterfloat/blob/47
 
 > **type**: `"element"`
 
-Defined in: [component.ts:216](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L216)
+Defined in: [component.ts:221](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L221)
