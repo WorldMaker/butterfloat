@@ -269,6 +269,76 @@ function Garden(
 }
 ```
 
+## Binding a Complex View Model
+
+As you add more events to your view model it might start to feel like
+the `bindEffect` calls start to add up and feel repetitive. A shortcut
+`bindAllEffects` is provided for binding any number of observables to
+the functions provided by a view model.
+
+Say we added a `trimHedges` option to the View Model:
+
+```ts
+export class GardenState {
+  // …
+
+  // *** Activities ***
+
+  rake(_: PointerEvent) {
+    this.#setMoney((money) => money - 0.15)
+    this.#setLabor((labor) => labor + 0.3)
+  }
+
+  trimHedges(_: PointerEvent) {
+    this.#setMoney((money) => money - 0.1)
+    this.#setLabor((labor) => labor + 0.2)
+  }
+}
+```
+
+Our component can use `bindAllEffects` like so:
+
+```ts
+interface GardenEvents {
+  rake: ObservableEvent<PointerEvent>
+  trimHedges: ObservableEvent<PointerEvent>
+}
+
+function Garden(
+  _props: unknown,
+  { bindAllEffects, events, jsx }: jsx.Mat<GardenEvents>,
+) {
+  const vm = new GardenState()
+
+  bindAllEffects(vm, {
+    rake: events.rake,
+    trimHedges: events.trimHedges,
+  })
+
+  return (
+    <div className="garden">
+      <div className="stat-label">Money</div>
+      <progress
+        title="Money"
+        bind={{ value: vm.money, innerText: vm.moneyPercent }}
+      />
+      <div className="stat-label">Labor</div>
+      <progress
+        title="Labor"
+        bind={{ value: vm.labor, innerText: vm.laborPercent }}
+      />
+      <div className="section-label">Activities</div>
+      <button type="button" events={{ click: events.rake }}>
+        Rake
+      </button>
+      <button type="button" events={{ click: events.trimHedges }}>
+        Trim Hedges
+      </button>
+    </div>
+  )
+}
+```
+
 ## Next Steps
 
 With the basics of State Management down, we can more easily discuss
