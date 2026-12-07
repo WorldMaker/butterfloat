@@ -11,7 +11,7 @@ export class StampInspectorMat implements InspectorMat {
   [matType] = 'inspector' as const;
   [getNextElementBindId] = () => 'inspector-bind-id'
   bindEffect = () => {}
-  bindImmediateEffect = () => {}
+  bindAllEffects = () => {}
   bindRemoval = () => {}
   book = new StampBook('inspector')
   get defaultXmlns() {

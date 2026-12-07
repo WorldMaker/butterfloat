@@ -5,6 +5,7 @@ import {
   getNextElementBindId,
   TesterMat as ITesterMat,
   matType,
+  MappableObservables,
 } from '../mat.js'
 import { ButterfloatAttributes, Component, JsxChildren } from '../component.js'
 import { Ring, describe as ringDescribe, ringType } from '../ring.js'
@@ -65,6 +66,25 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
 
   bindEffect = <T>(observable: Observable<T>, effect: (item: T) => void) => {
     this.#effects.push([observable, effect])
+  }
+
+  bindAllEffects = <T>(vm: T, effects: MappableObservables<T>) => {
+    for (const [key, value] of Object.entries<Observable<unknown> | undefined>(
+      effects,
+    )) {
+      if (!value) {
+        continue
+      }
+      this.#effects.push([
+        value,
+        (args: unknown) =>
+          Array.isArray(args)
+            ? // eslint-disable-next-line @typescript-eslint/no-explicit-any
+              (vm as unknown as any)[key](...args)
+            : // eslint-disable-next-line @typescript-eslint/no-explicit-any
+              (vm as unknown as any)[key](args),
+      ])
+    }
   }
 
   bindRemoval = (observable: Observable<unknown>) => {
