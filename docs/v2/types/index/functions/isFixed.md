@@ -16,7 +16,7 @@ tags:
 
 > **isFixed**\<`T`\>(`observable`): `observable is MetaObservable<T>`
 
-Defined in: [bind.ts:30](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/bind.ts#L30)
+Defined in: [bind.ts:30](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/bind.ts#L30)
 
 Is the observable fixed?
 

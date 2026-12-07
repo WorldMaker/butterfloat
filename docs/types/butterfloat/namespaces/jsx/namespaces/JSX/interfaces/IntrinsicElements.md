@@ -14,7 +14,7 @@ tags:
 
 # Interface: IntrinsicElements
 
-Defined in: [jsx.ts:147](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L147)
+Defined in: [jsx.ts:147](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/jsx.ts#L147)
 
 JSX "intrinsic" elements (HTML elements for DOM binding)
 

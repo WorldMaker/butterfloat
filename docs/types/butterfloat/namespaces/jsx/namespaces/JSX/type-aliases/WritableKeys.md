@@ -16,7 +16,7 @@ tags:
 
 > **WritableKeys**\<`T`\> = `{ [P in keyof T]-?: IfEquals<{ [Q in P]: T[P] }, { -readonly [Q in P]: T[P] }, P> }`\[keyof `T`\]
 
-Defined in: [jsx.ts:56](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/jsx.ts#L56)
+Defined in: [jsx.ts:56](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/jsx.ts#L56)
 
 Collect the writable keys of a type.
 

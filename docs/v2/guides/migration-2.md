@@ -29,6 +29,7 @@ downstream compatibility breaks:
 - The runtime `jsx` function may be destructured from `jsx.Mat`
 - The return type of `jsx` is no longer `NodeDescription`
 - `immediateBind` attributes were removed for the `immediate()` marker
+- `bindImmediateEffect` function was removed for the `immediate()` marker
 - XML Namespaces need to be pre-registered with `jsx.Mat`
 - Fragments and Components no longer support `childrenBind`
 - Boundary components (`ErrorBoundary` and `Suspense`) have become
@@ -74,6 +75,9 @@ warnings to switch to the new style of immediate binds.
 …
 - <progress bind={{ bfDelayValue: myValue }} />
 + <progress bind={{ value: delayed(myValue) }} />
+…
+- bindImmediateEffect(sourceObservable, effectHandler)
++ bindEffect(immediate(sourceObservable), effectHandler)
 ```
 
 ### 2. Update Imports

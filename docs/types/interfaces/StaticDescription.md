@@ -14,7 +14,7 @@ tags:
 
 # Interface: StaticDescription
 
-Defined in: [component.ts:271](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L271)
+Defined in: [component.ts:276](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L276)
 
 Description of the `<Static>` pseudo-component
 
@@ -24,7 +24,7 @@ Description of the `<Static>` pseudo-component
 
 > **element**: `Element`
 
-Defined in: [component.ts:273](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L273)
+Defined in: [component.ts:278](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L278)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [component.ts:273](https://github.com/WorldMaker/butterfloat/blob/47
 
 > **type**: `"static"`
 
-Defined in: [component.ts:272](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L272)
+Defined in: [component.ts:277](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L277)

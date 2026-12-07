@@ -6,6 +6,7 @@ import {
   TesterMat as ITesterMat,
   matType,
   inspect,
+  MappableObservables,
 } from '../mat.js'
 import { FullInspector } from '../mats/full-inspector.js'
 import { ButterfloatAttributes, Component, JsxChildren } from '../component.js'
@@ -27,15 +28,10 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
   // Types here are just for examing test results
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   #effects: Array<[Observable<unknown>, (item: any) => void]> = []
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  #immediateEffects: Array<[Observable<unknown>, (item: any) => void]> = []
   #removal: Observable<unknown> | null = null
 
   get effects() {
     return this.#effects
-  }
-  get immediateEffects() {
-    return this.#immediateEffects
   }
   get removal() {
     return this.#removal
@@ -69,11 +65,23 @@ export class TesterMat<Events, Props> implements ITesterMat<Events> {
     this.#effects.push([observable, effect])
   }
 
-  bindImmediateEffect = <T>(
-    observable: Observable<T>,
-    effect: (item: T) => void,
-  ) => {
-    this.#immediateEffects.push([observable, effect])
+  bindAllEffects = <T>(vm: T, effects: MappableObservables<T>) => {
+    for (const [key, value] of Object.entries<Observable<unknown> | undefined>(
+      effects,
+    )) {
+      if (!value) {
+        continue
+      }
+      this.#effects.push([
+        value,
+        (args: unknown) =>
+          Array.isArray(args)
+            ? // eslint-disable-next-line @typescript-eslint/no-explicit-any
+              (vm as unknown as any)[key](...args)
+            : // eslint-disable-next-line @typescript-eslint/no-explicit-any
+              (vm as unknown as any)[key](args),
+      ])
+    }
   }
 
   bindRemoval = (observable: Observable<unknown>) => {
@@ -133,11 +141,6 @@ export interface RingDescription<Props = unknown> {
   // Types here are just for examing test results
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   effects: Array<[Observable<unknown>, (item: any) => void]>
-  /**
-   * The immediate effects that were bound during the Component's execution
-   */
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  immediateEffects: Array<[Observable<unknown>, (item: any) => void]>
   /**
    * The removal effect that was bound during the Component's execution
    */
@@ -210,7 +213,6 @@ export function describeRing<Props, Events>(
         ? ring[ringDescribe]()
         : '<non-describable component>',
     effects: mat.effects,
-    immediateEffects: mat.immediateEffects,
     removal: mat.removal,
     isStamp: mat.isStamp,
     stampCondition: mat.stampCondition,

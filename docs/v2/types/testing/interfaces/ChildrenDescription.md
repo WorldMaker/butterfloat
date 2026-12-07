@@ -14,7 +14,7 @@ tags:
 
 # Interface: ChildrenDescription
 
-Defined in: [v2/testing/description.ts:110](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/description.ts#L110)
+Defined in: [v2/testing/description.ts:110](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L110)
 
 Description of the `<Children>` pseudo-component
 
@@ -24,7 +24,7 @@ Description of the `<Children>` pseudo-component
 
 > `optional` **context?**: [`Mat`](../../index/type-aliases/Mat.md)\<`unknown`\>
 
-Defined in: [v2/testing/description.ts:118](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/description.ts#L118)
+Defined in: [v2/testing/description.ts:118](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L118)
 
 The context for the children
 
@@ -34,6 +34,6 @@ The context for the children
 
 > **type**: `"children"`
 
-Defined in: [v2/testing/description.ts:114](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/description.ts#L114)
+Defined in: [v2/testing/description.ts:114](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L114)
 
 The type of the description

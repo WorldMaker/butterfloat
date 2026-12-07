@@ -9,6 +9,7 @@ import * as JsxInternal from './jsx/internal.js'
 import type { Ring } from './ring.js'
 import type { StampBook } from './stamp-book.js'
 import type { DefaultEvents } from '../events.js'
+import { BindObservable } from '../bind.js'
 
 export const matType = Symbol('matType')
 export const getNextElementBindId = Symbol('getNextElementBindId')
@@ -20,9 +21,29 @@ export const inspect = Symbol('inspect')
  * Handles an effect
  */
 export type EffectHandler = <T>(
-  observable: Observable<T>,
+  observable: BindObservable<T>,
   effect: (item: T) => void | Promise<void>,
 ) => void
+
+/**
+ * Observables that are mappable to view model keys
+ */
+export type MappableObservables<T> = {
+  [P in keyof T]?: T[P] extends (...args: infer R) => void | Promise<void>
+    ? R extends [infer U]
+      ? BindObservable<U>
+      : BindObservable<R>
+    : never
+}
+
+/**
+ * Map multiple effects to a view model
+ */
+export type EffectMapper = <T>(vm: T, effects: MappableObservables<T>) => void
+
+/**
+ * Maps a series of effects
+ */
 
 /**
  * JSX function for a Butterfloat Component
@@ -91,9 +112,9 @@ export interface BaseMat<Events = DefaultEvents> {
    */
   bindEffect: EffectHandler
   /**
-   * Bind an effect that should run without scheduled delays.
+   * Bind multiple effects to a view model.
    */
-  bindImmediateEffect: EffectHandler
+  bindAllEffects: EffectMapper
   /**
    * Bind a removal effect.
    *

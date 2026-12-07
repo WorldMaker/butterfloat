@@ -22,6 +22,12 @@ Builder for JSX and TSX transformation.
 
 ## References
 
+### Children
+
+Renames and re-exports [JsxChildren](../../../index/type-aliases/JsxChildren.md)
+
+---
+
 ### Mat
 
 Re-exports [Mat](../../../index/type-aliases/Mat.md)

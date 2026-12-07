@@ -16,7 +16,7 @@ tags:
 
 > **BindObservable**\<`T`\> = [`MetaObservable`](MetaObservable.md)\<`T`\> \| `Observable`\<`T`\>
 
-Defined in: [bind.ts:23](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/bind.ts#L23)
+Defined in: [bind.ts:23](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/bind.ts#L23)
 
 An Observable that may or may not be fixed
 

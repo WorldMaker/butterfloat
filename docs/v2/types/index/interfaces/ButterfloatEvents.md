@@ -14,7 +14,7 @@ tags:
 
 # Interface: ButterfloatEvents
 
-Defined in: [events.ts:15](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/events.ts#L15)
+Defined in: [events.ts:15](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/events.ts#L15)
 
 DOM events unique to Butterfloat
 
@@ -24,7 +24,7 @@ DOM events unique to Butterfloat
 
 > `optional` **bfDomAttach?**: [`ObservableEvent`](../type-aliases/ObservableEvent.md)\<`HTMLElement`\>
 
-Defined in: [events.ts:20](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/events.ts#L20)
+Defined in: [events.ts:20](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/events.ts#L20)
 
 Observe the raw HTMLElement. Useful as a last resort or for working on
 boundaries to vanilla JS components.

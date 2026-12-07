@@ -14,7 +14,7 @@ tags:
 
 # Interface: ComponentContext\<Events\>
 
-Defined in: [component.ts:17](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L17)
+Defined in: [component.ts:17](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L17)
 
 Context for a component. Dependency injection mechanism for
 effect binders and events proxies.
@@ -31,15 +31,22 @@ effect binders and events proxies.
 
 > **bindEffect**: [`EffectHandler`](../type-aliases/EffectHandler.md)
 
-Defined in: [component.ts:19](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L19)
+Defined in: [component.ts:19](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L19)
 
 ***
 
-### bindImmediateEffect
+### ~~bindImmediateEffect~~
 
 > **bindImmediateEffect**: [`EffectHandler`](../type-aliases/EffectHandler.md)
 
-Defined in: [component.ts:20](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L20)
+Defined in: [component.ts:25](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L25)
+
+Bind an effect that runs immediately when the observable emits.
+
+#### Deprecated
+
+Use `bindEffect` with the `immediate()` helper instead
+https://worldmaker.net/butterfloat/guides/migration-2/
 
 ***
 
@@ -47,4 +54,4 @@ Defined in: [component.ts:20](https://github.com/WorldMaker/butterfloat/blob/471
 
 > **events**: `Events`
 
-Defined in: [component.ts:18](https://github.com/WorldMaker/butterfloat/blob/4712eecd35289e0cf753a219bf2d6b1410e91ea7/component.ts#L18)
+Defined in: [component.ts:18](https://github.com/WorldMaker/butterfloat/blob/4bfb90275c0897a7d4f176f3894e39efc56f5cab/component.ts#L18)

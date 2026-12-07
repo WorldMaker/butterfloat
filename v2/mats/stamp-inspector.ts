@@ -58,7 +58,7 @@ export class StampInspectorMat implements InspectorMat {
   [inspect] = new StampInspector();
   [getNextElementBindId] = () => 'inspector-bind-id'
   bindEffect = () => {}
-  bindImmediateEffect = () => {}
+  bindAllEffects = () => {}
   bindRemoval = () => {}
   book = new StampBook('inspector')
   get defaultXmlns() {

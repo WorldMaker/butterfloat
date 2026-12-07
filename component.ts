@@ -1,12 +1,12 @@
 import type { Observable } from 'rxjs'
 import type { ButterfloatEvents, DefaultEvents } from './events.js'
-import { BindObservable } from './bind.js'
+import type { BindObservable } from './bind.js'
 
 /**
  * Handles an effect
  */
 export type EffectHandler = <T>(
-  observable: Observable<T>,
+  observable: BindObservable<T>,
   effect: (item: T) => void | Promise<void>,
 ) => void
 
@@ -17,6 +17,11 @@ export type EffectHandler = <T>(
 export interface ComponentContext<Events = DefaultEvents> {
   events: Events
   bindEffect: EffectHandler
+  /**
+   * Bind an effect that runs immediately when the observable emits.
+   * @deprecated Use `bindEffect` with the `immediate()` helper instead
+   * https://worldmaker.net/butterfloat/guides/migration-2/
+   */
   bindImmediateEffect: EffectHandler
 }
 
