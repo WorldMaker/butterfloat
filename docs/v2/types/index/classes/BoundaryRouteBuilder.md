@@ -8,20 +8,19 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [index](../index.md) / BoundaryRouteBuilder
 
 # Class: BoundaryRouteBuilder
 
-Defined in: [v2/route.ts:183](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L183)
+Defined in: [v2/route.ts:183](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L183)
 
 Fluent, mutable builder for boundary routes
 
 Shortcut: `boundary()`
 
 Example usage:
-
 ```ts
 const routes = boundary()
   .withErrorMode('prepend')
@@ -50,7 +49,7 @@ const routes = boundary()
 
 > **build**(): [`ChildRoutes`](../interfaces/ChildRoutes.md)
 
-Defined in: [v2/route.ts:238](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L238)
+Defined in: [v2/route.ts:238](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L238)
 
 Build the child routes
 
@@ -60,13 +59,13 @@ Build the child routes
 
 Child routes for childrenBind
 
----
+***
 
 ### onComplete()
 
 > **onComplete**(`component`, `mode?`): `this`
 
-Defined in: [v2/route.ts:225](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L225)
+Defined in: [v2/route.ts:225](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L225)
 
 Add a completion boundary component
 
@@ -92,13 +91,13 @@ Child binding mode for the completion boundary component
 
 this
 
----
+***
 
 ### onError()
 
 > **onError**\<`Props`\>(`map`, `component`, `bookProps?`): `this`
 
-Defined in: [v2/route.ts:208](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L208)
+Defined in: [v2/route.ts:208](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L208)
 
 Add an error boundary route
 
@@ -134,13 +133,13 @@ Optional JSON serializable props for the error component's stamp variant
 
 this
 
----
+***
 
 ### withErrorMode()
 
 > **withErrorMode**(`mode`): `this`
 
-Defined in: [v2/route.ts:196](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L196)
+Defined in: [v2/route.ts:196](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L196)
 
 Set the child binding mode for the error boundary
 

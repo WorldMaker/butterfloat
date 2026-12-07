@@ -8,13 +8,13 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [testing](../index.md) / FragmentDescription
 
 # Interface: FragmentDescription
 
-Defined in: [v2/testing/description.ts:96](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/description.ts#L96)
+Defined in: [v2/testing/description.ts:96](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L96)
 
 Description of a Fragment (the `<Fragment>` pseudo-component which powers `<></>` fragment notation)
 
@@ -24,16 +24,16 @@ Description of a Fragment (the `<Fragment>` pseudo-component which powers `<></>
 
 > **children**: [`JsxChildrenDescription`](../type-aliases/JsxChildrenDescription.md)
 
-Defined in: [v2/testing/description.ts:104](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/description.ts#L104)
+Defined in: [v2/testing/description.ts:104](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L104)
 
 The children of the fragment
 
----
+***
 
 ### type
 
 > **type**: `"fragment"`
 
-Defined in: [v2/testing/description.ts:100](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/testing/description.ts#L100)
+Defined in: [v2/testing/description.ts:100](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L100)
 
 The type of the description

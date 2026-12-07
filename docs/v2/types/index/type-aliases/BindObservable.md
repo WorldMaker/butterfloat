@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [index](../index.md) / BindObservable
 
@@ -16,7 +16,7 @@ tags:
 
 > **BindObservable**\<`T`\> = [`MetaObservable`](MetaObservable.md)\<`T`\> \| `Observable`\<`T`\>
 
-Defined in: [bind.ts:23](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/bind.ts#L23)
+Defined in: [bind.ts:23](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/bind.ts#L23)
 
 An Observable that may or may not be fixed
 

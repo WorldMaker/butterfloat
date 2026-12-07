@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../../../../../index.md)
 
----
+***
 
 [butterfloat](../../../../../../index.md) / [svg](../../../../../index.md) / [jsx](../../../index.md) / [JSX](../index.md) / SvgElementAttributes
 
@@ -16,7 +16,7 @@ tags:
 
 > **SvgElementAttributes**\<`T`\> = \{ \[Property in WritableKeys\<T\> as T\[Property\] extends string \| number \| null \| undefined ? Property : never\]?: T\[Property\] \}
 
-Defined in: [v2/jsx/svg.ts:42](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/jsx/svg.ts#L42)
+Defined in: [v2/jsx/svg.ts:42](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/jsx/svg.ts#L42)
 
 Attributes of an SVG Element
 

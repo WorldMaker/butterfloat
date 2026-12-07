@@ -8,15 +8,15 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [index](../index.md) / Component
 
 # Type Alias: Component\<Props, Events\>
 
-> **Component**\<`Props`, `Events`\> = (`props`, `mat`) => [`Ring`](Ring.md)
+> **Component**\<`Props`, `Events`\> = (`props`, `mat`, ...`children`) => [`Ring`](Ring.md)
 
-Defined in: [v2/component.ts:13](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/component.ts#L13)
+Defined in: [v2/component.ts:13](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L13)
 
 A Butterfloat Component provided properties and additional context-sensitive tools
 
@@ -39,6 +39,10 @@ A Butterfloat Component provided properties and additional context-sensitive too
 ### mat
 
 [`Mat`](Mat.md)\<`Events`\>
+
+### children
+
+...[`JsxChildren`](JsxChildren.md)
 
 ## Returns
 

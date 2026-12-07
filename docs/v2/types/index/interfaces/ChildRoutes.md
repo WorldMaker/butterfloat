@@ -8,13 +8,13 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [index](../index.md) / ChildRoutes
 
 # Interface: ChildRoutes
 
-Defined in: [v2/route.ts:146](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L146)
+Defined in: [v2/route.ts:146](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L146)
 
 Child Routes
 
@@ -26,46 +26,46 @@ A collection of routes that can be used to bind child components to a parent com
 
 > `optional` **complete?**: [`CompleteRoutes`](CompleteRoutes.md)
 
-Defined in: [v2/route.ts:162](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L162)
+Defined in: [v2/route.ts:162](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L162)
 
 Routes for a completion boundary
 
----
+***
 
 ### error?
 
 > `optional` **error?**: [`ErrorRoutes`](ErrorRoutes.md)
 
-Defined in: [v2/route.ts:158](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L158)
+Defined in: [v2/route.ts:158](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L158)
 
 Routes for an error boundary
 
----
+***
 
 ### onlyFixed?
 
 > `optional` **onlyFixed?**: `boolean`
 
-Defined in: [v2/route.ts:166](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L166)
+Defined in: [v2/route.ts:166](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L166)
 
 Whether only a fixed (may complete) route is present
 
----
+***
 
 ### routes?
 
 > `optional` **routes?**: [`Routes`](Routes.md)\<`any`\>
 
-Defined in: [v2/route.ts:150](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L150)
+Defined in: [v2/route.ts:150](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L150)
 
 Routes for an observable input
 
----
+***
 
 ### suspend?
 
 > `optional` **suspend?**: [`SuspendRoutes`](SuspendRoutes.md)
 
-Defined in: [v2/route.ts:154](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/route.ts#L154)
+Defined in: [v2/route.ts:154](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L154)
 
 Routes for a suspension boundary

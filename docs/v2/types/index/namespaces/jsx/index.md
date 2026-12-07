@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../../index.md)
 
----
+***
 
 [butterfloat](../../../index.md) / [index](../../index.md) / jsx
 
@@ -21,6 +21,12 @@ Builder for JSX and TSX transformation.
 - [JSX](namespaces/JSX/index.md)
 
 ## References
+
+### Children
+
+Renames and re-exports [JsxChildren](../../type-aliases/JsxChildren.md)
+
+***
 
 ### Mat
 

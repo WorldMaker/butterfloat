@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../../../../../index.md)
 
----
+***
 
 [butterfloat](../../../../../../index.md) / [svg](../../../../../index.md) / [jsx](../../../index.md) / [JSX](../index.md) / SvgEvents
 
@@ -16,7 +16,7 @@ tags:
 
 > **SvgEvents**\<`EventMap`\> = `{ [Property in keyof EventMap]?: ObservableEvent<EventMap[Property]> }`
 
-Defined in: [v2/jsx/svg.ts:68](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/jsx/svg.ts#L68)
+Defined in: [v2/jsx/svg.ts:68](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/jsx/svg.ts#L68)
 
 Bindable DOM events
 
