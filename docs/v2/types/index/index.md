@@ -32,7 +32,6 @@ tags:
 - [ButterfloatEvents](interfaces/ButterfloatEvents.md)
 - [ButterfloatIntrinsicAttributes](interfaces/ButterfloatIntrinsicAttributes.md)
 - [ChildrenBindable](interfaces/ChildrenBindable.md)
-- [ChildrenProperties](interfaces/ChildrenProperties.md)
 - [ChildRoutes](interfaces/ChildRoutes.md)
 - [CommentProperties](interfaces/CommentProperties.md)
 - [CompleteRoutes](interfaces/CompleteRoutes.md)
@@ -78,7 +77,6 @@ tags:
 
 - [boundary](functions/boundary.md)
 - [butterfly](functions/butterfly.md)
-- [Children](functions/Children.md)
 - [Comment](functions/Comment.md)
 - [delayed](functions/delayed.md)
 - [Empty](functions/Empty.md)

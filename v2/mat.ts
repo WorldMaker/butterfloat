@@ -19,6 +19,22 @@ export type EffectHandler = <T>(
 ) => void
 
 /**
+ * Observables that are mappable to view model keys
+ */
+export type MappableObservables<T> = {
+  [P in keyof T]?: T[P] extends (...args: infer R) => void | Promise<void>
+    ? R extends [infer U]
+      ? BindObservable<U>
+      : BindObservable<R>
+    : never
+}
+
+/**
+ * Map multiple effects to a view model
+ */
+export type EffectMapper = <T>(vm: T, effects: MappableObservables<T>) => void
+
+/**
  * Maps a series of effects
  */
 
@@ -67,6 +83,10 @@ export interface BaseMat<Events = unknown> {
    * Bind an effect.
    */
   bindEffect: EffectHandler
+  /**
+   * Bind multiple effects to a view model.
+   */
+  bindAllEffects: EffectMapper
   /**
    * Bind a removal effect.
    *

@@ -16,6 +16,6 @@ tags:
 
 > **Ring** = `InertRing` \| `RunnableRing` \| `BuildableRing` \| `DescribableRing`
 
-Defined in: [v2/ring.ts:53](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/ring.ts#L53)
+Defined in: [v2/ring.ts:50](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/ring.ts#L50)
 
 Component output state

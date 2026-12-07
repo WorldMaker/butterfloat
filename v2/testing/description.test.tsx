@@ -1,5 +1,5 @@
 import { JSDOM } from 'jsdom'
-import { deepEqual } from 'node:assert/strict'
+import { deepEqual, equal } from 'node:assert/strict'
 import { describe, it } from 'node:test'
 import { NEVER, type Observable, of } from 'rxjs'
 import type { NodeDescription } from './description.js'
@@ -438,5 +438,38 @@ describe('description', () => {
       classBind: { myClass: immediateValue },
     }
     deepEqual(test, expected)
+  })
+
+  it('describes a complex vm bind', () => {
+    const vm = {
+      a: (_test: string) => {},
+      b: (_test: boolean) => {},
+      c: (_test: number, _flag: boolean) => {},
+      hello: 'there',
+      d: (_test: string) => {},
+    }
+    function TestComponent(_: unknown, { jsx, bindAllEffects }: jsx.Mat) {
+      bindAllEffects(vm, {
+        a: of('test'),
+        b: immediate(of(true)),
+        c: of([1, true]),
+      })
+      return <h1 />
+    }
+    const { description: test, effects } = describeRing({}, {}, TestComponent)
+    const expected: NodeDescription = {
+      type: 'element',
+      element: 'h1',
+      attributes: {},
+      bind: {},
+      children: [],
+      childrenBind: undefined,
+      childrenBindMode: undefined,
+      events: {},
+      styleBind: {},
+      classBind: {},
+    }
+    deepEqual(test, expected)
+    equal(effects.length, 3)
   })
 })

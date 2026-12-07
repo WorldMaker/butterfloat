@@ -16,6 +16,6 @@ tags:
 
 > **DefaultBind** = `Record`\<`string`, [`BindObservable`](BindObservable.md)\<`unknown`\>\>
 
-Defined in: [v2/component.ts:65](https://github.com/WorldMaker/butterfloat/blob/7849bf0bfb700e4893ad8489b042f095d8dec07f/v2/component.ts#L65)
+Defined in: [v2/component.ts:66](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L66)
 
 Default bind attribute accepted binds
