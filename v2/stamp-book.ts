@@ -2,10 +2,24 @@ import { Component } from './component.js'
 import { StampOptions } from './mat.js'
 import { StampInspectorMat } from './mats/stamp-inspector.js'
 
-interface StampMeta extends StampOptions {
-  dynamicUsage?: boolean
-  mainContent?: boolean
+export interface NoStamp {
+  type: 'no-stamp'
+  componentId?: string
 }
+
+export interface MainContentStamp {
+  type: 'main-content'
+  componentId: string
+}
+
+export interface Stamp extends StampOptions {
+  type: 'stamp'
+  componentId: string
+  dynamicUsage?: boolean
+  stamp: HTMLTemplateElement
+}
+
+export type StampMeta = NoStamp | MainContentStamp | Stamp
 
 /**
  * Property filter function for a Stamp alternative
@@ -13,9 +27,7 @@ interface StampMeta extends StampOptions {
 // Want to be forgiving in what we accept
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export type StampPropertiesApply<Props = any> = (properties: Props) => boolean
-type StampAlternatives = Array<
-  [StampPropertiesApply, HTMLTemplateElement, StampMeta]
->
+type StampAlternatives = Array<[StampPropertiesApply, Stamp]>
 
 type BookProps = [props: unknown, dynamicUsage?: boolean]
 
@@ -63,8 +75,8 @@ export class StampBook {
       .values()
       .flatMap((component) =>
         component.stamps
-          .filter(([, , meta]) => meta?.dynamicUsage)
-          .map(([, template]) => template),
+          .filter(([, meta]) => meta.dynamicUsage)
+          .map(([, meta]) => meta.stamp),
       )
   }
 
@@ -195,7 +207,7 @@ export class StampBook {
                   apply(props),
                 )
                 if (existingStamp) {
-                  existingStamp[2].dynamicUsage ||= Boolean(dynamicUsage)
+                  existingStamp[1].dynamicUsage ||= Boolean(dynamicUsage)
                   return false
                 }
                 return true
@@ -218,10 +230,12 @@ export class StampBook {
       component(props, inspector)
       stamps.push([
         inspector.stampCondition,
-        template,
         {
+          type: 'stamp',
           ...(inspector.stampOptions ?? {}),
+          componentId: id,
           dynamicUsage: Boolean(dynamicUsage),
+          stamp: template,
         },
       ])
     }
@@ -277,7 +291,16 @@ export class StampBook {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       ([props, dynamic]) => condition(props as any) && dynamic,
     )
-    existing.stamps.push([condition, template, { ...options, dynamicUsage }])
+    existing.stamps.push([
+      condition,
+      {
+        type: 'stamp',
+        ...options,
+        dynamicUsage,
+        stamp: template,
+        componentId: existing.id,
+      },
+    ])
     existing.bookProps =
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       existing.bookProps?.filter(([props]) => !condition(props as any)) ?? []
@@ -292,7 +315,7 @@ export class StampBook {
     this.#contentBinds.clear()
     for (const [component, bookComponent] of this.#registry.entries()) {
       bookComponent.stamps = bookComponent.stamps.filter(
-        ([, , options]) => options.dynamicUsage,
+        ([, meta]) => meta.dynamicUsage,
       )
       if (bookComponent.stamps.length > 0) {
         this.#weakRegistry.set(component, bookComponent)
@@ -303,56 +326,29 @@ export class StampBook {
   }
 
   /**
-   * Test if a stamp exists for the given component and props
-   * @param component Component
-   * @param props Props
-   * @returns Stamp meta if the stamp is in the book, false otherwise
-   */
-  hasStamp(
-    component: Component,
-    props: unknown,
-    bindId?: string,
-  ): StampMeta | false {
-    const bookComponent =
-      this.#weakRegistry.get(component) ?? this.#registry.get(component)
-    if (!bookComponent) {
-      return false
-    }
-    if (!this.#runtime) {
-      const contentBinds =
-        this.#contentBinds.get(bookComponent.id) ?? new Set<string>()
-      if (bindId && !contentBinds.has(bindId)) {
-        return { mainContent: true }
-      }
-    }
-    for (const [condition, , meta] of bookComponent.stamps) {
-      if (condition(props)) {
-        return meta
-      }
-    }
-    return false
-  }
-
-  /**
    * Get a specific stamp
    * @param component Component
    * @param props Props
    * @returns Template
    */
-  getStamp(
-    component: Component,
-    props: unknown,
-  ): HTMLTemplateElement | undefined {
+  getStamp(component: Component, props: unknown, bindId?: string): StampMeta {
     const bookComponent =
       this.#weakRegistry.get(component) ?? this.#registry.get(component)
     if (!bookComponent) {
-      return undefined
+      return { type: 'no-stamp' }
     }
-    for (const [condition, template] of bookComponent.stamps) {
-      if (condition(props)) {
-        return template
+    if (!this.#runtime) {
+      const contentBinds =
+        this.#contentBinds.get(bookComponent.id) ?? new Set<string>()
+      if (bindId && !contentBinds.has(bindId)) {
+        return { type: 'main-content', componentId: bookComponent.id }
       }
     }
-    return undefined
+    for (const [condition, meta] of bookComponent.stamps) {
+      if (condition(props)) {
+        return meta
+      }
+    }
+    return { type: 'no-stamp', componentId: bookComponent.id }
   }
 }
