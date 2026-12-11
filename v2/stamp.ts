@@ -1,3 +1,4 @@
+import { type DefaultEvents } from '../events.js'
 import { type Component } from './component.js'
 import { type jsx, type JsxFunction, type StampOptions } from './mat.js'
 import { Ring } from './ring.js'
@@ -10,7 +11,7 @@ import { Ring } from './ring.js'
 export function stamp<Props = unknown>(
   component: (jsx: JsxFunction, props: Props) => Ring,
   options?: StampOptions,
-): Component<Props, unknown> {
+): Component<Props, DefaultEvents> {
   return (props, mat) => {
     mat.stamp(options)
     return component(mat.jsx, props)
@@ -48,7 +49,7 @@ export interface StampWhenComponent<Props = unknown> {
  */
 export function stampWhen<Props>(
   component: (jsx: JsxFunction, props: Props) => StampWhenComponent<Props>,
-): Component<Props, unknown> {
+): Component<Props, DefaultEvents> {
   return (props: Props, mat: jsx.Mat) => {
     const { condition, ring, bookProps, options } = component(mat.jsx, props)
     mat.stampWhen(condition, bookProps, options)
