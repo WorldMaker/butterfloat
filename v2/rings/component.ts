@@ -19,6 +19,8 @@ import { ObservableEvent } from '../../events.js'
 
 const componentAttach = Symbol('componentAttach')
 
+const StampBindPrefix = '$$$:'
+
 function seal(
   ring: RunnableRing | BuildableRing,
   mat: Mat,
@@ -116,10 +118,10 @@ export function componentRunner(
   const bindId = mat[getNextElementBindId]()
   mat.book.register(component)
 
-  const meta = mat.book.hasStamp(component, props, bindId)
+  const meta = mat.book.getStamp(component, props, bindId)
 
   if (meta) {
-    if (meta.mainContent) {
+    if (meta.type === 'main-content') {
       // best case, we've built everything we just need to run it
       const runner = mat[createRunner](bindId)
       const ring = component(props, runner, ...children)
