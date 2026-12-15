@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [testing](../index.md) / DescribeRingArgs
 
@@ -16,7 +16,7 @@ tags:
 
 > **DescribeRingArgs**\<`Props`, `Events`\> = \[`component`: (`jsx`) => [`Ring`](../../index/type-aliases/Ring.md)\] \| \[`props`: `Props`, `component`: [`Component`](../../index/type-aliases/Component.md)\<`Props`, `Events`\>\] \| \[`props`: `Props`, `events`: `Events`, `component`: [`Component`](../../index/type-aliases/Component.md)\<`Props`, `Events`\>\]
 
-Defined in: [v2/testing/mat.ts:130](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/mat.ts#L130)
+Defined in: [v2/testing/mat.ts:130](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/mat.ts#L130)
 
 Describe a Component's Ring output or a simple function that returns a Ring
 

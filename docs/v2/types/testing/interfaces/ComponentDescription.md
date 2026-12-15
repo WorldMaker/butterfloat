@@ -8,13 +8,13 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [testing](../index.md) / ComponentDescription
 
 # Interface: ComponentDescription
 
-Defined in: [v2/testing/description.ts:74](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L74)
+Defined in: [v2/testing/description.ts:79](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L79)
 
 Description of a Component binding
 
@@ -24,36 +24,36 @@ Description of a Component binding
 
 > **children**: [`JsxChildrenDescription`](../type-aliases/JsxChildrenDescription.md)
 
-Defined in: [v2/testing/description.ts:90](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L90)
+Defined in: [v2/testing/description.ts:95](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L95)
 
 The children of the component
 
----
+***
 
 ### component
 
 > **component**: [`Component`](../../index/type-aliases/Component.md)
 
-Defined in: [v2/testing/description.ts:82](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L82)
+Defined in: [v2/testing/description.ts:87](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L87)
 
 The Component
 
----
+***
 
 ### properties
 
 > **properties**: [`Attributes`](../../index/type-aliases/Attributes.md)
 
-Defined in: [v2/testing/description.ts:86](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L86)
+Defined in: [v2/testing/description.ts:91](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L91)
 
 The properties of the component
 
----
+***
 
 ### type
 
 > **type**: `"component"`
 
-Defined in: [v2/testing/description.ts:78](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L78)
+Defined in: [v2/testing/description.ts:83](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L83)
 
 The type of the description

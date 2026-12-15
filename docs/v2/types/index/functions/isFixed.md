@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [index](../index.md) / isFixed
 
@@ -16,7 +16,7 @@ tags:
 
 > **isFixed**\<`T`\>(`observable`): `observable is MetaObservable<T>`
 
-Defined in: [bind.ts:30](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/bind.ts#L30)
+Defined in: [bind.ts:30](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/bind.ts#L30)
 
 Is the observable fixed?
 

@@ -8,13 +8,13 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [index](../index.md) / RunnerMat
 
 # Interface: RunnerMat\<Events\>
 
-Defined in: [v2/mat.ts:136](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L136)
+Defined in: [v2/mat.ts:136](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L136)
 
 Runner Mat for a Butterfloat Component
 
@@ -32,9 +32,9 @@ Runner Mat for a Butterfloat Component
 
 ### bindAllEffects
 
-> **bindAllEffects**: `EffectMapper`
+> **bindAllEffects**: [`EffectMapper`](../type-aliases/EffectMapper.md)
 
-Defined in: [v2/mat.ts:89](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L89)
+Defined in: [v2/mat.ts:89](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L89)
 
 Bind multiple effects to a view model.
 
@@ -42,13 +42,13 @@ Bind multiple effects to a view model.
 
 [`BaseMat`](BaseMat.md).[`bindAllEffects`](BaseMat.md#bindalleffects)
 
----
+***
 
 ### bindEffect
 
 > **bindEffect**: [`EffectHandler`](../type-aliases/EffectHandler.md)
 
-Defined in: [v2/mat.ts:85](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L85)
+Defined in: [v2/mat.ts:85](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L85)
 
 Bind an effect.
 
@@ -56,13 +56,13 @@ Bind an effect.
 
 [`BaseMat`](BaseMat.md).[`bindEffect`](BaseMat.md#bindeffect)
 
----
+***
 
 ### bindRemoval
 
 > **bindRemoval**: (`observable`) => `void`
 
-Defined in: [v2/mat.ts:95](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L95)
+Defined in: [v2/mat.ts:95](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L95)
 
 Bind a removal effect.
 
@@ -82,13 +82,13 @@ The component is removed when the observable completes.
 
 [`BaseMat`](BaseMat.md).[`bindRemoval`](BaseMat.md#bindremoval)
 
----
+***
 
 ### book
 
 > `readonly` **book**: [`StampBook`](../classes/StampBook.md)
 
-Defined in: [v2/mat.ts:77](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L77)
+Defined in: [v2/mat.ts:77](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L77)
 
 Stamp book for the component tree.
 
@@ -96,13 +96,13 @@ Stamp book for the component tree.
 
 [`BaseMat`](BaseMat.md).[`book`](BaseMat.md#book)
 
----
+***
 
 ### defaultXmlns
 
 > `readonly` **defaultXmlns**: `string` \| `null`
 
-Defined in: [v2/mat.ts:110](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L110)
+Defined in: [v2/mat.ts:110](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L110)
 
 Registered default namespace for the component.
 
@@ -110,13 +110,13 @@ Registered default namespace for the component.
 
 [`BaseMat`](BaseMat.md).[`defaultXmlns`](BaseMat.md#defaultxmlns)
 
----
+***
 
 ### events
 
 > `readonly` **events**: `Events`
 
-Defined in: [v2/mat.ts:81](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L81)
+Defined in: [v2/mat.ts:81](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L81)
 
 Events that the component expects to bind.
 
@@ -124,13 +124,13 @@ Events that the component expects to bind.
 
 [`BaseMat`](BaseMat.md).[`events`](BaseMat.md#events-1)
 
----
+***
 
 ### jsx
 
 > **jsx**: [`JsxFunction`](../type-aliases/JsxFunction.md)
 
-Defined in: [v2/mat.ts:99](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L99)
+Defined in: [v2/mat.ts:99](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L99)
 
 JSX function to build appropriate Rings for this Mat
 
@@ -138,13 +138,13 @@ JSX function to build appropriate Rings for this Mat
 
 [`BaseMat`](BaseMat.md).[`jsx`](BaseMat.md#jsx)
 
----
+***
 
 ### mapXmlns
 
 > **mapXmlns**: (`xmlns`, `defaultXmlns?`) => `void`
 
-Defined in: [v2/mat.ts:106](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L106)
+Defined in: [v2/mat.ts:106](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L106)
 
 Register a map of XML namespaces for the component.
 
@@ -172,13 +172,13 @@ nothing
 
 [`BaseMat`](BaseMat.md).[`mapXmlns`](BaseMat.md#mapxmlns)
 
----
+***
 
 ### stamp
 
 > **stamp**: (`options?`) => `void`
 
-Defined in: [v2/mat.ts:119](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L119)
+Defined in: [v2/mat.ts:119](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L119)
 
 Mark the component as stable output regardless of props.
 
@@ -198,13 +198,13 @@ nothing
 
 [`BaseMat`](BaseMat.md).[`stamp`](BaseMat.md#stamp)
 
----
+***
 
 ### stampWhen
 
 > **stampWhen**: \<`Props`\>(`condition`, `bookProps?`, `options?`) => `void`
 
-Defined in: [v2/mat.ts:126](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L126)
+Defined in: [v2/mat.ts:126](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L126)
 
 Mark the component as stable output when a condition is met.
 
@@ -242,13 +242,13 @@ nothing
 
 [`BaseMat`](BaseMat.md).[`stampWhen`](BaseMat.md#stampwhen)
 
----
+***
 
 ### xmlns
 
 > `readonly` **xmlns**: `Record`\<`string`, `string`\>
 
-Defined in: [v2/mat.ts:114](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/mat.ts#L114)
+Defined in: [v2/mat.ts:114](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/mat.ts#L114)
 
 Registered XML namespaces for the component.
 

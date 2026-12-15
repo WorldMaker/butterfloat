@@ -8,13 +8,13 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [testing](../index.md) / CommentDescription
 
 # Interface: CommentDescription
 
-Defined in: [v2/testing/description.ts:148](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L148)
+Defined in: [v2/testing/description.ts:153](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L153)
 
 Description of the `<Comment>` pseudo-component
 
@@ -24,16 +24,16 @@ Description of the `<Comment>` pseudo-component
 
 > **comment**: `string`
 
-Defined in: [v2/testing/description.ts:156](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L156)
+Defined in: [v2/testing/description.ts:161](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L161)
 
 The comment
 
----
+***
 
 ### type
 
 > **type**: `"comment"`
 
-Defined in: [v2/testing/description.ts:152](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L152)
+Defined in: [v2/testing/description.ts:157](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L157)
 
 The type of the description

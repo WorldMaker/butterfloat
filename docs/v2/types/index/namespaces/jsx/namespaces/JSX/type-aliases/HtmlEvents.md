@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../../../../../index.md)
 
----
+***
 
 [butterfloat](../../../../../../index.md) / [index](../../../../../index.md) / [jsx](../../../index.md) / [JSX](../index.md) / HtmlEvents
 
@@ -16,7 +16,7 @@ tags:
 
 > **HtmlEvents**\<`EventMap`\> = `{ [Property in keyof EventMap]?: ObservableEvent<EventMap[Property]> }`
 
-Defined in: [v2/jsx/internal.ts:61](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/jsx/internal.ts#L61)
+Defined in: [v2/jsx/internal.ts:61](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/jsx/internal.ts#L61)
 
 Bindable DOM events
 

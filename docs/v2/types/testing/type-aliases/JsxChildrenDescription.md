@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
----
+***
 
 [butterfloat](../../index.md) / [testing](../index.md) / JsxChildrenDescription
 
@@ -16,6 +16,6 @@ tags:
 
 > **JsxChildrenDescription** = ([`NodeDescription`](NodeDescription.md) \| `string`)[]
 
-Defined in: [v2/testing/description.ts:16](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L16)
+Defined in: [v2/testing/description.ts:17](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L17)
 
 Possible descriptions of the children of a Component or Element
