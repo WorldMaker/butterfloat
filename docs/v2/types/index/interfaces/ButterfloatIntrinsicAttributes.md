@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
-***
+---
 
 [butterfloat](../../index.md) / [index](../index.md) / ButterfloatIntrinsicAttributes
 
@@ -52,7 +52,7 @@ Bind an observable to an DOM property.
 
 May use an non-immediate scheduler. Obvious exception: all "value" bindings are immediate, given their role in user inputs.
 
-***
+---
 
 ### ~~childrenBind?~~
 
@@ -71,7 +71,7 @@ May be removed in a future major version.
 
 `ButterfloatAttributes.childrenBind`
 
-***
+---
 
 ### ~~childrenBindMode?~~
 
@@ -90,7 +90,7 @@ May be removed in a future major version.
 
 `ButterfloatAttributes.childrenBindMode`
 
-***
+---
 
 ### classBind?
 
@@ -100,7 +100,7 @@ Defined in: [v2/component.ts:106](https://github.com/WorldMaker/butterfloat/blob
 
 Bind a boolean observable to the appearance of a class in classList.
 
-***
+---
 
 ### events?
 
@@ -110,7 +110,7 @@ Defined in: [v2/component.ts:98](https://github.com/WorldMaker/butterfloat/blob/
 
 Bind an event observable to a DOM event.
 
-***
+---
 
 ### routeBind?
 
@@ -124,7 +124,7 @@ Bind routes to this container.
 
 `ButterfloatAttributes.routeBind`
 
-***
+---
 
 ### styleBind?
 

@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
-***
+---
 
 [butterfloat](../../index.md) / [testing](../index.md) / ElementDescription
 
@@ -38,7 +38,7 @@ Defined in: [v2/testing/description.ts:57](https://github.com/WorldMaker/butterf
 
 The attributes of the element
 
-***
+---
 
 ### bind
 
@@ -48,7 +48,7 @@ Defined in: [v2/testing/description.ts:61](https://github.com/WorldMaker/butterf
 
 Bindings
 
-***
+---
 
 ### children
 
@@ -62,7 +62,7 @@ The static children
 
 [`ChildrenBindDescription`](ChildrenBindDescription.md).[`children`](ChildrenBindDescription.md#children)
 
-***
+---
 
 ### childrenBind?
 
@@ -76,7 +76,7 @@ Children bindings
 
 [`ChildrenBindDescription`](ChildrenBindDescription.md).[`childrenBind`](ChildrenBindDescription.md#childrenbind)
 
-***
+---
 
 ### childrenBindMode?
 
@@ -90,7 +90,7 @@ The mode to bind children
 
 [`ChildrenBindDescription`](ChildrenBindDescription.md).[`childrenBindMode`](ChildrenBindDescription.md#childrenbindmode)
 
-***
+---
 
 ### classBind
 
@@ -100,7 +100,7 @@ Defined in: [v2/testing/description.ts:73](https://github.com/WorldMaker/butterf
 
 Class bindings
 
-***
+---
 
 ### element
 
@@ -110,7 +110,7 @@ Defined in: [v2/testing/description.ts:53](https://github.com/WorldMaker/butterf
 
 The element name/type
 
-***
+---
 
 ### events
 
@@ -120,7 +120,7 @@ Defined in: [v2/testing/description.ts:65](https://github.com/WorldMaker/butterf
 
 Events
 
-***
+---
 
 ### routeBind?
 
@@ -134,7 +134,7 @@ Route bindings
 
 [`ChildrenBindDescription`](ChildrenBindDescription.md).[`routeBind`](ChildrenBindDescription.md#routebind)
 
-***
+---
 
 ### styleBind
 
@@ -144,7 +144,7 @@ Defined in: [v2/testing/description.ts:69](https://github.com/WorldMaker/butterf
 
 Style bindings
 
-***
+---
 
 ### type
 

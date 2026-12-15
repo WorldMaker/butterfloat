@@ -8,7 +8,7 @@ tags:
 
 [**butterfloat**](../../index.md)
 
-***
+---
 
 [butterfloat](../../index.md) / [index](../index.md) / ChildrenBindable
 
@@ -33,7 +33,7 @@ Bind children as they are observed.
 Use routeBind instead for more structured routing.
 May be removed in a future major version.
 
-***
+---
 
 ### ~~childrenBindMode?~~
 
@@ -48,7 +48,7 @@ Mode in which to bind children. Defaults to 'append'.
 Use routeBind instead for more structured routing.
 May be removed in a future major version.
 
-***
+---
 
 ### routeBind?
 
