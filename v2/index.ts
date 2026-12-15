@@ -25,6 +25,8 @@ export { Static, type StaticProperties } from './rings/static.js'
 export {
   type jsx,
   type EffectHandler,
+  type MappableObservables,
+  type EffectMapper,
   type JsxFunction,
   type StampOptions,
   type BaseMat,
