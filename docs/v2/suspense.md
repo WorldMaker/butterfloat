@@ -73,15 +73,14 @@ interface LoadViewModelProps {
   vm: LoadableVm
 }
 
-function LoadViewModel({ vm }: LoadViewModelProps, mat: jsx.Mat) {
-  const { jsx } = mat
+function LoadViewModel(
+  { vm }: LoadViewModelProps,
+  { jsx }: jsx.Mat,
+  ...children: jsx.Children
+) {
   vm.load()
   const suspendRoute = suspend(vm.loading).build()
-  return (
-    <div childrenBind={suspendRoute}>
-      <Children context={mat} />
-    </div>
-  )
+  return <div routeBind={suspendRoute}>{children}</div>
 }
 ```
 
@@ -123,17 +122,16 @@ const LoadingView = stamp((jsx) => (
   </p>
 ))
 
-function LoadViewModel({ vm }: LoadViewModelProps, mat: jsx.Mat) {
-  const { jsx } = mat
+function LoadViewModel(
+  { vm }: LoadViewModelProps,
+  { jsx }: jsx.Mat,
+  ...children: jsx.Children
+) {
   vm.load()
   const suspendRoute = suspend(vm.loading, 'swap')
     .whenSuspended((_suspended) => ({}), LoadingView)
     .build()
-  return (
-    <div childrenBind={suspendRoute}>
-      <Children context={mat} />
-    </div>
-  )
+  return <div routeBind={suspendRoute}>{children}</div>
 }
 ```
 

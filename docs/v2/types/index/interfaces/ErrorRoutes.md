@@ -14,7 +14,7 @@ tags:
 
 # Interface: ErrorRoutes
 
-Defined in: [v2/route.ts:114](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L114)
+Defined in: [v2/route.ts:114](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/route.ts#L114)
 
 Error Routes
 
@@ -26,7 +26,7 @@ A set of routes that can be used to bind a component's children to an error boun
 
 > **mode**: `"replace"` \| `"append"` \| `"prepend"`
 
-Defined in: [v2/route.ts:118](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L118)
+Defined in: [v2/route.ts:118](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/route.ts#L118)
 
 The mode to bind the error component to the parent component's children.
 
@@ -36,6 +36,6 @@ The mode to bind the error component to the parent component's children.
 
 > **routes**: [`ErrorRoute`](../type-aliases/ErrorRoute.md)\<`any`\>[]
 
-Defined in: [v2/route.ts:122](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L122)
+Defined in: [v2/route.ts:122](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/route.ts#L122)
 
 The routes for handling errors.

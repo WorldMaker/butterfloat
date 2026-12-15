@@ -16,7 +16,7 @@ tags:
 
 > **Static**(`props`, `mat`): [`Ring`](../type-aliases/Ring.md)
 
-Defined in: [v2/rings/static.ts:30](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/rings/static.ts#L30)
+Defined in: [v2/rings/static.ts:30](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/rings/static.ts#L30)
 
 Attach a static DOM element
 

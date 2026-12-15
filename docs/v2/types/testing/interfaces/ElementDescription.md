@@ -14,7 +14,7 @@ tags:
 
 # Interface: ElementDescription\<Bind\>
 
-Defined in: [v2/testing/description.ts:39](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L39)
+Defined in: [v2/testing/description.ts:44](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L44)
 
 Description of a DOM element and its bindings
 
@@ -34,7 +34,7 @@ Description of a DOM element and its bindings
 
 > **attributes**: [`Attributes`](../../index/type-aliases/Attributes.md)
 
-Defined in: [v2/testing/description.ts:52](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L52)
+Defined in: [v2/testing/description.ts:57](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L57)
 
 The attributes of the element
 
@@ -44,7 +44,7 @@ The attributes of the element
 
 > **bind**: `Bind`
 
-Defined in: [v2/testing/description.ts:56](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L56)
+Defined in: [v2/testing/description.ts:61](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L61)
 
 Bindings
 
@@ -54,7 +54,7 @@ Bindings
 
 > **children**: [`JsxChildrenDescription`](../type-aliases/JsxChildrenDescription.md)
 
-Defined in: [v2/testing/description.ts:25](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L25)
+Defined in: [v2/testing/description.ts:26](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L26)
 
 The static children
 
@@ -66,9 +66,9 @@ The static children
 
 ### childrenBind?
 
-> `optional` **childrenBind?**: [`ChildrenBind`](../../index/type-aliases/ChildrenBind.md)
+> `optional` **childrenBind?**: `Observable`\<[`Component`](../../index/type-aliases/Component.md)\>
 
-Defined in: [v2/testing/description.ts:29](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L29)
+Defined in: [v2/testing/description.ts:34](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L34)
 
 Children bindings
 
@@ -82,7 +82,7 @@ Children bindings
 
 > `optional` **childrenBindMode?**: [`ChildrenBindMode`](../../index/type-aliases/ChildrenBindMode.md)
 
-Defined in: [v2/testing/description.ts:33](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L33)
+Defined in: [v2/testing/description.ts:38](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L38)
 
 The mode to bind children
 
@@ -96,7 +96,7 @@ The mode to bind children
 
 > **classBind**: [`ClassBind`](../../index/type-aliases/ClassBind.md)
 
-Defined in: [v2/testing/description.ts:68](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L68)
+Defined in: [v2/testing/description.ts:73](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L73)
 
 Class bindings
 
@@ -106,7 +106,7 @@ Class bindings
 
 > **element**: `string`
 
-Defined in: [v2/testing/description.ts:48](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L48)
+Defined in: [v2/testing/description.ts:53](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L53)
 
 The element name/type
 
@@ -116,9 +116,23 @@ The element name/type
 
 > **events**: [`DefaultEvents`](../type-aliases/DefaultEvents.md)
 
-Defined in: [v2/testing/description.ts:60](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L60)
+Defined in: [v2/testing/description.ts:65](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L65)
 
 Events
+
+---
+
+### routeBind?
+
+> `optional` **routeBind?**: [`ChildRoutes`](../../index/interfaces/ChildRoutes.md)
+
+Defined in: [v2/testing/description.ts:30](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L30)
+
+Route bindings
+
+#### Inherited from
+
+[`ChildrenBindDescription`](ChildrenBindDescription.md).[`routeBind`](ChildrenBindDescription.md#routebind)
 
 ---
 
@@ -126,7 +140,7 @@ Events
 
 > **styleBind**: [`DefaultStyleBind`](../../index/type-aliases/DefaultStyleBind.md)
 
-Defined in: [v2/testing/description.ts:64](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L64)
+Defined in: [v2/testing/description.ts:69](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L69)
 
 Style bindings
 
@@ -136,6 +150,6 @@ Style bindings
 
 > **type**: `"element"`
 
-Defined in: [v2/testing/description.ts:44](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L44)
+Defined in: [v2/testing/description.ts:49](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L49)
 
 The type of the description

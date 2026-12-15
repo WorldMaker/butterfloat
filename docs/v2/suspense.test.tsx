@@ -26,7 +26,7 @@ describe('v2 suspense documentation', () => {
     ) {
       vm.load()
       const suspendRoute = suspend(vm.loading).build()
-      return <div childrenBind={suspendRoute}>{children}</div>
+      return <div routeBind={suspendRoute}>{children}</div>
     }
 
     ok(LoadViewModel)
@@ -57,7 +57,7 @@ describe('v2 suspense documentation', () => {
       const suspendRoute = suspend(vm.loading, 'swap')
         .whenSuspended((_suspended) => ({}), LoadingView)
         .build()
-      return <div childrenBind={suspendRoute}>{children}</div>
+      return <div routeBind={suspendRoute}>{children}</div>
     }
 
     ok(LoadViewModel)

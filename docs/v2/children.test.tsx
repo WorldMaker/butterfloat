@@ -59,7 +59,7 @@ describe('v2 children documentation', () => {
         ])
         .build()
 
-      return <li childrenBind={listRoute} />
+      return <li routeBind={listRoute} />
     }
 
     ok(DynamicList)

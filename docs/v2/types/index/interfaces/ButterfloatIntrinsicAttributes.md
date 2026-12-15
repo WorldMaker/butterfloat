@@ -14,7 +14,7 @@ tags:
 
 # Interface: ButterfloatIntrinsicAttributes\<Bind, Events, Style\>
 
-Defined in: [v2/component.ts:81](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L81)
+Defined in: [v2/component.ts:84](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/component.ts#L84)
 
 JSX attributes for "intrinics" (elements) supported by Butterfloat
 
@@ -46,7 +46,7 @@ JSX attributes for "intrinics" (elements) supported by Butterfloat
 
 > `optional` **bind?**: `Bind`
 
-Defined in: [v2/component.ts:91](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L91)
+Defined in: [v2/component.ts:94](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/component.ts#L94)
 
 Bind an observable to an DOM property.
 
@@ -54,13 +54,18 @@ May use an non-immediate scheduler. Obvious exception: all "value" bindings are 
 
 ---
 
-### childrenBind?
+### ~~childrenBind?~~
 
-> `optional` **childrenBind?**: [`ChildrenBind`](../type-aliases/ChildrenBind.md)
+> `optional` **childrenBind?**: `Observable`\<[`Component`](../type-aliases/Component.md)\<`any`, `any`\>\>
 
-Defined in: [v2/component.ts:51](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L51)
+Defined in: [v2/component.ts:52](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/component.ts#L52)
 
 Bind children as they are observed.
+
+#### Deprecated
+
+Use routeBind instead for more structured routing.
+May be removed in a future major version.
 
 #### Inherited from
 
@@ -68,13 +73,18 @@ Bind children as they are observed.
 
 ---
 
-### childrenBindMode?
+### ~~childrenBindMode?~~
 
 > `optional` **childrenBindMode?**: [`ChildrenBindMode`](../type-aliases/ChildrenBindMode.md)
 
-Defined in: [v2/component.ts:55](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L55)
+Defined in: [v2/component.ts:58](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/component.ts#L58)
 
 Mode in which to bind children. Defaults to 'append'.
+
+#### Deprecated
+
+Use routeBind instead for more structured routing.
+May be removed in a future major version.
 
 #### Inherited from
 
@@ -86,7 +96,7 @@ Mode in which to bind children. Defaults to 'append'.
 
 > `optional` **classBind?**: [`ClassBind`](../type-aliases/ClassBind.md)
 
-Defined in: [v2/component.ts:103](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L103)
+Defined in: [v2/component.ts:106](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/component.ts#L106)
 
 Bind a boolean observable to the appearance of a class in classList.
 
@@ -96,9 +106,23 @@ Bind a boolean observable to the appearance of a class in classList.
 
 > `optional` **events?**: `Events`
 
-Defined in: [v2/component.ts:95](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L95)
+Defined in: [v2/component.ts:98](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/component.ts#L98)
 
 Bind an event observable to a DOM event.
+
+---
+
+### routeBind?
+
+> `optional` **routeBind?**: [`ChildRoutes`](ChildRoutes.md)
+
+Defined in: [v2/component.ts:46](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/component.ts#L46)
+
+Bind routes to this container.
+
+#### Inherited from
+
+`ButterfloatAttributes.routeBind`
 
 ---
 
@@ -106,6 +130,6 @@ Bind an event observable to a DOM event.
 
 > `optional` **styleBind?**: `Style`
 
-Defined in: [v2/component.ts:99](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L99)
+Defined in: [v2/component.ts:102](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/component.ts#L102)
 
 Bind an observable to a style property.

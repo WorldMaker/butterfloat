@@ -1,7 +1,8 @@
+import type { Observable } from 'rxjs'
+import type { ChildRoutes } from '../route.js'
 import { DefaultEvents } from '../../events.js'
 import {
   Attributes,
-  ChildrenBind,
   ChildrenBindMode,
   ClassBind,
   Component,
@@ -24,9 +25,13 @@ export interface ChildrenBindDescription {
    */
   children: JsxChildrenDescription
   /**
+   * Route bindings
+   */
+  routeBind?: ChildRoutes
+  /**
    * Children bindings
    */
-  childrenBind?: ChildrenBind
+  childrenBind?: Observable<Component>
   /**
    * The mode to bind children
    */

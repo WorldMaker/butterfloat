@@ -1,4 +1,4 @@
-import { Observable } from 'rxjs'
+import type { Observable, Subject } from 'rxjs'
 import type {
   ChildrenBindMode,
   ClassBind,
@@ -6,6 +6,7 @@ import type {
   DefaultBind,
   DefaultStyleBind,
 } from './component.js'
+import type { ChildRoutes } from './route.js'
 import type { DefaultEvents } from '../events.js'
 import { NodeDescription } from './testing/description.js'
 
@@ -24,6 +25,11 @@ export interface ElementBindDescription<Bind = DefaultBind> {
   styleBind: DefaultStyleBind
   classBind: ClassBind
   /**
+   * Route bindings
+   */
+  routeBind?: ChildRoutes
+  boundarySubject?: Subject<void>
+  /**
    * Children bindings
    */
   childrenBind?: Observable<Component>
@@ -31,12 +37,6 @@ export interface ElementBindDescription<Bind = DefaultBind> {
    * The mode to bind children
    */
   childrenBindMode?: ChildrenBindMode
-  suspendBind?: Observable<Component>
-  suspendBindMode?: ChildrenBindMode | 'swap'
-  errorBind?: Observable<Component>
-  errorBindMode?: ChildrenBindMode
-  completeBind?: Observable<Component>
-  completeBindMode?: ChildrenBindMode
 
   onlyFixed?: boolean
 

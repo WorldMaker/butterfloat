@@ -14,7 +14,7 @@ tags:
 
 # Interface: ChildrenBindDescription
 
-Defined in: [v2/testing/description.ts:21](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L21)
+Defined in: [v2/testing/description.ts:22](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L22)
 
 A Description that supports binding Children
 
@@ -28,7 +28,7 @@ A Description that supports binding Children
 
 > **children**: [`JsxChildrenDescription`](../type-aliases/JsxChildrenDescription.md)
 
-Defined in: [v2/testing/description.ts:25](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L25)
+Defined in: [v2/testing/description.ts:26](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L26)
 
 The static children
 
@@ -36,9 +36,9 @@ The static children
 
 ### childrenBind?
 
-> `optional` **childrenBind?**: [`ChildrenBind`](../../index/type-aliases/ChildrenBind.md)
+> `optional` **childrenBind?**: `Observable`\<[`Component`](../../index/type-aliases/Component.md)\>
 
-Defined in: [v2/testing/description.ts:29](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L29)
+Defined in: [v2/testing/description.ts:34](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L34)
 
 Children bindings
 
@@ -48,6 +48,16 @@ Children bindings
 
 > `optional` **childrenBindMode?**: [`ChildrenBindMode`](../../index/type-aliases/ChildrenBindMode.md)
 
-Defined in: [v2/testing/description.ts:33](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/testing/description.ts#L33)
+Defined in: [v2/testing/description.ts:38](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L38)
 
 The mode to bind children
+
+---
+
+### routeBind?
+
+> `optional` **routeBind?**: [`ChildRoutes`](../../index/interfaces/ChildRoutes.md)
+
+Defined in: [v2/testing/description.ts:30](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/testing/description.ts#L30)
+
+Route bindings

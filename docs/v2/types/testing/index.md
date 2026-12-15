@@ -46,15 +46,15 @@ Re-exports [Attributes](../index/type-aliases/Attributes.md)
 
 ---
 
-### ChildrenBind
-
-Re-exports [ChildrenBind](../index/type-aliases/ChildrenBind.md)
-
----
-
 ### ChildrenBindMode
 
 Re-exports [ChildrenBindMode](../index/type-aliases/ChildrenBindMode.md)
+
+---
+
+### ChildRoutes
+
+Re-exports [ChildRoutes](../index/interfaces/ChildRoutes.md)
 
 ---
 

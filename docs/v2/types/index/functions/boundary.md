@@ -16,7 +16,7 @@ tags:
 
 > **boundary**(): [`BoundaryRouteBuilder`](../classes/BoundaryRouteBuilder.md)
 
-Defined in: [v2/route.ts:450](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/route.ts#L450)
+Defined in: [v2/route.ts:450](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/route.ts#L450)
 
 Build a new boundary route
 
