@@ -4,9 +4,9 @@ export {
   type DescribeRingArgs,
   type RingDescription,
 } from './mat.js'
+export { type ChildRoutes } from '../route.js'
 export {
   type Component,
-  type ChildrenBind,
   type ChildrenBindMode,
   type Attributes,
   type ClassBind,

@@ -32,11 +32,6 @@ export type Attributes = Record<string, unknown>
 export type HtmlAttributes = Record<string, unknown>
 
 /**
- * An Observable that produces child Components
- */
-export type ChildrenBind = Observable<Component> | ChildRoutes
-
-/**
  * The mode to bind new children to a container
  */
 export type ChildrenBindMode = 'append' | 'prepend' | 'replace'
@@ -46,11 +41,19 @@ export type ChildrenBindMode = 'append' | 'prepend' | 'replace'
  */
 export interface ChildrenBindable {
   /**
-   * Bind children as they are observed.
+   * Bind routes to this container.
    */
-  childrenBind?: ChildrenBind
+  routeBind?: ChildRoutes
+  /**
+   * Bind children as they are observed.
+   * @deprecated Use routeBind instead for more structured routing.
+   * May be removed in a future major version.
+   */
+  childrenBind?: Observable<Component>
   /**
    * Mode in which to bind children. Defaults to 'append'.
+   * @deprecated Use routeBind instead for more structured routing.
+   * May be removed in a future major version.
    */
   childrenBindMode?: ChildrenBindMode
 }

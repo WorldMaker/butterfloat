@@ -16,6 +16,6 @@ tags:
 
 > **DefaultStyleBind** = `Record`\<`string`, `Observable`\<`unknown`\>\>
 
-Defined in: [v2/component.ts:71](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/v2/component.ts#L71)
+Defined in: [v2/component.ts:74](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/v2/component.ts#L74)
 
 Default styleBind attribute accepted binds

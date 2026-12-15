@@ -16,7 +16,7 @@ tags:
 
 > **StateSetter**\<`T`\> = `T` \| ((`currentValue`) => `T`)
 
-Defined in: [butterfly.ts:6](https://github.com/WorldMaker/butterfloat/blob/b838fd4c52fb07b2f39e06f6c04b5b923f9eb27d/butterfly.ts#L6)
+Defined in: [butterfly.ts:6](https://github.com/WorldMaker/butterfloat/blob/eb7619a016b3c489a4a48bfad8f855ec53c40961/butterfly.ts#L6)
 
 Set or update a state value
 

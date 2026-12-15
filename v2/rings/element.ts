@@ -1,18 +1,5 @@
-import {
-  combineLatest,
-  filter,
-  isObservable,
-  map,
-  materialize,
-  Observable,
-  Subject,
-} from 'rxjs'
-import {
-  ButterfloatIntrinsicAttributes,
-  ChildrenBindMode,
-  Component,
-  JsxChildren,
-} from '../component.js'
+import { combineLatest, map, type Observable, Subject } from 'rxjs'
+import { ButterfloatIntrinsicAttributes, JsxChildren } from '../component.js'
 import { getNextElementBindId, isBuilder, Mat } from '../mat.js'
 import {
   addChild,
@@ -25,18 +12,15 @@ import {
 } from '../ring.js'
 import { collectChildBinds } from './children.js'
 import { isFixed } from '../../bind.js'
-import { mapErrorRoutes, mapRoutes, mapSuspendRoutes } from '../route.js'
 
 function hasAnyBinds(attributes: ButterfloatIntrinsicAttributes): boolean {
   return (
     Boolean(attributes.childrenBind) ||
+    Boolean(attributes.routeBind) ||
     Object.keys(attributes.bind ?? {}).length > 0 ||
-    Object.keys(attributes.immediateBind ?? {}).length > 0 ||
     Object.keys(attributes.events ?? {}).length > 0 ||
     Object.keys(attributes.styleBind ?? {}).length > 0 ||
-    Object.keys(attributes.immediateStyleBind ?? {}).length > 0 ||
-    Object.keys(attributes.classBind ?? {}).length > 0 ||
-    Object.keys(attributes.immediateClassBind ?? {}).length > 0
+    Object.keys(attributes.classBind ?? {}).length > 0
   )
 }
 
@@ -44,22 +28,12 @@ function hasAnyNonFixedBinds(
   attributes: ButterfloatIntrinsicAttributes,
 ): boolean {
   return (
-    (Boolean(attributes.childrenBind) &&
-      !isObservable(attributes.childrenBind) &&
-      !attributes.childrenBind?.onlyFixed) ||
+    Boolean(attributes.childrenBind) ||
+    !attributes.routeBind?.onlyFixed ||
     Object.values(attributes.bind ?? {}).some((bind) => !isFixed(bind)) ||
-    Object.values(attributes.immediateBind ?? {}).some(
-      (bind) => !isFixed(bind),
-    ) ||
     Object.values(attributes.events ?? {}).some((event) => !isFixed(event)) ||
     Object.values(attributes.styleBind ?? {}).some((bind) => !isFixed(bind)) ||
-    Object.values(attributes.immediateStyleBind ?? {}).some(
-      (bind) => !isFixed(bind),
-    ) ||
-    Object.values(attributes.classBind ?? {}).some((bind) => !isFixed(bind)) ||
-    Object.values(attributes.immediateClassBind ?? {}).some(
-      (bind) => !isFixed(bind),
-    )
+    Object.values(attributes.classBind ?? {}).some((bind) => !isFixed(bind))
   )
 }
 
@@ -75,81 +49,49 @@ export function elementRunner(
   if (attributes && hasAnyBinds(attributes ?? {})) {
     bindId = `${element}[data-bf-bind=${mat[getNextElementBindId]()}]`
 
-    let childrenBind: Observable<Component> | undefined = undefined
-    let childrenBindMode: ChildrenBindMode | undefined = undefined
     let onError: ((error: unknown) => void) | undefined = undefined
-    let errorBind: Observable<Component> | undefined = undefined
-    let errorBindMode: ChildrenBindMode | undefined = undefined
     let onComplete: (() => void) | undefined = undefined
-    let completeBind: Observable<Component> | undefined = undefined
-    let completeBindMode: ChildrenBindMode | undefined = undefined
     let suspend: Observable<boolean> | undefined = undefined
-    let suspendBind: Observable<Component> | undefined = undefined
-    let suspendBindMode: ChildrenBindMode | 'swap' | undefined = undefined
-    if (attributes.childrenBind) {
-      if (isObservable(attributes.childrenBind)) {
-        childrenBind = attributes.childrenBind
-        childrenBindMode = attributes.childrenBindMode ?? 'append'
-      } else {
-        const routeMap = attributes.childrenBind
-        let boundarySubject: Subject<void> | undefined = undefined
-        if (routeMap.routes) {
-          childrenBind = mapRoutes(routeMap.routes)
-          childrenBindMode = routeMap.routes.mode ?? 'append'
-          for (const route of Object.values(routeMap.routes.routes)) {
-            const [, component, bookProps] = route
-            mat.book.register(
-              component,
-              Array.isArray(bookProps) ? bookProps : [bookProps],
-              true,
-            )
-          }
-        }
-        if (routeMap.error) {
-          boundarySubject ??= new Subject<void>()
-          onError = boundarySubject.error.bind(boundarySubject)
-          errorBind = mapErrorRoutes(
-            boundarySubject.asObservable().pipe(
-              materialize(),
-              filter((notification) => notification.kind === 'E'),
-              map((notification) => notification.error),
-            ),
-            routeMap.error,
+    let boundarySubject: Subject<void> | undefined = undefined
+    if (attributes.routeBind) {
+      const routeMap = attributes.routeBind
+      if (routeMap.routes) {
+        for (const route of Object.values(routeMap.routes.routes)) {
+          const [, component, bookProps] = route
+          mat.book.register(
+            component,
+            Array.isArray(bookProps) ? bookProps : [bookProps],
+            true,
           )
-          errorBindMode = routeMap.error.mode ?? 'append'
-          for (const route of Object.values(routeMap.error.routes)) {
-            const [, component, bookProps] = route
-            mat.book.register(
-              component,
-              Array.isArray(bookProps) ? bookProps : [bookProps],
-              true,
-            )
-          }
         }
-        if (routeMap.complete) {
-          boundarySubject ??= new Subject<void>()
-          const component = routeMap.complete.component
-          mat.book.register(component, undefined, true)
-          onComplete = boundarySubject.complete.bind(boundarySubject)
-          completeBind = boundarySubject.asObservable().pipe(
-            materialize(),
-            filter((notification) => notification.kind === 'C'),
-            map(() => component),
+      }
+      if (routeMap.error) {
+        boundarySubject ??= new Subject<void>()
+        onError = boundarySubject.error.bind(boundarySubject)
+        for (const route of Object.values(routeMap.error.routes)) {
+          const [, component, bookProps] = route
+          mat.book.register(
+            component,
+            Array.isArray(bookProps) ? bookProps : [bookProps],
+            true,
           )
-          completeBindMode = routeMap.complete.mode ?? 'append'
         }
-        if (routeMap.suspend) {
-          suspend = routeMap.suspend.suspend
-          suspendBind = mapSuspendRoutes(routeMap.suspend)
-          suspendBindMode = routeMap.suspend.mode ?? 'append'
-          for (const route of Object.values(routeMap.suspend.routes)) {
-            const [, component, bookProps] = route
-            mat.book.register(
-              component,
-              Array.isArray(bookProps) ? bookProps : [bookProps],
-              true,
-            )
-          }
+      }
+      if (routeMap.complete) {
+        boundarySubject ??= new Subject<void>()
+        const component = routeMap.complete.component
+        mat.book.register(component, undefined, true)
+        onComplete = boundarySubject.complete.bind(boundarySubject)
+      }
+      if (routeMap.suspend) {
+        suspend = routeMap.suspend.suspend
+        for (const route of Object.values(routeMap.suspend.routes)) {
+          const [, component, bookProps] = route
+          mat.book.register(
+            component,
+            Array.isArray(bookProps) ? bookProps : [bookProps],
+            true,
+          )
         }
       }
     }
@@ -180,17 +122,13 @@ export function elementRunner(
       styleBind: attributes.styleBind ?? {},
       classBind: attributes.classBind ?? {},
       onlyFixed: !hasAnyNonFixedBinds(attributes ?? {}),
+      routeBind: attributes?.routeBind,
+      boundarySubject,
+      childrenBind: attributes?.childrenBind,
+      childrenBindMode: attributes?.childrenBindMode,
       onError,
       onComplete,
       suspend,
-      suspendBind,
-      suspendBindMode,
-      childrenBind,
-      childrenBindMode,
-      errorBind,
-      errorBindMode,
-      completeBind,
-      completeBindMode,
     }
   }
 
