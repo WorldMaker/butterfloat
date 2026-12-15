@@ -92,7 +92,7 @@ function DynamicList(_props: unknown, { jsx }: jsx.Mat) {
     .when((text) => ({ text }), ListItem, [{ text: 'This' }, { text: 'list' }])
     .build()
 
-  return <li childrenBind={listRoute} />
+  return <li routeBind={listRoute} />
 }
 ```
 
@@ -115,6 +115,11 @@ It's a bit more optimized than alternatives like using an empty fragment
 (`<></>`, the "empty fish").
 
 ## Classic (v1) Children Binding
+
+> [!WARNING]
+>
+> `childrenBind` is marked deprecated in v2 and may be removed in a
+> future major version.
 
 You may need to dynamically change children over time in your
 components. The lowest level (and classic way) to do this

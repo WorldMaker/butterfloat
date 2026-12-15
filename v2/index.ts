@@ -4,7 +4,6 @@ export {
   type ButterfloatAttributes,
   type ButterfloatIntrinsicAttributes,
   type ChildrenBindable,
-  type ChildrenBind,
   type ChildrenBindMode,
   type ClassBind,
   type DefaultStyleBind,
