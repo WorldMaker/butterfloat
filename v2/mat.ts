@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-namespace */ // Reasoning: JSX types are weird and "need" namespaces to operate correctly.
-import type { Observable } from 'rxjs'
+import type { Observable, Subscription } from 'rxjs'
 import type {
   ButterfloatAttributes,
   Component,
@@ -162,6 +162,23 @@ export interface BaseRunnerMat<Events = DefaultEvents> extends BaseMat<Events> {
    * @internal
    */
   [createRunner]: (parentBindId: string) => RunnerMat
+  /**
+   * Document for the current build
+   */
+  readonly document: Document
+  /**
+   * Subscriptions for the current build
+   */
+  readonly subscription: Subscription
+  /**
+   * Default error handler for the current build.
+   * @param error Error
+   */
+  onError: (error: unknown) => void
+  /**
+   * Default completion handler for the current build.
+   */
+  onComplete: () => void
 }
 
 /**
@@ -204,10 +221,6 @@ export interface BuilderMat<Events = DefaultEvents>
    * @internal
    */
   [matType]: 'builder'
-  /**
-   * Document for the current build
-   */
-  readonly document: Document
 }
 
 /**

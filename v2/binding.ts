@@ -1,6 +1,5 @@
 import {
   type Observable,
-  Subscription,
   animationFrameScheduler,
   bufferTime,
   combineLatest,
@@ -11,6 +10,7 @@ import {
   switchMap,
 } from 'rxjs'
 import type { ElementBindDescription } from './ring.js'
+import type { RunnerMat, BuilderMat } from './mat.js'
 import type { EventBinder } from '../events.js'
 import { isDelayed, isImmediate } from '../bind.js'
 
@@ -160,27 +160,21 @@ export function makeEntries(
   return observable.pipe(map((value) => [key, value] as Entry))
 }
 
-function defaultError(error: unknown) {
-  console.error('Unhandled error', error)
-}
-
-function defaultComplete() {
-  console.error('Unhandled Binding completed')
-}
-
 function bindElementBinds(
+  mat: RunnerMat | BuilderMat,
   element: Element,
   {
     bind,
     onError: error,
     onComplete: complete,
     suspend,
+    subscription,
   }: ElementBindDescription,
 ) {
-  const subscription = new Subscription()
+  subscription ??= mat.subscription
+  error ??= mat.onError
+  complete ??= mat.onComplete
   const schedulables: ObservableEntry[] = []
-  error ??= defaultError
-  complete ??= defaultComplete
 
   const binds = Object.entries(bind).map(
     ([key, observable]) => [key, observable, isImmediate(observable)] as const,
@@ -207,20 +201,18 @@ function bindElementBinds(
       ),
     )
   }
-
-  return subscription
 }
 
 function bindElementEvents(
+  mat: RunnerMat | BuilderMat,
   element: Element,
   description: ElementBindDescription,
   eventBinder: EventBinder,
 ) {
-  const subscription = new Subscription()
+  const subscription = description.subscription ?? mat.subscription
   for (const [key, event] of Object.entries(description.events)) {
     subscription.add(eventBinder.applyEvent(event, element, key))
   }
-  return subscription
 }
 
 function bindElementChildren(
@@ -279,17 +271,19 @@ function bindElementChildren(
 }
 
 function bindElementClasses(
+  mat: RunnerMat | BuilderMat,
   element: Element,
   {
     classBind,
     onError: error,
     onComplete: complete,
     suspend,
+    subscription,
   }: ElementBindDescription,
 ) {
-  const subscription = new Subscription()
-  error ??= defaultError
-  complete ??= defaultComplete
+  subscription ??= mat.subscription
+  error ??= mat.onError
+  complete ??= mat.onComplete
 
   const immediateBinds: [string, Observable<boolean>][] = []
   if (Object.keys(classBind).length > 0) {
@@ -318,22 +312,22 @@ function bindElementClasses(
       bindClassListKey(element, key, observable, error, complete),
     )
   }
-
-  return subscription
 }
 
 function bindElementStyles(
+  mat: RunnerMat | BuilderMat,
   element: HTMLElement,
   {
     styleBind,
     onError: error,
     onComplete: complete,
     suspend,
+    subscription,
   }: ElementBindDescription,
 ) {
-  const subscription = new Subscription()
-  error ??= defaultError
-  complete ??= defaultComplete
+  subscription ??= mat.subscription
+  error ??= mat.onError
+  complete ??= mat.onComplete
 
   const immediateBinds: [string, Observable<unknown>][] = []
   if (Object.keys(styleBind).length > 0) {
@@ -360,23 +354,19 @@ function bindElementStyles(
       bindObjectKey(element.style, key, observable, error, complete),
     )
   }
-  return subscription
 }
 
 export function bindElement(
+  mat: RunnerMat | BuilderMat,
   element: Element,
   description: ElementBindDescription,
   eventBinder: EventBinder,
   document = globalThis.document,
 ) {
-  const subscription = new Subscription()
-
-  subscription.add(bindElementBinds(element, description))
-  subscription.add(bindElementEvents(element, description, eventBinder))
-  subscription.add(bindElementChildren(element, description, document))
-  subscription.add(bindElementClasses(element, description))
+  bindElementBinds(mat, element, description)
+  bindElementEvents(mat, element, description, eventBinder)
+  bindElementChildren(mat, element, description, document)
+  bindElementClasses(mat, element, description)
   // TODO: Should we test this assumption somehow that style bindings only apply to HTMLElement and not Element in general?
-  subscription.add(bindElementStyles(element as HTMLElement, description))
-
-  return subscription
+  bindElementStyles(mat, element as HTMLElement, description)
 }

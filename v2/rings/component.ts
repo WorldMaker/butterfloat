@@ -11,29 +11,31 @@ import {
   getNextElementBindId,
   isRunner,
   type Mat,
+  type RunnerMat,
+  type BuilderMat,
   inspect,
   createRunner,
 } from '../mat.js'
-import { combineLatest, materialize, Subject } from 'rxjs'
+import { combineLatest, materialize, Subject, Subscription } from 'rxjs'
 import { ObservableEvent } from '../../events.js'
 
 const componentAttach = Symbol('componentAttach')
 
-const StampBindPrefix = '$$$:'
-
 function seal(
   ring: RunnableRing | BuildableRing,
-  mat: Mat,
+  mat: RunnerMat | BuilderMat,
   bindId: string,
   componentName: string,
 ) {
   // Component boundary is the final boundary for a component
+  const subscription = new Subscription()
   const boundarySubject = new Subject()
   const bindings = ring[toBinds]() ?? {}
   let compSelector: string | undefined // The selector to be added to bindings if necessary
   // Apply the boundary to any unbound bindings that remain
   let anyBoundaryApplied = false
   for (const bind of Object.values(bindings)) {
+    bind.subscription ??= subscription
     if (!bind.onComplete) {
       bind.onComplete = boundarySubject.complete.bind(boundarySubject)
       anyBoundaryApplied = true
@@ -87,17 +89,20 @@ function seal(
           console.warn(
             `An unexpected completion occurred in component ${componentName}`,
           )
+          subscription.unsubscribe()
           element?.remove()
         } else if (notification.kind === 'E') {
           console.error(
             `An error occurred in component ${componentName}`,
             notification.error,
           )
+          subscription.unsubscribe()
           element?.remove()
         }
       },
     )
   }
+  mat.subscription.add(subscription)
   return {
     ...ring,
     // return if the builder needs to add the final [data-bf-bind] attribute

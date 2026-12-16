@@ -1,4 +1,4 @@
-import type { Observable, Subject } from 'rxjs'
+import type { Observable, Subject, Subscription } from 'rxjs'
 import type {
   ChildrenBindMode,
   ClassBind,
@@ -40,6 +40,7 @@ export interface ElementBindDescription<Bind = DefaultBind> {
 
   onlyFixed?: boolean
 
+  subscription?: Subscription
   onError?: (error: unknown) => void
   onComplete?: () => void
   suspend?: Observable<boolean>
